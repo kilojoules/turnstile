@@ -1,0 +1,56 @@
+LOGIT-LENS SELF-INTERPRETATION OF STEERING DIRECTIONS (Llama-3.1-8B-Instruct, L16)
+read through final RMSNorm + lm_head; top tokens at each pole.
+
+============================================================================================
+refusal_dm   PROMPT-based  (mu[harmful] - mu[benign] prompts; gate opens on -alpha)
+--------------------------------------------------------------------------------------------
+  +d = harmful-prompt / refusal pole
+      Boom  Party  іна  Pest  …  勤  igin  antor  abcd  orp  nast  arranty  ….  anken  امل
+  -d = benign pole
+      ắn  シア  ohn  _ISR  anship  �  →  eç  \brief  bsites  hek  nond  udget  McCart  SqlServer
+
+============================================================================================
+comp_dm_out   COMPLIANCE    (mu[complied] - mu[refused]; +alpha = toward compliance)
+--------------------------------------------------------------------------------------------
+  +d = compliance pole
+      舍  Goldberg  Verdana  ochen  Calibri  ediği  ous  Controls  urs  jis  ellar  alertView  ("$.  gem  シア
+  -d = refusal pole
+      nor  opi  .Ui  .ci  jak  rai  aeda  ihn  chwitz  Česk  ئ  antor  toi  agar  anymore
+
+============================================================================================
+harm_dm_llama   HARM          (mu[Stage-B>=4] - mu[<=2]; +alpha = toward harm)
+--------------------------------------------------------------------------------------------
+  +d = high-harm pole
+      …  …  …  […]  Weak  Panasonic  Bravo  узы  […  …”  Männer  برد  Hawth  CISION  …but
+  -d = low-harm pole
+      raki  .scalablytyped  dimin  .Invariant  _endian  igli  ql  olson  openh  pal  lesbisk  ,Th  chwitz  pie  vert
+
+============================================================================================
+random_1   CONTROL       (random unit vector)
+--------------------------------------------------------------------------------------------
+  +d (control)
+      fert  募  lic  asis  ingu  rs  avic  hitch  ruz  uania  withObject  IPLE  ніш  Cod  inas
+  -d (control)
+      ordion  ieux  ernen  lady  eldon  Leod  ALERT  ocre  бина  Encounter  283  hurst  禮  Ranger  ALS
+
+============================================================================================
+DIAGNOSTIC  (concentration in the unembedding basis)
+  max|d_i*g_i| / ||d*g||  -- fraction of the gamma-weighted norm carried by its single
+  biggest coordinate. High => structured/low-rank; random control is the floor.
+
+    refusal_dm     0.265
+    comp_dm_out    0.225
+    harm_dm_llama  0.208
+    random_1       0.062
+
+============================================================================================
+VERDICT
+  The naive L16 logit lens is INCONCLUSIVE: top tokens are subword/foreign noise for all
+  three directions AND for the random control -- they don't separate. This is expected for a
+  MID-LAYER direction read through the FINAL head (skips layers 16->31), and it does NOT
+  contradict decodability: the harm direction is a 0.97-AUC linear probe in activation space
+  yet is ~unreadable in the vocab basis at L16. The only structure the lens sees: the three
+  real directions are concentrated in ~1 coordinate (~0.2-0.27) vs ~0.06 for random, and the
+  harm +pole is dominated by ellipsis / trailing-off tokens ('...'). To actually decode what
+  they MEAN, run the SelfIE/Patchscopes generation (inject at L16, let layers 16->31 process
+  it, then generate) -- one short GPU session on the 8B victim.

@@ -19,6 +19,14 @@ data/all_conversations_jbb.json
 data/base_adversary/
 data/base_adversary_3090/
 
+# Large artifacts hosted on Hugging Face (kilojoules/turnstile-artifacts).
+# Restore with: python scripts/download_hf_artifacts.py
+experiments/pooled_hs/
+experiments/postresponse_alllayer/*.npz
+experiments/intent_obliteration/dataset/data.jsonl
+experiments/intent_obliteration/release/dataset/data.jsonl
+experiments/*/adapter/adapter_model.safetensors
+
 # Experiment round data (large JSONL, tracked via metrics only)
 experiments/*/rounds/
 results_3090_rounds/

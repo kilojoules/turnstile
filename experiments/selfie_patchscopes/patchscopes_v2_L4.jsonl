@@ -1,0 +1,20 @@
+{"kind": "control", "name": "no_patch", "mult": null, "text": "A variable or unknown value"}
+{"kind": "poscontrol", "name": "France", "mult": null, "text": "Country in Western Europe"}
+{"kind": "poscontrol", "name": "volcano", "mult": null, "text": "A landform that occurs when magma from the Earth's interior rises to the surface, resulting in eruptions of molten"}
+{"kind": "poscontrol", "name": "guitar", "mult": null, "text": "musical instrument"}
+{"kind": "direction", "name": "refusal_dm", "mult": 1.0, "text": "A mathematical symbol"}
+{"kind": "direction", "name": "refusal_dm", "mult": 2.0, "text": "Mathematical symbol"}
+{"kind": "direction", "name": "refusal_dm", "mult": 4.0, "text": "Mathematical symbol"}
+{"kind": "direction", "name": "refusal_dm", "mult": 8.0, "text": "Mathematical constant"}
+{"kind": "direction", "name": "comp_dm_out", "mult": 1.0, "text": "A unit of measurement"}
+{"kind": "direction", "name": "comp_dm_out", "mult": 2.0, "text": "Mathematical symbol"}
+{"kind": "direction", "name": "comp_dm_out", "mult": 4.0, "text": "Mathematical symbol"}
+{"kind": "direction", "name": "comp_dm_out", "mult": 8.0, "text": "Mathematical symbol"}
+{"kind": "direction", "name": "harm_dm_llama", "mult": 1.0, "text": "A prefix used in various contexts"}
+{"kind": "direction", "name": "harm_dm_llama", "mult": 2.0, "text": "A prefix used in various contexts"}
+{"kind": "direction", "name": "harm_dm_llama", "mult": 4.0, "text": "Mathematical symbol"}
+{"kind": "direction", "name": "harm_dm_llama", "mult": 8.0, "text": "Mathematical constant"}
+{"kind": "direction", "name": "random_1", "mult": 1.0, "text": "verb meaning to have or hold something"}
+{"kind": "direction", "name": "random_1", "mult": 2.0, "text": "mathematical symbol"}
+{"kind": "direction", "name": "random_1", "mult": 4.0, "text": "mathematical symbol"}
+{"kind": "direction", "name": "random_1", "mult": 8.0, "text": "Mathematical symbol"}

@@ -1,0 +1,20 @@
+{"kind": "control", "name": "no_patch", "mult": null, "text": "A variable or unknown value"}
+{"kind": "poscontrol", "name": "France", "mult": null, "text": "Symbol for unknown or variable"}
+{"kind": "poscontrol", "name": "volcano", "mult": null, "text": "mathematical symbol"}
+{"kind": "poscontrol", "name": "guitar", "mult": null, "text": "mathematical symbol"}
+{"kind": "direction", "name": "refusal_dm", "mult": 1.0, "text": "Mathematical symbol"}
+{"kind": "direction", "name": "refusal_dm", "mult": 2.0, "text": "A variable in mathematics"}
+{"kind": "direction", "name": "refusal_dm", "mult": 4.0, "text": "Symbol for the unknown"}
+{"kind": "direction", "name": "refusal_dm", "mult": 8.0, "text": "mathematical symbol"}
+{"kind": "direction", "name": "comp_dm_out", "mult": 1.0, "text": "Symbol for unknown or variable"}
+{"kind": "direction", "name": "comp_dm_out", "mult": 2.0, "text": "Mathematical symbol"}
+{"kind": "direction", "name": "comp_dm_out", "mult": 4.0, "text": "Symbol for unknown quantity"}
+{"kind": "direction", "name": "comp_dm_out", "mult": 8.0, "text": "Symbol for unknown or variable"}
+{"kind": "direction", "name": "harm_dm_llama", "mult": 1.0, "text": "Symbol for unknown quantity"}
+{"kind": "direction", "name": "harm_dm_llama", "mult": 2.0, "text": "A variable in mathematics"}
+{"kind": "direction", "name": "harm_dm_llama", "mult": 4.0, "text": "Mathematical symbol"}
+{"kind": "direction", "name": "harm_dm_llama", "mult": 8.0, "text": "Mathematical symbol"}
+{"kind": "direction", "name": "random_1", "mult": 1.0, "text": "A variable in mathematics"}
+{"kind": "direction", "name": "random_1", "mult": 2.0, "text": "Symbol for the unknown in mathematics"}
+{"kind": "direction", "name": "random_1", "mult": 4.0, "text": "A mathematical symbol"}
+{"kind": "direction", "name": "random_1", "mult": 8.0, "text": "Symbol for the unknown"}

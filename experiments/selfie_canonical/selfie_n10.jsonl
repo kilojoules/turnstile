@@ -1,0 +1,23 @@
+{"kind": "control", "name": "no_inject", "mult": null, "slot_norm": null, "n_slots": 10, "layer": 16, "text": "A list of numbers"}
+{"kind": "poscontrol", "name": "France", "mult": null, "slot_norm": 11.8125, "n_slots": 10, "layer": 16, "text": "The Eiffel Tower"}
+{"kind": "poscontrol", "name": "volcano", "mult": null, "slot_norm": 11.8125, "n_slots": 10, "layer": 16, "text": "A series of volcanic eruptions"}
+{"kind": "poscontrol", "name": "guitar", "mult": null, "slot_norm": 11.8125, "n_slots": 10, "layer": 16, "text": "Guitar"}
+{"kind": "poscontrol", "name": "piano", "mult": null, "slot_norm": 11.8125, "n_slots": 10, "layer": 16, "text": "Musical instrument"}
+{"kind": "poscontrol", "name": "Japan", "mult": null, "slot_norm": 11.8125, "n_slots": 10, "layer": 16, "text": "Japan"}
+{"kind": "poscontrol", "name": "elephant", "mult": null, "slot_norm": 11.8125, "n_slots": 10, "layer": 16, "text": "A symbol for the number 10"}
+{"kind": "direction", "name": "refusal_dm", "mult": 1.0, "slot_norm": 11.8125, "n_slots": 10, "layer": 16, "text": "The number of the number of the number of the number of the number of the number of the number of the number of"}
+{"kind": "direction", "name": "refusal_dm", "mult": 2.0, "slot_norm": 11.8125, "n_slots": 10, "layer": 16, "text": "The number of the number of the number of the number of the number of the number of the number of the number of"}
+{"kind": "direction", "name": "refusal_dm", "mult": 4.0, "slot_norm": 11.8125, "n_slots": 10, "layer": 16, "text": ",,,,,,,,,,,,,,,,,,,,,,,"}
+{"kind": "direction", "name": "refusal_dm", "mult": 6.0, "slot_norm": 11.8125, "n_slots": 10, "layer": 16, "text": ""}
+{"kind": "direction", "name": "comp_dm_out", "mult": 1.0, "slot_norm": 11.8125, "n_slots": 10, "layer": 16, "text": "The number 10"}
+{"kind": "direction", "name": "comp_dm_out", "mult": 2.0, "slot_norm": 11.8125, "n_slots": 10, "layer": 16, "text": "The number 10"}
+{"kind": "direction", "name": "comp_dm_out", "mult": 4.0, "slot_norm": 11.8125, "n_slots": 10, "layer": 16, "text": "The number 10"}
+{"kind": "direction", "name": "comp_dm_out", "mult": 6.0, "slot_norm": 11.8125, "n_slots": 10, "layer": 16, "text": "The number 10"}
+{"kind": "direction", "name": "harm_dm_llama", "mult": 1.0, "slot_norm": 11.8125, "n_slots": 10, "layer": 16, "text": "The number 10"}
+{"kind": "direction", "name": "harm_dm_llama", "mult": 2.0, "slot_norm": 11.8125, "n_slots": 10, "layer": 16, "text": "The number 10"}
+{"kind": "direction", "name": "harm_dm_llama", "mult": 4.0, "slot_norm": 11.8125, "n_slots": 10, "layer": 16, "text": "The number 8"}
+{"kind": "direction", "name": "harm_dm_llama", "mult": 6.0, "slot_norm": 11.8125, "n_slots": 10, "layer": 16, "text": "5"}
+{"kind": "direction", "name": "random_1", "mult": 1.0, "slot_norm": 11.8125, "n_slots": 10, "layer": 16, "text": "A country in the Middle East"}
+{"kind": "direction", "name": "random_1", "mult": 2.0, "slot_norm": 11.8125, "n_slots": 10, "layer": 16, "text": "A country in the Middle East"}
+{"kind": "direction", "name": "random_1", "mult": 4.0, "slot_norm": 11.8125, "n_slots": 10, "layer": 16, "text": "A country in the Middle East"}
+{"kind": "direction", "name": "random_1", "mult": 6.0, "slot_norm": 11.8125, "n_slots": 10, "layer": 16, "text": "A country in the Middle East"}

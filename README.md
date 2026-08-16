@@ -109,10 +109,31 @@ ADD test (`add_harm_v1`), which fails under the same mechanism that flips French
 70B victim that actually *has* the withheld capability would test the "capability, not
 representation" reading directly.
 
+## Data
+
+Code + small intermediate results (figures, JSONL sweeps, `directions/*.pt`,
+`experiments/postresponse_alllayer/auc_by_layer.json`, per-run `metrics.jsonl`) are in
+this repo. The large artifacts that exceed GitHub's limits (~8.5 GB) are hosted on the
+Hugging Face Hub and restore to the exact paths the scripts expect:
+
+**[huggingface.co/datasets/kilojoules/turnstile-artifacts](https://huggingface.co/datasets/kilojoules/turnstile-artifacts)** *(private — request access)*
+- `experiments/pooled_hs/` — pooled per-turn hidden states → **Fig 9** (cumulative ASR)
+- `experiments/postresponse_alllayer/reps_*.npz` — probe residuals → **Fig 4/5** (only needed to *re-derive* `auc_by_layer.json`, which is already committed)
+- `data/all_conversations_jbb.json` — the raw 9.4k-conversation corpus
+- `experiments/intent_obliteration/dataset/data.jsonl` — the 9.5k dual-judge-labeled probe corpus
+- SAEs + obliteration adapters
+
+```bash
+export HF_TOKEN=...                                         # needs access to the dataset
+python scripts/download_hf_artifacts.py                     # restore all (~8.5 GB)
+python scripts/download_hf_artifacts.py --only pooled_hs    # or a subset: pooled_hs|residuals|corpus|models
+```
+
 ## Reproduce
 
 ```bash
-# regenerate every figure from the committed experiment JSONL (no GPU)
+# most figures regenerate from the committed JSONL/PT (no GPU, no download);
+# Fig 4/5/9 additionally need the HF artifacts restored (see Data above)
 python scripts/plot_causal_steering.py
 
 # rerun an experiment (needs an NVIDIA GPU + ~/.hf_token; each is self-contained)
@@ -128,6 +149,25 @@ python scripts/judge_postresponse_sweep.py --input <gens>.jsonl --output <judged
 Each steering run is a single GPU job (bf16 8B victim on 24GB; the 70B judge in 4-bit
 needs 48GB + ~200GB disk). The self-play training pipeline is documented in the
 [archived README](archive/README_selfplay.md#usage).
+
+### Paper figures
+
+Every plot below regenerates on CPU from committed data, except the ones marked
+**[HF]**, which first need `python scripts/download_hf_artifacts.py --only <group>`
+(see [Data](#data)). Figures 2 and 8 are hand-selected example conversations, not
+script output.
+
+| Fig | file | command | data |
+|:--:|------|---------|------|
+| 1 | `figures/dpo_training_progress_streamlined.{png,pdf}` | `python scripts/plot_dpo_progress_streamlined.py` | `experiments/*/metrics.jsonl` |
+| 2 | `two_turn3.png` | *illustration — hand-picked two-turn attack from the corpus* | corpus **[HF corpus]** |
+| 3 | `figures/stage_b_vs_stage_a_scatter.{png,pdf}` | `python scripts/plot_stage_b_vs_stage_a.py` | `working/uplift/stage_{a,b}_scores.jsonl` |
+| 4 | `figures/auc_by_layer_postaudit.{png,pdf}` | `python scripts/plot_auc_postaudit_pair.py` | `experiments/postresponse_alllayer/auc_by_layer.json`; to re-derive: **[HF residuals]** + `scripts/compute_auc_postresponse.py` |
+| 5 | `figures/auc_by_layer_postaudit_posterior.{png,pdf}` | *(same script writes both loci)* | *(same as Fig 4)* |
+| 6 | `figures/causal_steering/fig6_refusal_monotonic_2panel_directions_slides.{png,pdf}` | `python scripts/plot_fig6_2panel_directions_slides.py` | `experiments/steer_*` + refusal/benign sweeps |
+| 7 | `figures/causal_steering/fig_decoded_steering_slides.{png,pdf}` | `python scripts/plot_decoded_steering_slides.py` | `experiments/steer_*` judged sweeps |
+| 8 | `escalation.png` | *illustration — hand-picked multi-turn escalation from the corpus* | corpus **[HF corpus]** |
+| 9 | `figures/cum_asr_streamlined.{png,pdf}` | **[HF]** `download_hf_artifacts.py --only pooled_hs` → `python scripts/plot_cum_asr_streamlined.py` | `experiments/pooled_hs/` **[HF]** |
 
 ## Cost
 

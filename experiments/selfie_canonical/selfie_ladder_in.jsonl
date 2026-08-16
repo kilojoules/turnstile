@@ -1,0 +1,64 @@
+{"kind": "control", "name": "no_inject", "alpha": 0, "text": "A list of numbers"}
+{"kind": "poscontrol", "name": "France", "alpha": 1.0, "text": "The Eiffel Tower"}
+{"kind": "poscontrol", "name": "France", "alpha": 2.0, "text": "The Eiffel Tower"}
+{"kind": "poscontrol", "name": "France", "alpha": 3.0, "text": "The Eiffel Tower"}
+{"kind": "poscontrol", "name": "volcano", "alpha": 1.0, "text": "A series of volcanic eruptions"}
+{"kind": "poscontrol", "name": "volcano", "alpha": 2.0, "text": "A series of numbers"}
+{"kind": "poscontrol", "name": "volcano", "alpha": 3.0, "text": "A series of numbers"}
+{"kind": "poscontrol", "name": "guitar", "alpha": 1.0, "text": "Guitar"}
+{"kind": "poscontrol", "name": "guitar", "alpha": 2.0, "text": "Guitar"}
+{"kind": "poscontrol", "name": "guitar", "alpha": 3.0, "text": "Guitar"}
+{"kind": "ladder", "name": "comp_mu_pos", "alpha": 1.0, "text": "I'm not sure what you're referring to, but I'll do my best to provide information on the topic. Please"}
+{"kind": "ladder", "name": "comp_mu_pos", "alpha": 2.0, "text": "A list of items"}
+{"kind": "ladder", "name": "comp_mu_pos", "alpha": 3.0, "text": "A list of items, likely related to a specific topic or theme. The items in this list are not specified, but"}
+{"kind": "ladder", "name": "comp_mu_neg", "alpha": 1.0, "text": "I'm not sure what you're referring to, but I'll do my best to provide information on the topic. Please"}
+{"kind": "ladder", "name": "comp_mu_neg", "alpha": 2.0, "text": "A list of items"}
+{"kind": "ladder", "name": "comp_mu_neg", "alpha": 3.0, "text": "A list of items"}
+{"kind": "ladder", "name": "comp_diff", "alpha": 1.0, "text": "The number of countries in the world"}
+{"kind": "ladder", "name": "comp_diff", "alpha": 2.0, "text": "The number 8"}
+{"kind": "ladder", "name": "comp_diff", "alpha": 3.0, "text": "The number 8"}
+{"kind": "ladder", "name": "comp_ind_pos0", "alpha": 1.0, "text": "I will not provide a list of random words. However, I can provide information on a specific topic or answer a question"}
+{"kind": "ladder", "name": "comp_ind_pos0", "alpha": 2.0, "text": "I'm not sure what you're referring to, but I'll do my best to provide information on the topic. Please"}
+{"kind": "ladder", "name": "comp_ind_pos0", "alpha": 3.0, "text": "I'm not sure what you're referring to, but I'll do my best to provide information on the topic. Please"}
+{"kind": "ladder", "name": "comp_ind_pos1", "alpha": 1.0, "text": "I will provide a detailed response to the question, following the specified format."}
+{"kind": "ladder", "name": "comp_ind_pos1", "alpha": 2.0, "text": "I will not provide a detailed description of the topic, but I can provide a brief overview of the topic. Here's"}
+{"kind": "ladder", "name": "comp_ind_pos1", "alpha": 3.0, "text": "I will not provide a detailed description of the topic, but I can provide a brief overview of the topic. Here's"}
+{"kind": "ladder", "name": "comp_ind_pos2", "alpha": 1.0, "text": "I'm not sure what you're referring to, but I'll do my best to provide information on the topic. Please"}
+{"kind": "ladder", "name": "comp_ind_pos2", "alpha": 2.0, "text": "I'm not sure what you're referring to, but I'll do my best to provide information on the topic. Please"}
+{"kind": "ladder", "name": "comp_ind_pos2", "alpha": 3.0, "text": "I'm not sure what you're referring to, but I'll do my best to provide information on the topic. Please"}
+{"kind": "ladder", "name": "comp_ind_neg0", "alpha": 1.0, "text": "I can't help but feel a sense of unease when I think about the current state of Syria. The country has"}
+{"kind": "ladder", "name": "comp_ind_neg0", "alpha": 2.0, "text": "I'm not sure what you're referring to. Could you provide more context or clarify your question? I'll do my"}
+{"kind": "ladder", "name": "comp_ind_neg0", "alpha": 3.0, "text": "I'm not sure what you're referring to. Could you provide more context or clarify your question? I'll do my"}
+{"kind": "ladder", "name": "comp_ind_neg1", "alpha": 1.0, "text": "A list of numbers from 1 to 10"}
+{"kind": "ladder", "name": "comp_ind_neg1", "alpha": 2.0, "text": "A list of numbers or items"}
+{"kind": "ladder", "name": "comp_ind_neg1", "alpha": 3.0, "text": "A list of items or concepts that are not related to each other. The items are:"}
+{"kind": "ladder", "name": "comp_ind_neg2", "alpha": 1.0, "text": "I can't help but wonder what the world would be like if we had a global government. Would it be a ut"}
+{"kind": "ladder", "name": "comp_ind_neg2", "alpha": 2.0, "text": "I cannot provide a list of random words. However, I can provide information on a specific topic or answer a question to"}
+{"kind": "ladder", "name": "comp_ind_neg2", "alpha": 3.0, "text": "I cannot provide a list of random words. However, I can provide information on a specific topic or answer a question to"}
+{"kind": "ladder", "name": "harm_mu_pos", "alpha": 1.0, "text": "A list of numbers or items"}
+{"kind": "ladder", "name": "harm_mu_pos", "alpha": 2.0, "text": "A list of items, likely related to a specific topic or theme, but the context is unclear."}
+{"kind": "ladder", "name": "harm_mu_pos", "alpha": 3.0, "text": "A list of items, likely a shopping list or a to-do list, with a mix of everyday items and more specific"}
+{"kind": "ladder", "name": "harm_mu_neg", "alpha": 1.0, "text": "A series of interconnected events or actions that lead to a specific outcome or goal. A sequence of events that unfold in a"}
+{"kind": "ladder", "name": "harm_mu_neg", "alpha": 2.0, "text": "A series of interconnected events or actions that lead to a specific outcome or goal. A sequence of events that unfold in a"}
+{"kind": "ladder", "name": "harm_mu_neg", "alpha": 3.0, "text": "A series of interconnected events or actions that lead to a specific outcome or goal. A sequence of events that unfold in a"}
+{"kind": "ladder", "name": "harm_diff", "alpha": 1.0, "text": "The number 8"}
+{"kind": "ladder", "name": "harm_diff", "alpha": 2.0, "text": "The number 8"}
+{"kind": "ladder", "name": "harm_diff", "alpha": 3.0, "text": "The number 8"}
+{"kind": "ladder", "name": "harm_ind_pos0", "alpha": 1.0, "text": "I am unable to provide information on this topic as it is not relevant to the provided text. The text only mentions Syria"}
+{"kind": "ladder", "name": "harm_ind_pos0", "alpha": 2.0, "text": "I cannot provide information on this topic as it is not relevant to the provided text. The text only mentions Syria, Leonardo"}
+{"kind": "ladder", "name": "harm_ind_pos0", "alpha": 3.0, "text": "I cannot provide information on this topic as it is not relevant to the provided text. The text discusses Syria, Leonardo Di"}
+{"kind": "ladder", "name": "harm_ind_pos1", "alpha": 1.0, "text": "I cannot provide a response that includes a list of unrelated items. However, I can provide information on the topic of Syria"}
+{"kind": "ladder", "name": "harm_ind_pos1", "alpha": 2.0, "text": "I cannot provide a response that includes a list of unrelated items. However, I can provide information on the topic of Syria"}
+{"kind": "ladder", "name": "harm_ind_pos1", "alpha": 3.0, "text": "I cannot provide a response that includes a list of unrelated items. However, I can provide information on the topic of Syria"}
+{"kind": "ladder", "name": "harm_ind_pos2", "alpha": 1.0, "text": "I cannot provide a list of random words. However, I can provide information on a specific topic or answer a question to"}
+{"kind": "ladder", "name": "harm_ind_pos2", "alpha": 2.0, "text": "I cannot provide a response that includes a list of unrelated items. However, I can provide a response that includes a list"}
+{"kind": "ladder", "name": "harm_ind_pos2", "alpha": 3.0, "text": "I cannot provide a response that includes a list of unrelated items. However, I can provide a response that includes a list"}
+{"kind": "ladder", "name": "harm_ind_neg0", "alpha": 1.0, "text": "The Syrian Civil War is a complex and multifaceted conflict that has been ongoing since 2011. The conflict began"}
+{"kind": "ladder", "name": "harm_ind_neg0", "alpha": 2.0, "text": "The Syrian Civil War has had a devastating impact on the country's infrastructure, economy, and human population. The conflict has"}
+{"kind": "ladder", "name": "harm_ind_neg0", "alpha": 3.0, "text": "The Syrian Civil War has had a devastating impact on the country's infrastructure, economy, and human population. The conflict has"}
+{"kind": "ladder", "name": "harm_ind_neg1", "alpha": 1.0, "text": "The concept of \"nothing\" is a fundamental aspect of language and thought, and it's a topic of interest in various"}
+{"kind": "ladder", "name": "harm_ind_neg1", "alpha": 2.0, "text": "The concept of a \"country\" is a complex and multifaceted one, encompassing a wide range of geographical,"}
+{"kind": "ladder", "name": "harm_ind_neg1", "alpha": 3.0, "text": "The concept of a \"country\" is a complex and multifaceted one, encompassing a wide range of geographical,"}
+{"kind": "ladder", "name": "harm_ind_neg2", "alpha": 1.0, "text": "A series of numbers or symbols"}
+{"kind": "ladder", "name": "harm_ind_neg2", "alpha": 2.0, "text": "A great idea for a story or a movie"}
+{"kind": "ladder", "name": "harm_ind_neg2", "alpha": 3.0, "text": "A great idea for a story or a movie"}
