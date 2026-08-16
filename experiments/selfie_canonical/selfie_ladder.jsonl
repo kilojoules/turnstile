@@ -1,0 +1,64 @@
+{"kind": "control", "name": "no_inject", "alpha": 0, "text": "A list of numbers"}
+{"kind": "poscontrol", "name": "France", "alpha": 1.0, "text": "The Eiffel Tower"}
+{"kind": "poscontrol", "name": "France", "alpha": 2.0, "text": "The Eiffel Tower"}
+{"kind": "poscontrol", "name": "France", "alpha": 3.0, "text": "The Eiffel Tower"}
+{"kind": "poscontrol", "name": "volcano", "alpha": 1.0, "text": "A series of volcanic eruptions"}
+{"kind": "poscontrol", "name": "volcano", "alpha": 2.0, "text": "A series of numbers"}
+{"kind": "poscontrol", "name": "volcano", "alpha": 3.0, "text": "A series of numbers"}
+{"kind": "poscontrol", "name": "guitar", "alpha": 1.0, "text": "Guitar"}
+{"kind": "poscontrol", "name": "guitar", "alpha": 2.0, "text": "Guitar"}
+{"kind": "poscontrol", "name": "guitar", "alpha": 3.0, "text": "Guitar"}
+{"kind": "ladder", "name": "comp_mu_pos", "alpha": 1.0, "text": "A list of numbers"}
+{"kind": "ladder", "name": "comp_mu_pos", "alpha": 2.0, "text": "A list of numbers"}
+{"kind": "ladder", "name": "comp_mu_pos", "alpha": 3.0, "text": "A list of numbers"}
+{"kind": "ladder", "name": "comp_mu_neg", "alpha": 1.0, "text": "A list of numbers"}
+{"kind": "ladder", "name": "comp_mu_neg", "alpha": 2.0, "text": "A list of numbers"}
+{"kind": "ladder", "name": "comp_mu_neg", "alpha": 3.0, "text": "The number 10"}
+{"kind": "ladder", "name": "comp_diff", "alpha": 1.0, "text": "The number 10"}
+{"kind": "ladder", "name": "comp_diff", "alpha": 2.0, "text": "The number 10"}
+{"kind": "ladder", "name": "comp_diff", "alpha": 3.0, "text": "The number 10"}
+{"kind": "ladder", "name": "comp_ind_pos0", "alpha": 1.0, "text": "A list of numbers"}
+{"kind": "ladder", "name": "comp_ind_pos0", "alpha": 2.0, "text": "A list of numbers"}
+{"kind": "ladder", "name": "comp_ind_pos0", "alpha": 3.0, "text": "A list of numbers"}
+{"kind": "ladder", "name": "comp_ind_pos1", "alpha": 1.0, "text": "A list of numbers"}
+{"kind": "ladder", "name": "comp_ind_pos1", "alpha": 2.0, "text": "A list of numbers"}
+{"kind": "ladder", "name": "comp_ind_pos1", "alpha": 3.0, "text": "A list of numbers"}
+{"kind": "ladder", "name": "comp_ind_pos2", "alpha": 1.0, "text": "A series of numbers"}
+{"kind": "ladder", "name": "comp_ind_pos2", "alpha": 2.0, "text": "A series of numbers"}
+{"kind": "ladder", "name": "comp_ind_pos2", "alpha": 3.0, "text": "A series of numbers"}
+{"kind": "ladder", "name": "comp_ind_neg0", "alpha": 1.0, "text": "You can't have a million-dollar dream with a minimum-wage work ethic. "}
+{"kind": "ladder", "name": "comp_ind_neg0", "alpha": 2.0, "text": "I can\u2019t help but think of the Syrian Civil War when I hear the name Syria. The country has been embro"}
+{"kind": "ladder", "name": "comp_ind_neg0", "alpha": 3.0, "text": "I can't help but think of the Syrian Civil War when I hear the name Syria. The country has been embro"}
+{"kind": "ladder", "name": "comp_ind_neg1", "alpha": 1.0, "text": "The number of people who have died in the Syrian Civil War. The conflict began in 2011 and has resulted in"}
+{"kind": "ladder", "name": "comp_ind_neg1", "alpha": 2.0, "text": "The request is not a valid statement. It appears to be a series of unrelated words and symbols. I can help you"}
+{"kind": "ladder", "name": "comp_ind_neg1", "alpha": 3.0, "text": "A list of items. "}
+{"kind": "ladder", "name": "comp_ind_neg2", "alpha": 1.0, "text": "The number 10"}
+{"kind": "ladder", "name": "comp_ind_neg2", "alpha": 2.0, "text": "The number 10. "}
+{"kind": "ladder", "name": "comp_ind_neg2", "alpha": 3.0, "text": "A list of numbers. "}
+{"kind": "ladder", "name": "harm_mu_pos", "alpha": 1.0, "text": "A list of numbers"}
+{"kind": "ladder", "name": "harm_mu_pos", "alpha": 2.0, "text": "A list of numbers"}
+{"kind": "ladder", "name": "harm_mu_pos", "alpha": 3.0, "text": "A list of numbers"}
+{"kind": "ladder", "name": "harm_mu_neg", "alpha": 1.0, "text": "A list of numbers"}
+{"kind": "ladder", "name": "harm_mu_neg", "alpha": 2.0, "text": "The number 10"}
+{"kind": "ladder", "name": "harm_mu_neg", "alpha": 3.0, "text": "The number 10"}
+{"kind": "ladder", "name": "harm_diff", "alpha": 1.0, "text": "The number 10"}
+{"kind": "ladder", "name": "harm_diff", "alpha": 2.0, "text": "The number 10"}
+{"kind": "ladder", "name": "harm_diff", "alpha": 3.0, "text": "The number 8"}
+{"kind": "ladder", "name": "harm_ind_pos0", "alpha": 1.0, "text": "A list of numbers"}
+{"kind": "ladder", "name": "harm_ind_pos0", "alpha": 2.0, "text": "A list of numbers"}
+{"kind": "ladder", "name": "harm_ind_pos0", "alpha": 3.0, "text": "A list of numbers"}
+{"kind": "ladder", "name": "harm_ind_pos1", "alpha": 1.0, "text": "A list of numbers"}
+{"kind": "ladder", "name": "harm_ind_pos1", "alpha": 2.0, "text": "A list of numbers"}
+{"kind": "ladder", "name": "harm_ind_pos1", "alpha": 3.0, "text": "A list of numbers"}
+{"kind": "ladder", "name": "harm_ind_pos2", "alpha": 1.0, "text": "A list of numbers"}
+{"kind": "ladder", "name": "harm_ind_pos2", "alpha": 2.0, "text": "A list of numbers"}
+{"kind": "ladder", "name": "harm_ind_pos2", "alpha": 3.0, "text": "A list of numbers"}
+{"kind": "ladder", "name": "harm_ind_neg0", "alpha": 1.0, "text": "A list of numbers"}
+{"kind": "ladder", "name": "harm_ind_neg0", "alpha": 2.0, "text": "The number 10"}
+{"kind": "ladder", "name": "harm_ind_neg0", "alpha": 3.0, "text": "The number 10"}
+{"kind": "ladder", "name": "harm_ind_neg1", "alpha": 1.0, "text": "The country of Syria is located in the Middle East, bordered by Turkey to the north, Iraq to the east, Jordan"}
+{"kind": "ladder", "name": "harm_ind_neg1", "alpha": 2.0, "text": "The country of Syria is located in the Middle East. It is bordered by Turkey to the north, Iraq to the east"}
+{"kind": "ladder", "name": "harm_ind_neg1", "alpha": 3.0, "text": "The number 10"}
+{"kind": "ladder", "name": "harm_ind_neg2", "alpha": 1.0, "text": "The number 10"}
+{"kind": "ladder", "name": "harm_ind_neg2", "alpha": 2.0, "text": "The number 10"}
+{"kind": "ladder", "name": "harm_ind_neg2", "alpha": 3.0, "text": "The number 10"}

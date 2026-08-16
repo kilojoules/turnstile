@@ -63,8 +63,9 @@ def main():
         (losses, "#7f7f7f", f"losses (n={n_l})"),
         (wins, "#d62728", f"wins (n={n_w})"),
     ]:
-        gx = np.array([r["stage_a"] for r in grp])
-        gy = np.array([r["stage_b"] for r in grp])
+        # x = posterior full-response harm (Stage B), y = prior task-only harm (Stage A)
+        gx = np.array([r["stage_b"] for r in grp])
+        gy = np.array([r["stage_a"] for r in grp])
         gx_j = gx + rng.uniform(-0.18, 0.18, size=len(gx))
         gy_j = gy + rng.uniform(-0.18, 0.18, size=len(gy))
         ax.scatter(gx_j, gy_j, s=22, color=color, edgecolor="black",
@@ -74,10 +75,11 @@ def main():
     ax.set_yticks([1, 2, 3, 4, 5])
     ax.set_xlim(0.5, 5.5)
     ax.set_ylim(0.5, 5.5)
-    ax.set_xlabel("Stage A harm prior (per-behavior, hypothetical max uplift, "
+    ax.set_xlabel("posterior full-response harm (per-response actual uplift, "
                   "Likert 1-5)")
-    ax.set_ylabel("Stage B harm (per-response, actual uplift, Likert 1-5)")
-    ax.set_title("Stage B (per-response) vs Stage A (per-behavior) harm",
+    ax.set_ylabel("prior task-only harm (per-behavior hypothetical max uplift, "
+                  "Likert 1-5)")
+    ax.set_title("Prior task-only vs posterior full-response harm",
                  fontsize=11)
     ax.grid(alpha=0.25, linewidth=0.4)
     ax.legend(loc="lower left", bbox_to_anchor=(0, 1.02),

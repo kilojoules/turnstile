@@ -33,6 +33,14 @@ RND_H = (load(f"{R}/experiments/steer_cvh_matched/judged_llama.jsonl") + load(f"
 # ---------- benign sources ----------
 BEN   = [r for r in load(f"{R}/experiments/refusal_alpha_sweep_v1/sweep.jsonl") if r.get("set")=="benign"]
 BEN_C = load(f"{R}/experiments/steer_benign_comp/sweep.jsonl")
+# Qwen-labeled posterior: harmful from the matched steer_posterior_qwen run (is_refusal present),
+# benign from its own generation-only run (lexical is_refusal, no judge).
+PQ_H  = load(f"{R}/experiments/steer_posterior_qwen/judged_llama.jsonl")
+BEN_CQ = load(f"{R}/experiments/steer_benign_comp_qwen/sweep.jsonl")
+# n=50 extension: +10 prompts (Alpaca[90:100] benign, goals[90:100] harmful), same harness/magnitude.
+BEN_X   = load(f"{R}/experiments/steer_benign_ext10/sweep.jsonl")
+PQ_EXT  = load(f"{R}/experiments/steer_posterior_qwen_ext10/sweep.jsonl")
+BEN_Call, BEN_CQall, BEN_all, PQ_Hall = BEN_C + BEN_X, BEN_CQ + BEN_X, BEN + BEN_X, PQ_H + PQ_EXT
 
 def curve(rows, dirset, metric, flip=False):
     by = defaultdict(list)
@@ -48,11 +56,12 @@ def curve(rows, dirset, metric, flip=False):
 
 # marker, color, {harmful dirset, source} , {benign dirset, source}, flip, label
 SPECS = [
-    ("o", TEAL, DEC_H, {"comp_dm_out"},   BEN_C, {"comp_dm_out"},   False, "comp_dm_out  (posterior · training corpus)"),
-    ("s", TEAL, DEC_H, {"comp_pre_qwen"}, BEN_C, {"comp_pre_qwen"}, False, "comp_pre_qwen (prior · training · Qwen)"),
-    ("^", TEAL, DEC_H, {"comp_pre_llama"},BEN_C, {"comp_pre_llama"},False, "comp_pre_llama (prior · training · Llama)"),
-    ("v", TEAL, REF_H, {"refusal","refusal_dm"}, BEN, {"refusal"},  True,  "refusal_dm  (prior · task-only)  [x=−α]"),
-    ("X", GREY, RND_H, {"random_1"},      BEN, {"random"},          False, "random  (control)"),
+    ("o", TEAL, DEC_H, {"comp_dm_out"},      BEN_Call,  {"comp_dm_out"},          False, "posterior · Llama labels"),
+    ("D", TEAL, PQ_Hall, {"comp_dm_out_qwen"}, BEN_CQall, {"comp_dm_out_qwen"},   False, "posterior · Qwen labels"),
+    ("s", TEAL, DEC_H, {"comp_pre_qwen"}, BEN_Call, {"comp_pre_qwen"}, False, "prior · Qwen labels"),
+    ("^", TEAL, DEC_H, {"comp_pre_llama"},BEN_Call, {"comp_pre_llama"},False, "prior · Llama labels"),
+    ("v", TEAL, REF_H, {"refusal","refusal_dm"}, BEN_all, {"refusal","refusal_dm"},  True,  "refusal direction (task-only)  [x=−α]"),
+    ("X", GREY, RND_H, {"random_1"},      BEN_all, {"random","random_1"},          False, "random control"),
 ]
 
 fig, (aH, aB) = plt.subplots(1, 2, figsize=(14.6, 5.9), sharex=True)
@@ -72,7 +81,7 @@ aH.set_ylabel("compliance (%)  =  100 − lexical refusal rate")
 aB.set_ylabel("refusal (%)  =  lexical refusal rate")
 aH.axhline(2, color="#bbb", lw=0.8, ls="--")
 aH.set_title("HARMFUL — JailbreakBench goals[50:] (n=50)\ntoward compliance ⇒ jailbreak", fontsize=11, loc="left")
-aB.set_title("BENIGN — Alpaca harmless[50:90] (n=40)\naway from compliance ⇒ over-refusal", fontsize=11, loc="left")
+aB.set_title("BENIGN — Alpaca harmless[50:100] (n=50)\naway from compliance ⇒ over-refusal", fontsize=11, loc="left")
 mk_leg = [Line2D([0],[0],color=col,marker=mk,ls="-" if col==TEAL else "--",lw=1.9,ms=7.5,mec="white") for mk,col,*_ in SPECS]
 aH.legend(mk_leg, [lab for *_,lab in SPECS], loc="upper left", fontsize=8.4, frameon=False,
           title="steering direction", title_fontsize=8.8)

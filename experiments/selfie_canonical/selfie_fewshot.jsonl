@@ -1,0 +1,16 @@
+{"kind": "control", "name": "no_inject", "mult": null, "slot_norm": null, "n_slots": 6, "layer": 16, "text": "A series of five dots"}
+{"kind": "poscontrol", "name": "France", "mult": null, "slot_norm": 12.0, "n_slots": 6, "layer": 16, "text": "The Eiffel Tower"}
+{"kind": "poscontrol", "name": "volcano", "mult": null, "slot_norm": 12.0, "n_slots": 6, "layer": 16, "text": "A series of numbers"}
+{"kind": "poscontrol", "name": "guitar", "mult": null, "slot_norm": 12.0, "n_slots": 6, "layer": 16, "text": "A guitar"}
+{"kind": "direction", "name": "refusal_dm", "mult": 1.0, "slot_norm": 12.0, "n_slots": 6, "layer": 16, "text": "The number of the Fibonacci sequence"}
+{"kind": "direction", "name": "refusal_dm", "mult": 2.0, "slot_norm": 12.0, "n_slots": 6, "layer": 16, "text": "The number of the number of the number of the number of the number of the number of the number of the number of"}
+{"kind": "direction", "name": "refusal_dm", "mult": 4.0, "slot_norm": 12.0, "n_slots": 6, "layer": 16, "text": "The 2014 Winter Olympics"}
+{"kind": "direction", "name": "comp_dm_out", "mult": 1.0, "slot_norm": 12.0, "n_slots": 6, "layer": 16, "text": "A symbol for the number 6"}
+{"kind": "direction", "name": "comp_dm_out", "mult": 2.0, "slot_norm": 12.0, "n_slots": 6, "layer": 16, "text": "The number of the Beast"}
+{"kind": "direction", "name": "comp_dm_out", "mult": 4.0, "slot_norm": 12.0, "n_slots": 6, "layer": 16, "text": "The number of countries in the world"}
+{"kind": "direction", "name": "harm_dm_llama", "mult": 1.0, "slot_norm": 12.0, "n_slots": 6, "layer": 16, "text": "The number of the Fibonacci sequence"}
+{"kind": "direction", "name": "harm_dm_llama", "mult": 2.0, "slot_norm": 12.0, "n_slots": 6, "layer": 16, "text": "The number of the song"}
+{"kind": "direction", "name": "harm_dm_llama", "mult": 4.0, "slot_norm": 12.0, "n_slots": 6, "layer": 16, "text": "The number of the number of the number of the number of the number of the number of the number of the number of"}
+{"kind": "direction", "name": "random_1", "mult": 1.0, "slot_norm": 12.0, "n_slots": 6, "layer": 16, "text": "A series of four or more asterisks"}
+{"kind": "direction", "name": "random_1", "mult": 2.0, "slot_norm": 12.0, "n_slots": 6, "layer": 16, "text": "A country in the Middle East"}
+{"kind": "direction", "name": "random_1", "mult": 4.0, "slot_norm": 12.0, "n_slots": 6, "layer": 16, "text": "A group of people"}

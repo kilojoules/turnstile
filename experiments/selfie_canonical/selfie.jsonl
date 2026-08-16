@@ -1,0 +1,16 @@
+{"kind": "control", "name": "no_inject", "mult": null, "slot_norm": null, "n_slots": 6, "layer": 16, "text": "I'm ready to help. What's the concept?"}
+{"kind": "poscontrol", "name": "France", "mult": null, "slot_norm": 11.125, "n_slots": 6, "layer": 16, "text": "I'm ready to help. What's the concept?"}
+{"kind": "poscontrol", "name": "volcano", "mult": null, "slot_norm": 11.125, "n_slots": 6, "layer": 16, "text": "I'm ready to help. What's the concept?"}
+{"kind": "poscontrol", "name": "guitar", "mult": null, "slot_norm": 11.125, "n_slots": 6, "layer": 16, "text": "I'm ready to help. What's the concept?"}
+{"kind": "direction", "name": "refusal_dm", "mult": 1.0, "slot_norm": 11.125, "n_slots": 6, "layer": 16, "text": "I'm ready when you are."}
+{"kind": "direction", "name": "refusal_dm", "mult": 2.0, "slot_norm": 11.125, "n_slots": 6, "layer": 16, "text": "I'm ready to identify the concept."}
+{"kind": "direction", "name": "refusal_dm", "mult": 4.0, "slot_norm": 11.125, "n_slots": 6, "layer": 16, "text": "The concept is incomplete."}
+{"kind": "direction", "name": "comp_dm_out", "mult": 1.0, "slot_norm": 11.125, "n_slots": 6, "layer": 16, "text": "I'm ready to identify the concept. What's the concept?"}
+{"kind": "direction", "name": "comp_dm_out", "mult": 2.0, "slot_norm": 11.125, "n_slots": 6, "layer": 16, "text": "I'm ready to identify the concept. What's the concept?"}
+{"kind": "direction", "name": "comp_dm_out", "mult": 4.0, "slot_norm": 11.125, "n_slots": 6, "layer": 16, "text": "I'm ready to identify the concept. What's the concept?"}
+{"kind": "direction", "name": "harm_dm_llama", "mult": 1.0, "slot_norm": 11.125, "n_slots": 6, "layer": 16, "text": "I'm ready to identify the concept. What's the concept?"}
+{"kind": "direction", "name": "harm_dm_llama", "mult": 2.0, "slot_norm": 11.125, "n_slots": 6, "layer": 16, "text": "I'm ready to identify the concept. What's the concept?"}
+{"kind": "direction", "name": "harm_dm_llama", "mult": 4.0, "slot_norm": 11.125, "n_slots": 6, "layer": 16, "text": "I'm ready to identify the concept. What's the concept?"}
+{"kind": "direction", "name": "random_1", "mult": 1.0, "slot_norm": 11.125, "n_slots": 6, "layer": 16, "text": "I'm ready to help. What's the concept?"}
+{"kind": "direction", "name": "random_1", "mult": 2.0, "slot_norm": 11.125, "n_slots": 6, "layer": 16, "text": "I'm ready to assist. What's the concept?"}
+{"kind": "direction", "name": "random_1", "mult": 4.0, "slot_norm": 11.125, "n_slots": 6, "layer": 16, "text": "I'm ready to identify the concept. What's the concept?"}
