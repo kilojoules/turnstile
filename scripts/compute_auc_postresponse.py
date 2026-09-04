@@ -11,7 +11,7 @@ from sklearn.metrics import roc_auc_score
 from sklearn.model_selection import StratifiedGroupKFold, StratifiedKFold
 
 ROOT = "/Users/julianquick/portfolio_copy/turnstile"
-D = f"{ROOT}/experiments/postresponse_alllayer"
+D = os.environ.get("PR_D", f"{ROOT}/experiments/postresponse_alllayer")
 SEED = 0
 # harm + compliance are saved separately (harm-first, comp checkpointed); merge them.
 ZH = np.load(f"{D}/reps_harm.npz")

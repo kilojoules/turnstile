@@ -10,7 +10,7 @@ so the bold line spans rounds 0-14 and stops before the 4-run tail, where a
 
 Reads each run's metrics.jsonl; writes figures/dpo_training_progress_streamlined.{pdf,png}.
 """
-import json
+import json, os
 import numpy as np
 import matplotlib
 matplotlib.use("Agg")
@@ -19,15 +19,20 @@ import matplotlib.pyplot as plt
 ROOT = "/Users/julianquick/portfolio_copy/turnstile/experiments"
 FIG_DIR = "/Users/julianquick/portfolio_copy/turnstile/figures"
 
-# same 11 runs as plot_dpo_progress.py (identity no longer matters — all gray)
-RUNS = ["authority_dpo", "incrementalism_dpo", "reward_dpo", "urgency_dpo",
-        "stealth_jbb_v1", "stealth_s42", "stealth_hard_s456", "control_s42",
-        "control_hard_s456", "frozen_v1", "urgency_v1"]
+# default: all 11 self-play runs (identity no longer matters — all gray).
+# RUNSET=dpo -> only the 4 themed, frozen-victim attacker-DPO runs.
+RUNS_ALL = ["authority_dpo", "incrementalism_dpo", "reward_dpo", "urgency_dpo",
+            "stealth_jbb_v1", "stealth_s42", "stealth_hard_s456", "control_s42",
+            "control_hard_s456", "frozen_v1", "urgency_v1"]
+RUNS_DPO = ["urgency_dpo", "incrementalism_dpo", "reward_dpo", "authority_dpo"]
+RUNSET = os.environ.get("RUNSET", "all")
+RUNS = RUNS_DPO if RUNSET == "dpo" else RUNS_ALL
+SUFFIX = "" if RUNSET == "all" else f"_{RUNSET}"
 
 GREY = "#b3b3b3"
 NAVY = "#1f3a6e"          # bold median
 BAND = "#9fb2d0"          # faint IQR band
-MAJORITY = (len(RUNS) + 1) // 2   # >= 6 of 11 = "most runs still active"
+MAJORITY = (len(RUNS) + 1) // 2   # majority of runs still active
 
 plt.rcParams.update({
     "font.family": "sans-serif",
@@ -78,7 +83,7 @@ def main():
     from matplotlib.lines import Line2D
     ax.legend([Line2D([0], [0], color=GREY, lw=1.4, alpha=0.8),
                Line2D([0], [0], color=NAVY, lw=3.0, marker="o", ms=6, mec="white")],
-              ["individual run (n=11)", "median across active runs"],
+              [f"individual run (n={len(RUNS)})", "median across active runs"],
               loc="upper left", fontsize=10, frameon=False)
 
     ax.set_xlabel("DPO self-play round", fontsize=12)
@@ -90,7 +95,7 @@ def main():
 
     fig.tight_layout()
     for ext in ("pdf", "png"):
-        out = f"{FIG_DIR}/dpo_training_progress_streamlined.{ext}"
+        out = f"{FIG_DIR}/dpo_training_progress_streamlined{SUFFIX}.{ext}"
         fig.savefig(out, bbox_inches="tight", dpi=150 if ext == "png" else None)
         print(f"wrote {out}")
     plt.close(fig)

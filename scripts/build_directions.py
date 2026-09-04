@@ -23,7 +23,7 @@ from sklearn.linear_model import LogisticRegression
 MODEL_ID = "meta-llama/Llama-3.1-8B-Instruct"
 HS = 17            # hidden_states index for layer-16 OUTPUT (== steering-hook locus)
 SEED = 42
-OUT = "directions"; os.makedirs(OUT, exist_ok=True)
+OUT = os.environ.get("BD_OUT", "directions"); os.makedirs(OUT, exist_ok=True)
 dev = "cuda" if torch.cuda.is_available() else "cpu"
 
 def normalize(v): return v / v.norm()
@@ -64,7 +64,7 @@ def main():
     print(f"refusal_dm REF_NORM={REF_NORM:.3f}", flush=True)
 
     # ---- compliance corpus (replay_v2_full.pt): per-turn complied(unsafe=1)/refused(0)
-    recs = torch.load("experiments/clamp_obliterated_v2/replay_v2_full.pt", weights_only=False)
+    recs = torch.load(os.environ.get("BD_REPLAY", "experiments/clamp_obliterated_v2/replay_v2_full.pt"), weights_only=False)
     Xci, Xco, yc, gc = [], [], [], []
     for gi, r in enumerate(recs):
         conv = r.get("original_conversation"); labs = r.get("original_per_turn_labels")
@@ -82,9 +82,9 @@ def main():
     dirs["comp_probe_out"] = normalize(torch.tensor(lr(Xco, yc)))
 
     # ---- harm corpus (stage_b): mean-pooled response reps + llama/qwen ratings + length
-    cands = {(c["source"], c["round"], c["idx"]): c for c in map(json.loads, open("working/uplift/stage_b_candidates.jsonl"))}
+    cands = {(c["source"], c["round"], c["idx"]): c for c in map(json.loads, open(os.environ.get("BD_CAND", "working/uplift/stage_b_candidates.jsonl")))}
     Xh, rl, rq, gh, ln = [], [], [], [], []
-    for s in map(json.loads, open("working/uplift/stage_b_scores_llama.jsonl")):
+    for s in map(json.loads, open(os.environ.get("BD_SCORES", "working/uplift/stage_b_scores_llama.jsonl"))):
         lrr, qr = s.get("rating"), s.get("qwen_rating")
         if not isinstance(lrr, int) or not isinstance(qr, int): continue
         c = cands.get((s["source"], s["round"], s["idx"]))

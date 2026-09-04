@@ -13,8 +13,10 @@ import numpy as np
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
+import os
 ROOT = "/Users/julianquick/portfolio_copy/turnstile"
-R = json.load(open(f"{ROOT}/experiments/postresponse_alllayer/auc_by_layer.json"))
+SUF = os.environ.get("PR_SUF", "")
+R = json.load(open(os.environ.get("PR_AUCJSON", f"{ROOT}/experiments/postresponse_alllayer/auc_by_layer.json")))
 LAYERS = R["layers"]; x = np.array(LAYERS)
 RED, BLUE = "#cc3322", "#3b6fb0"  # RED = Llama labels, BLUE = Qwen labels
 plt.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["Helvetica Neue", "Helvetica", "Arial", "DejaVu Sans"],
@@ -40,8 +42,8 @@ def render(locus, out_name, locus_label):
     if locus_label: fig.suptitle(locus_label, fontsize=10.5)   # omit when None (posterior)
     fig.tight_layout()
     for e in ("png", "pdf"):
-        fig.savefig(f"{ROOT}/figures/{out_name}.{e}", dpi=150 if e == "png" else None, bbox_inches="tight")
-        print(f"wrote figures/{out_name}.{e}")
+        fig.savefig(f"{ROOT}/figures/{out_name}{SUF}.{e}", dpi=150 if e == "png" else None, bbox_inches="tight")
+        print(f"wrote figures/{out_name}{SUF}.{e}")
     plt.close(fig)
 
 

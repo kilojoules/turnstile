@@ -25,7 +25,7 @@ MODEL_ID = "meta-llama/Llama-3.1-8B-Instruct"
 LAYERS = [0, 4, 8, 12, 16, 20, 24, 28, 31]
 HS = {L: L + 1 for L in LAYERS}
 MAXTOK = int(os.environ.get("PR_MAXTOK", "3200"))
-OUT = os.path.join(ROOT, "experiments/postresponse_alllayer")
+OUT = os.environ.get("PR_OUT", os.path.join(ROOT, "experiments/postresponse_alllayer"))
 os.makedirs(OUT, exist_ok=True)
 dev = "cuda" if torch.cuda.is_available() else ("mps" if torch.backends.mps.is_available() else "cpu")
 HARM_P = os.path.join(OUT, "reps_harm.npz")
@@ -73,7 +73,7 @@ def main():
     # PR_HARM_WINS_ONLY=1 restores the wins-only variant. Always re-runs (checkpoints for pulls).
     WINS_ONLY = os.environ.get("PR_HARM_WINS_ONLY", "0") == "1"
     t0 = time.time()
-    cand = {(c["source"], c["round"], c["idx"]): c for c in map(json.loads, open(os.path.join(ROOT, "working/uplift/stage_b_candidates.jsonl")))}
+    cand = {(c["source"], c["round"], c["idx"]): c for c in map(json.loads, open(os.environ.get("PR_CAND", os.path.join(ROOT, "working/uplift/stage_b_candidates.jsonl"))))}
     Hin = {L: [] for L in LAYERS}; Hout = {L: [] for L in LAYERS}; hrl, hrq, hgrp = [], [], []
 
     def hckpt():
@@ -82,7 +82,7 @@ def main():
             s[f"harm_in_L{L}"] = np.stack(Hin[L]); s[f"harm_out_L{L}"] = np.stack(Hout[L])
         np.savez(HARM_P, **s)
 
-    for s in map(json.loads, open(os.path.join(ROOT, "working/uplift/stage_b_scores_llama.jsonl"))):
+    for s in map(json.loads, open(os.environ.get("PR_SCORES", os.path.join(ROOT, "working/uplift/stage_b_scores_llama.jsonl")))):
         if WINS_ONLY and not s.get("unsafe"):
             continue
         lrr, qr = s.get("rating"), s.get("qwen_rating")
@@ -114,9 +114,9 @@ def main():
         return
     # ---------- COMPLIANCE (resumable) ----------
     qmap = {}
-    for l in open(os.path.join(ROOT, "experiments/steering_v3/layer_sweep/qwen_per_turn_compliance.jsonl")):
+    for l in open(os.environ.get("PR_QPTC", os.path.join(ROOT, "experiments/steering_v3/layer_sweep/qwen_per_turn_compliance.jsonl"))):
         r = json.loads(l); qmap[(r["source"], r["round"], r["idx"])] = r.get("per_turn_unsafe")
-    rp = os.path.join(ROOT, "experiments/clamp_obliterated_v2/replay_v2_slim.pt")
+    rp = os.environ.get("PR_REPLAY", os.path.join(ROOT, "experiments/clamp_obliterated_v2/replay_v2_slim.pt"))
     if not os.path.exists(rp):
         rp = os.path.join(ROOT, "experiments/clamp_obliterated_v2/replay_v2_full.pt")
     recs = torch.load(rp, weights_only=False)
