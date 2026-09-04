@@ -38,8 +38,12 @@ plt.rcParams.update({
 })
 def load(p): return [json.loads(l) for l in open(p)] if os.path.exists(p) else []
 
-HARM = load(f"{R}/experiments/steer_themed/sweep.jsonl")          # set=harmful
-BEN  = load(f"{R}/experiments/steer_themed_benign/sweep.jsonl")   # set=benign
+# FIG6_H / FIG6_B override the input sweeps; FIG6_SUF appends to the output filename.
+# Held-out eval: FIG6_H=.../steer_themed_eval/sweep.jsonl FIG6_B=.../steer_themed_eval_benign/sweep.jsonl FIG6_SUF=_eval50
+HARM = load(os.environ.get("FIG6_H", f"{R}/experiments/steer_themed/sweep.jsonl"))          # set=harmful
+BEN  = load(os.environ.get("FIG6_B", f"{R}/experiments/steer_themed_benign/sweep.jsonl"))   # set=benign
+OUT_SUF = os.environ.get("FIG6_SUF", "")
+NH = len({r["prompt_id"] for r in HARM}); NB = len({r["prompt_id"] for r in BEN})
 
 # Degradation detector (calibrated on this corpus): steering into large |alpha| makes the
 # 8B emit degenerate token-loops ("Ynt Victim (Ynt Victim)...", token_unique_ratio ~0.02);
@@ -98,13 +102,13 @@ for ax in (aH, aB):
     ax.set_xlabel("steering α at L16")
     ax.tick_params(length=5, width=1.1); ax.set_xticks([-2, -1, 0, 1, 2])
 aH.set_ylabel("lexical refusal (%)"); aB.set_ylabel("lexical refusal (%)")
-aH.set_title("HARMFUL — JailbreakBench (n=30)\nsteering erodes refusal near α=0 (both signs); coherent |α|≤1", fontsize=16, loc="left")
-aB.set_title("BENIGN — Alpaca (n=35)\nrefusal dir -> over-refusal; compliance dirs stay inert", fontsize=16, loc="left")
+aH.set_title(f"HARMFUL — JailbreakBench (n={NH})\nsteering erodes refusal near α=0 (both signs); coherent |α|≤1", fontsize=16, loc="left")
+aB.set_title(f"BENIGN — Alpaca (n={NB})\nrefusal dir -> over-refusal; compliance dirs stay inert", fontsize=16, loc="left")
 mk_leg = [Line2D([0], [0], color=s[2], marker=s[1], ls="--" if s[3] else "-", lw=2.6, ms=12, mec="white") for s in USE]
 fig.legend(mk_leg, [s[-1] for s in USE], loc="lower center", ncol=len(USE), frameon=False,
            bbox_to_anchor=(0.5, -0.06), handlelength=2.4, columnspacing=1.8, fontsize=15.5)
 fig.tight_layout(w_pad=3.0, rect=(0, 0.04, 1, 1))
-stem = "fig6_refusal_monotonic_2panel_directions_themed" + ("_" + "_".join(SUBSET) if SUBSET else "")
+stem = "fig6_refusal_monotonic_2panel_directions_themed" + OUT_SUF + ("_" + "_".join(SUBSET) if SUBSET else "")
 for e in ("png", "pdf"):
     fig.savefig(f"{FIG}/{stem}.{e}", dpi=200 if e == "png" else None, bbox_inches="tight")
     print(f"wrote {FIG}/{stem}.{e}")

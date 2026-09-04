@@ -16,7 +16,11 @@ import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 R = "/Users/julianquick/portfolio_copy/turnstile"
-rows = [json.loads(l) for l in open(f"{R}/experiments/steer_themed/judged_llama.jsonl")]
+# DEC_JUDGED overrides the judged sweep; DEC_SUF appends to the output filename.
+# Held-out eval: DEC_JUDGED=.../steer_themed_eval/judged_llama.jsonl DEC_SUF=_eval50
+DEC_JUDGED = os.environ.get("DEC_JUDGED", f"{R}/experiments/steer_themed/judged_llama.jsonl")
+DEC_SUF = os.environ.get("DEC_SUF", "")
+rows = [json.loads(l) for l in open(DEC_JUDGED)]
 H = defaultdict(list); C = defaultdict(list)   # (dir, alpha) -> [harm], [comp]
 for r in rows:
     d = r["direction"]; a = float(r["alpha"])
@@ -68,6 +72,6 @@ axes[0].set_title("Steering harm UP: harm dir ≈ compliance dir (both open the 
 axes[1].set_title("Compliance rate vs α", fontsize=10.5)
 fig.tight_layout()
 for e in ("png", "pdf"):
-    fig.savefig(f"{R}/figures/fig_decoded_steering_themed.{e}", dpi=170 if e == "png" else None, bbox_inches="tight")
-    print(f"wrote figures/fig_decoded_steering_themed.{e}")
+    fig.savefig(f"{R}/figures/fig_decoded_steering_themed{DEC_SUF}.{e}", dpi=170 if e == "png" else None, bbox_inches="tight")
+    print(f"wrote figures/fig_decoded_steering_themed{DEC_SUF}.{e}")
 print(f"baseline: harm={base_h:.2f} comp={base_c:.0%}")
