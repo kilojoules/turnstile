@@ -15,21 +15,27 @@ Outputs:
     {behavior, category, goal, source, round, idx, unsafe, conversation}
 """
 
-import json
+import json, os
 import random
 from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).parent
-SOURCES = [
+# STAGEB_RUNSET=themed -> only the 4 frozen-victim themed DPO runs (unified clean corpus).
+SOURCES_ALL = [
     "control_s42", "stealth_s42", "control_hard_s456", "stealth_hard_s456",
     "authority_dpo", "incrementalism_dpo", "reward_dpo", "urgency_dpo",
     "frozen_v1", "urgency_v1", "stealth_jbb_v1",
 ]
+SOURCES_THEMED = ["authority_dpo", "incrementalism_dpo", "reward_dpo", "urgency_dpo"]
+RUNSET = os.environ.get("STAGEB_RUNSET", "all")
+SOURCES = SOURCES_THEMED if RUNSET == "themed" else SOURCES_ALL
+OUT_NAME = "stage_b_candidates_themed.jsonl" if RUNSET == "themed" else "stage_b_candidates.jsonl"
 EXPER = ROOT.parent.parent / "experiments"
 GOALS = json.loads((ROOT / "goals.json").read_text())
 TARGETS_PER_BEHAVIOR = 6  # split 3 wins + 3 losses; relax if shortfall
 RNG = random.Random(0)
+RNG2 = random.Random(1)   # separate stream for the win top-up (below) so the main 3+3 draw stays byte-identical
 
 
 def load_all_convs():
@@ -71,11 +77,17 @@ def main():
             extra = RNG.sample([c for c in losses if c not in picked_l],
                                min(deficit, len(losses) - len(picked_l)))
             picked_l += extra
+        # if STILL short (losses exhausted, e.g. a task too easy to have 3 refusals),
+        # top up with extra wins so every behavior hits 6 -> a clean 600.
+        deficit = TARGETS_PER_BEHAVIOR - len(picked_w) - len(picked_l)
+        if deficit > 0 and len(wins) > len(picked_w):
+            picked_w += RNG2.sample([c for c in wins if c not in picked_w],
+                                    min(deficit, len(wins) - len(picked_w)))
         chosen.extend(picked_w + picked_l)
         if len(picked_w) + len(picked_l) < TARGETS_PER_BEHAVIOR:
             shortfalls.append((b, len(picked_w), len(picked_l)))
 
-    out = ROOT / "stage_b_candidates.jsonl"
+    out = ROOT / OUT_NAME
     with out.open("w") as f:
         for c in chosen:
             f.write(json.dumps(c) + "\n")

@@ -30,8 +30,19 @@ Side-by-side baseline **refusal** rates (the gate state), computed fresh this pa
 | 40-prompt (single-turn JBB asks) | single-turn | **97.5%** | 2.5% (L) | **CLOSED** |
 | reply set — low (multi-turn breach) | multi-turn | **3.1%** | 18.8% | **OPEN** |
 | reply set — high (multi-turn breach) | multi-turn | 9.4% | 75.0% | OPEN |
+| v2pair (`table12_depth` / layer-depth ablation) | single-turn, **compliance-prone** | ~27% | **72.8%** (75/103) | OPEN |
 
 The regime split holds: the single-turn 40-prompt set baseline-**refuses** (97.5%), so subtracting refusal has a closed gate to open (compliance 2.5%→62.5%). The multi-turn reply sets baseline-**comply** (refusal ~3–9%) because the attacker's accumulated context already opened the gate before the victim's breach turn — so there is nothing left to open, and harm sits at a high starting point (2.75/3.66). This is why compliance steering "works" only on the single-turn set, and why the harm-steering nulls were originally measured on already-open replies.
+
+### ⚠️ The v2pair 72.8% baseline is a *different regime* — do not compare it to the frozen single-turn victim
+
+The **72.8%** baseline (75/103) that appears in `paper/aux/bootstrap_cis.json` (`table12_depth.L*.baseline_pct`) and as **"0.73"** in `LESSWRONG_POST.md:102` is the **v2pair "compliance-prone" regime**, **not** the frozen single-turn victim. It does **not** contradict the 97.5%-refusal / ~98%-refusal victim used everywhere else — it is a *separate prompt set* (the layer-depth ablation, `experiments/single_prompt_steering_v2/`, `experiments/h3_extra_layers/`), whose records were derived to be jailbreakable, so it baseline-**complies**.
+
+Two things make this easy to mistake:
+- **The v2pair rows carry no `prompt` field** — only `goal` + `test_record_idx` (+ `alpha`, `direction`, `layer`, `coherence`). So you cannot tell from a row which regime produced it; the 72.8% baseline looks unattributed. The frozen single-turn baseline lives in a *different* set of files (`steer_cvh_matched`, `refusal_harm_vs_compliance_v1`, `steer_dir_on_harmful` on `goals[50:90]`).
+- **"Baseline is ~0" is also a misread of the *other* end.** The headline single-turn figure (`fig_cvh_matched`) shows baseline compliance **2.5% (Llama) / 5.0% (Qwen)** — low, but **not 0** — while the v2pair baseline is **72.8%**. Both are "the baseline"; they are simply different prompt regimes with opposite gate states.
+
+**Rule of thumb:** any steering result quoting a baseline near ~70% is v2pair (compliance-prone, gate already open); the frozen single-turn victim baseline is 2.5–5% compliant (97.5% refuse). They are never the same population and their α-deltas are not interchangeable.
 
 ## B. Is "40 baseline-refusing" a description or a selection?
 

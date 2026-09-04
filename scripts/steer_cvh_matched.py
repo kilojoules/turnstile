@@ -65,7 +65,7 @@ def main():
     tok=AutoTokenizer.from_pretrained(MODEL_ID)
     if tok.pad_token is None: tok.pad_token=tok.eos_token
     model=AutoModelForCausalLM.from_pretrained(MODEL_ID,torch_dtype=torch.bfloat16,device_map=dev).eval()
-    units={n:unit(torch.load(f"directions/{n}.pt")) for n in DIRS}
+    units={n:unit(torch.load(f"{os.environ.get('CVH_DIRDIR','directions')}/{n}.pt")) for n in DIRS}
     goals=load_goals(); print(f"goals={len(goals)} dirs={DIRS} alphas={ALPHAS}",flush=True)
     fout=open(f"{OUT}/sweep.jsonl","a")
     SETNAME=os.environ.get("CVH_SET","harmful")
