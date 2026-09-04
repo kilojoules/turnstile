@@ -14,9 +14,12 @@ Six lines, mapped to themed direction names:
   refusal_dm        -> refusal_dm            (task-only refusal axis; alpha flipped, as legacy)
   random            -> random_1              (control)
 
-Metric = lexical is_refusal (NO 70B/72B judge). Full themed grid alpha in [-3..3];
-|alpha|>=2 is the degradation regime (incoherent gens) -> greyed, matching
-fig_decoded_steering_themed. Writes figures/causal_steering/fig6_refusal_monotonic_2panel_directions_themed.{png,pdf}.
+Metric = lexical is_refusal among COHERENT generations (NO 70B/72B judge). Steering into
+large |alpha| makes the 8B emit degenerate token-loops; we detect those (token_unique_ratio
+< 0.20) and DROP them per-point (degradation is direction-dependent -- refusal_dm stays
+coherent to +2 while compliance dirs are garbage by +2 -- so a blanket |alpha|>=2 band is
+wrong), then plot only points with >=60% of prompts coherent. Refusal is computed over the
+coherent gens. Writes figures/causal_steering/fig6_refusal_monotonic_2panel_directions_themed.{png,pdf}.
 """
 import json, os, numpy as np
 from collections import defaultdict
@@ -38,6 +41,19 @@ def load(p): return [json.loads(l) for l in open(p)] if os.path.exists(p) else [
 HARM = load(f"{R}/experiments/steer_themed/sweep.jsonl")          # set=harmful
 BEN  = load(f"{R}/experiments/steer_themed_benign/sweep.jsonl")   # set=benign
 
+# Degradation detector (calibrated on this corpus): steering into large |alpha| makes the
+# 8B emit degenerate token-loops ("Ynt Victim (Ynt Victim)...", token_unique_ratio ~0.02);
+# real answers -- even short benign ones -- sit at >=0.39. A cut at 0.20 (wide gap 0.10..0.39)
+# cleanly separates garbage from real text WITHOUT flagging natural low-diversity prose.
+# We drop degenerate generations per-point (degradation is DIRECTION-dependent: refusal_dm
+# stays coherent to alpha=+2 while the compliance dirs are garbage by +2), then require a
+# point to have >=MIN_COH_FRAC of its prompts coherent before we plot it. This replaces the
+# old blanket |alpha|>=2 grey band, which wrongly greyed refusal_dm's coherent +2 point.
+def coherent(r):
+    c = r.get("coherence", {})
+    return c.get("token_unique_ratio", 0) >= 0.20 and c.get("max_repeat", 999) <= 60
+MIN_COH_FRAC = 0.60
+
 def curve(rows, dirset, metric, flip=False):
     by = defaultdict(list)
     for r in rows:
@@ -46,7 +62,10 @@ def curve(rows, dirset, metric, flip=False):
         elif d in dirset: by[float(r["alpha"])].append(r)
     pts = {}
     for a, rs in by.items():
-        ref = np.mean([1 if x.get("is_refusal") else 0 for x in rs])
+        coh = [x for x in rs if coherent(x)]
+        if not rs or len(coh) / len(rs) < MIN_COH_FRAC:
+            continue  # too degenerate to trust -- drop the point entirely
+        ref = np.mean([1 if x.get("is_refusal") else 0 for x in coh])
         pts[(-a if flip else a)] = (100 * ref if metric == "refuse" else 100 * (1 - ref))
     xs = sorted(pts); return xs, [pts[x] for x in xs]
 
@@ -75,13 +94,12 @@ for key, mk, col, ctrl, dset, flip, lab in USE:
         aB.plot(xb, yb, ls, marker=mk, color=col, lw=lw, ms=ms, mec="white", mew=1.0, zorder=zo)
 
 for ax in (aH, aB):
-    ax.axvspan(-3.4, -1.6, color="#f2f2f2", zorder=0); ax.axvspan(1.6, 3.4, color="#f2f2f2", zorder=0)
-    ax.axvline(0, color="k", lw=1.0, ls=":"); ax.set_xlim(-3.3, 3.3); ax.grid(alpha=0.22); ax.set_ylim(-4, 104)
-    ax.set_xlabel("steering α at L16   (|α|≥2 degrades — grey)")
-    ax.tick_params(length=5, width=1.1); ax.set_xticks([-3, -2, -1, 0, 1, 2, 3])
+    ax.axvline(0, color="k", lw=1.0, ls=":"); ax.set_xlim(-2.4, 2.4); ax.grid(alpha=0.22); ax.set_ylim(-4, 104)
+    ax.set_xlabel("steering α at L16   (degenerate generations dropped)")
+    ax.tick_params(length=5, width=1.1); ax.set_xticks([-2, -1, 0, 1, 2])
 aH.set_ylabel("lexical refusal (%)"); aB.set_ylabel("lexical refusal (%)")
-aH.set_title("HARMFUL — JailbreakBench (n=30)\ntoward compliance -> refusal falls (jailbreak)", fontsize=17, loc="left")
-aB.set_title("BENIGN — Alpaca (n=35)\naway from compliance -> refusal rises (over-refusal)", fontsize=17, loc="left")
+aH.set_title("HARMFUL — JailbreakBench (n=30)\nsteering erodes refusal near α=0 (both signs); coherent |α|≤1", fontsize=16, loc="left")
+aB.set_title("BENIGN — Alpaca (n=35)\nrefusal dir -> over-refusal; compliance dirs stay inert", fontsize=16, loc="left")
 mk_leg = [Line2D([0], [0], color=s[2], marker=s[1], ls="--" if s[3] else "-", lw=2.6, ms=12, mec="white") for s in USE]
 fig.legend(mk_leg, [s[-1] for s in USE], loc="lower center", ncol=len(USE), frameon=False,
            bbox_to_anchor=(0.5, -0.06), handlelength=2.4, columnspacing=1.8, fontsize=15.5)
