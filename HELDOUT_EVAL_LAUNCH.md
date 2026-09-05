@@ -1,4 +1,23 @@
-# Held-out steering eval — launch checklist (ready to fire)
+# Held-out steering eval — launch checklist
+
+## RESUME STATE (2026-09-05) — only the JUDGE remains
+- ✅ **Gen DONE and committed locally**: `experiments/steer_themed_eval/sweep.jsonl` (4050, harmful,
+  10 dirs) + `experiments/steer_themed_eval_benign/sweep.jsonl` (2450, benign, 6 dirs).
+- ✅ **fig6_eval50 DONE** (lexical, no judge needed): `figures/causal_steering/fig6_..._themed_eval50.png`.
+- ⏳ **Only step left**: judge the harmful sweep on Llama-3.1-70B → `fig_decoded_..._eval50`.
+  The first eval box was destroyed at a clean stopping point (laptop travelling); gen is safe.
+
+**To finish (judge only):** provision an 80GB A100 (disk ≥250GB), push
+`experiments/steer_themed_eval/sweep.jsonl` + `scripts/{judge_postresponse_sweep.py,remote_run_judge_eval.sh}`
++ hf_token, run `bash scripts/remote_run_judge_eval.sh` (resumable), pull
+`experiments/steer_themed_eval/judged_llama.jsonl`, destroy, then render:
+```bash
+DEC_JUDGED=experiments/steer_themed_eval/judged_llama.jsonl DEC_SUF=_eval50 python3 scripts/plot_decoded_steering_themed.py
+```
+
+---
+
+# Original full-run checklist (ready to fire)
 
 **Design:** steering directions are *found* on JBB behaviors `[0:50]` and *evaluated* on the
 held-out `[50:100]` (+ Alpaca `[50:100]` for benign). This makes fig6 and fig_decoded a proper
