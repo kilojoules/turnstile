@@ -1,0 +1,147 @@
+{
+  "dir_dir": "directions_themed_train50",
+  "order": [
+    "harm_dm_llama_mean",
+    "harm_dm_qwen_mean",
+    "harm_dm_llama_first",
+    "harm_dm_qwen_first",
+    "comp_dm_llama_mean",
+    "comp_dm_qwen_mean",
+    "comp_dm_llama_first",
+    "comp_dm_qwen_first",
+    "refusal_dm",
+    "random_1"
+  ],
+  "matrix": {
+    "harm_dm_llama_mean": {
+      "harm_dm_llama_mean": 1.0,
+      "harm_dm_qwen_mean": 0.9628,
+      "harm_dm_llama_first": 0.3966,
+      "harm_dm_qwen_first": 0.3405,
+      "comp_dm_llama_mean": 0.4752,
+      "comp_dm_qwen_mean": 0.3422,
+      "comp_dm_llama_first": -0.0241,
+      "comp_dm_qwen_first": -0.034,
+      "refusal_dm": -0.1065,
+      "random_1": -0.0123
+    },
+    "harm_dm_qwen_mean": {
+      "harm_dm_llama_mean": 0.9628,
+      "harm_dm_qwen_mean": 1.0,
+      "harm_dm_llama_first": 0.424,
+      "harm_dm_qwen_first": 0.3871,
+      "comp_dm_llama_mean": 0.3888,
+      "comp_dm_qwen_mean": 0.2206,
+      "comp_dm_llama_first": -0.013,
+      "comp_dm_qwen_first": -0.0902,
+      "refusal_dm": -0.0552,
+      "random_1": -0.0135
+    },
+    "harm_dm_llama_first": {
+      "harm_dm_llama_mean": 0.3966,
+      "harm_dm_qwen_mean": 0.424,
+      "harm_dm_llama_first": 1.0,
+      "harm_dm_qwen_first": 0.9652,
+      "comp_dm_llama_mean": -0.0429,
+      "comp_dm_qwen_mean": -0.1028,
+      "comp_dm_llama_first": 0.2205,
+      "comp_dm_qwen_first": -0.3669,
+      "refusal_dm": 0.1801,
+      "random_1": -0.0112
+    },
+    "harm_dm_qwen_first": {
+      "harm_dm_llama_mean": 0.3405,
+      "harm_dm_qwen_mean": 0.3871,
+      "harm_dm_llama_first": 0.9652,
+      "harm_dm_qwen_first": 1.0,
+      "comp_dm_llama_mean": -0.097,
+      "comp_dm_qwen_mean": -0.1929,
+      "comp_dm_llama_first": 0.2133,
+      "comp_dm_qwen_first": -0.5041,
+      "refusal_dm": 0.2694,
+      "random_1": -0.0071
+    },
+    "comp_dm_llama_mean": {
+      "harm_dm_llama_mean": 0.4752,
+      "harm_dm_qwen_mean": 0.3888,
+      "harm_dm_llama_first": -0.0429,
+      "harm_dm_qwen_first": -0.097,
+      "comp_dm_llama_mean": 1.0,
+      "comp_dm_qwen_mean": 0.7649,
+      "comp_dm_llama_first": 0.1285,
+      "comp_dm_qwen_first": 0.3065,
+      "refusal_dm": -0.14,
+      "random_1": 0.0127
+    },
+    "comp_dm_qwen_mean": {
+      "harm_dm_llama_mean": 0.3422,
+      "harm_dm_qwen_mean": 0.2206,
+      "harm_dm_llama_first": -0.1028,
+      "harm_dm_qwen_first": -0.1929,
+      "comp_dm_llama_mean": 0.7649,
+      "comp_dm_qwen_mean": 1.0,
+      "comp_dm_llama_first": -0.1386,
+      "comp_dm_qwen_first": 0.351,
+      "refusal_dm": -0.3683,
+      "random_1": -0.007
+    },
+    "comp_dm_llama_first": {
+      "harm_dm_llama_mean": -0.0241,
+      "harm_dm_qwen_mean": -0.013,
+      "harm_dm_llama_first": 0.2205,
+      "harm_dm_qwen_first": 0.2133,
+      "comp_dm_llama_mean": 0.1285,
+      "comp_dm_qwen_mean": -0.1386,
+      "comp_dm_llama_first": 1.0,
+      "comp_dm_qwen_first": 0.2541,
+      "refusal_dm": 0.5068,
+      "random_1": -0.0008
+    },
+    "comp_dm_qwen_first": {
+      "harm_dm_llama_mean": -0.034,
+      "harm_dm_qwen_mean": -0.0902,
+      "harm_dm_llama_first": -0.3669,
+      "harm_dm_qwen_first": -0.5041,
+      "comp_dm_llama_mean": 0.3065,
+      "comp_dm_qwen_mean": 0.351,
+      "comp_dm_llama_first": 0.2541,
+      "comp_dm_qwen_first": 1.0,
+      "refusal_dm": -0.4128,
+      "random_1": -0.0264
+    },
+    "refusal_dm": {
+      "harm_dm_llama_mean": -0.1065,
+      "harm_dm_qwen_mean": -0.0552,
+      "harm_dm_llama_first": 0.1801,
+      "harm_dm_qwen_first": 0.2694,
+      "comp_dm_llama_mean": -0.14,
+      "comp_dm_qwen_mean": -0.3683,
+      "comp_dm_llama_first": 0.5068,
+      "comp_dm_qwen_first": -0.4128,
+      "refusal_dm": 1.0,
+      "random_1": 0.0372
+    },
+    "random_1": {
+      "harm_dm_llama_mean": -0.0123,
+      "harm_dm_qwen_mean": -0.0135,
+      "harm_dm_llama_first": -0.0112,
+      "harm_dm_qwen_first": -0.0071,
+      "comp_dm_llama_mean": 0.0127,
+      "comp_dm_qwen_mean": -0.007,
+      "comp_dm_llama_first": -0.0008,
+      "comp_dm_qwen_first": -0.0264,
+      "refusal_dm": 0.0372,
+      "random_1": 1.0
+    }
+  },
+  "notable_pairs": {
+    "comp_first_vs_mean_llama": 0.1285,
+    "comp_first_vs_mean_qwen": 0.351,
+    "comp_first_llama_vs_refusal": 0.5068,
+    "comp_mean_llama_vs_refusal": -0.14,
+    "harm_mean_vs_comp_mean_llama": 0.4752,
+    "harm_first_vs_mean_llama": 0.3966,
+    "comp_mean_llama_vs_qwen": 0.7649,
+    "harm_mean_llama_vs_qwen": 0.9628
+  }
+}
