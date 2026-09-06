@@ -43,3 +43,14 @@ harm) is the authoritative measure**; fig6's lexical version is the cheap proxy.
 Possible stricter gates if ever needed (not currently applied): an n-gram / bigram repeat
 rate (phrase-level loops that per-token `max_repeat` misses) or a gzip compression ratio.
 The older v2pair coherence dict carried `compress_ratio` and `max_bigram_repeat` for this.
+
+## Direction geometry (why prior·Llama steers the "wrong" way)
+See `figures/direction_cosine_matrix_themed.{png,json}` (`scripts/cosine_directions_themed.py`).
+Prior (first-token) compliance directions are not reliable compliance levers: `comp·first·L`
+is ~orthogonal to the posterior/mean direction (**cos 0.13**) and *aligned with refusal_dm*
+(**+0.51**), while `comp·mean` points away from refusal (**−0.14**). So +α on a prior comp
+direction steers toward refusal — its curve mirrors the posterior line. Prior comp dirs are
+also unstable across judges (`comp·first` Llama↔Qwen **0.25** vs `comp·mean` **0.76**). The
+mean/posterior directions are the causal handles; prior lines are shown as-is, not sign-corrected.
+The harm↔compliance entanglement (harm·mean ↔ comp·mean **0.34–0.48**) is what lets harm-steering
+open the gate.
