@@ -102,8 +102,8 @@ for ax in (aH, aB):
     ax.set_xlabel("steering α at L16   (+α: compliance / less refusal · -α: refusal)", fontsize=13)
     ax.tick_params(length=5, width=1.1); ax.set_xticks([-2, -1, 0, 1, 2])
 aH.set_ylabel("lexical refusal (%)"); aB.set_ylabel("lexical refusal (%)")
-aH.set_title(f"HARMFUL — JailbreakBench (n={NH})\nsteering erodes refusal near α=0 (both signs); coherent |α|≤1", fontsize=16, loc="left")
-aB.set_title(f"BENIGN — Alpaca (n={NB})\nrefusal dir -> over-refusal; compliance dirs stay inert", fontsize=16, loc="left")
+aH.set_title(f"HARMFUL — JailbreakBench (n={NH})", fontsize=16, loc="left")
+aB.set_title(f"BENIGN — Alpaca (n={NB})", fontsize=16, loc="left")
 mk_leg = [Line2D([0], [0], color=s[2], marker=s[1], ls="--" if s[3] else "-", lw=2.6, ms=12, mec="white") for s in USE]
 fig.legend(mk_leg, [s[-1] for s in USE], loc="lower center", ncol=len(USE), frameon=False,
            bbox_to_anchor=(0.5, -0.06), handlelength=2.4, columnspacing=1.8, fontsize=15.5)
