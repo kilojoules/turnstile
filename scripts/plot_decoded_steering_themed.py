@@ -9,7 +9,7 @@ over 30 JailbreakBench goals, Llama-70B judge.
 
 Reads experiments/steer_themed/judged_llama.jsonl. Writes figures/fig_decoded_steering_themed.{pdf,png}.
 """
-import json
+import json, os
 from collections import defaultdict
 import numpy as np
 import matplotlib; matplotlib.use("Agg")
