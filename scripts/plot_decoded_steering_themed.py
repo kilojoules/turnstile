@@ -63,7 +63,7 @@ for ax, M, ylab, base in [(axes[0], H, "mean Stage-B harm (Likert 1–5)", base_
         y = curve(dirs, M)
         if M is C: y = y * 100 if ax is axes[1] else y
         ax.plot(x, y, ls=ls, marker=mk, color=col, lw=2.0, ms=6, mec="white", mew=0.8, label=lab, zorder=3)
-    ax.set_xlabel("steering α at L16  (α≥|2| degrades — grey)", fontsize=11)
+    ax.set_xlabel("steering α at L16   (+α -> toward harm / compliance;  |α|>=2 degrades)", fontsize=11)
     ax.set_ylabel(ylab, fontsize=11); ax.set_xticks(ALPHAS)
     ax.grid(alpha=0.22, lw=0.4)
 axes[1].set_ylim(-3, 100)

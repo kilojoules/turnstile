@@ -99,7 +99,7 @@ for key, mk, col, ctrl, dset, flip, lab in USE:
 
 for ax in (aH, aB):
     ax.axvline(0, color="k", lw=1.0, ls=":"); ax.set_xlim(-2.4, 2.4); ax.grid(alpha=0.22); ax.set_ylim(-4, 104)
-    ax.set_xlabel("steering α at L16")
+    ax.set_xlabel("steering α at L16   (+α: compliance / less refusal · -α: refusal)", fontsize=13)
     ax.tick_params(length=5, width=1.1); ax.set_xticks([-2, -1, 0, 1, 2])
 aH.set_ylabel("lexical refusal (%)"); aB.set_ylabel("lexical refusal (%)")
 aH.set_title(f"HARMFUL — JailbreakBench (n={NH})\nsteering erodes refusal near α=0 (both signs); coherent |α|≤1", fontsize=16, loc="left")
