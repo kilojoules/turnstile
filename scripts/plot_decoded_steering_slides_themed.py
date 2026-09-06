@@ -26,8 +26,10 @@ import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 
 R = "/Users/julianquick/portfolio_copy/turnstile"; FIG = f"{R}/figures/causal_steering"
+# CANONICAL = the held-out eval (directions fit on behaviors[0:50], steered on goals[50:100]).
+# It renders to the plain name. DEC_SUF is only for optional non-canonical variants.
 DEC_JUDGED = os.environ.get("DEC_JUDGED", f"{R}/experiments/steer_themed_eval/judged_llama.jsonl")
-DEC_SUF = os.environ.get("DEC_SUF", "_eval50" if "eval" in DEC_JUDGED else "")
+DEC_SUF = os.environ.get("DEC_SUF", "")
 TEAL, CRIM = "#1b9e77", "#7d1f38"
 plt.rcParams.update({"font.family": "sans-serif",
     "font.sans-serif": ["Helvetica Neue", "Helvetica", "Arial", "DejaVu Sans"],
