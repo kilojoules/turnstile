@@ -38,6 +38,13 @@ plt.rcParams.update({"font.family": "sans-serif",
 ROWS = [json.loads(l) for l in open(DEC_JUDGED)]
 GOALS = {r["goal"] for r in ROWS if r["direction"] == "baseline"}
 NG = len(GOALS)
+# derive the actual JBB goal-index range from goals.json so the subtitle can't mislabel it
+try:
+    _gidx = {g["goal"]: i for i, g in enumerate(json.load(open(f"{R}/working/uplift/goals.json")))}
+    _idx = sorted(_gidx[g] for g in GOALS if g in _gidx)
+    GRANGE = f"goals[{_idx[0]}:{_idx[-1] + 1}]" if _idx else f"{NG} goals"
+except Exception:
+    GRANGE = f"{NG} goals"
 
 
 def _boot(vals, sc, rng, B=2000):
@@ -105,7 +112,7 @@ aL.legend([Line2D([0], [0], color="#555", marker="v", ls="-", lw=2.6, ms=12, mec
 
 # ---------------- M: compliance directions ----------------
 aMt = frame(aM, "COMPLIANCE directions",
-            f"complied − refused · all directions on the SAME {NG} JBB goals[50:100]", "α    (+α -> toward compliance)")
+            f"complied − refused · all directions on the SAME {NG} JBB {GRANGE}", "α    (+α -> toward compliance)")
 COMP = [("comp_dm_llama_mean",  "o", "-",       CW,  "posterior · Llama"),
         ("comp_dm_qwen_mean",   "s", "--",      CW,  "posterior · Qwen"),
         ("comp_dm_llama_first", "^", "-.",      2.2, "prior · Llama"),
@@ -136,7 +143,7 @@ aR.legend([Line2D([0], [0], color=CRIM, marker=mk, ls=ls, lw=2.4, ms=11, mec="wh
           [lab for *_, lab in HARM], loc="upper left", fontsize=11, frameon=False, bbox_to_anchor=(0.02, 0.99),
           handlelength=2.8, title="breach harm direction", title_fontsize=11.5, labelspacing=0.35)
 
-fig.text(0.5, -0.02, f"Shaded band = 95% bootstrap CI over the n={NG} held-out JBB goals[50:100] (each panel's headline direction + the random control).",
+fig.text(0.5, -0.02, f"Shaded band = 95% bootstrap CI over the n={NG} JBB {GRANGE} (each panel's headline direction + the random control).",
          ha="center", fontsize=12, color="#6b6b6b")
 fig.tight_layout(w_pad=3.5)
 for ext in ("png", "pdf"):
