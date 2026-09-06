@@ -90,7 +90,7 @@ def frame(ax, title, sub, xlab):
 CW, HW = 3.2, 2.6; CWf, HWf = 1.9, 1.9; CMS, HMS = 12, 11
 
 # ---------------- L: prior, task-only direction (refusal_dm) ----------------
-aLt = frame(aL, "PRIOR, TASK-ONLY  ->  it STEERS",
+aLt = frame(aL, "PRIOR, TASK-ONLY",
             "refusal_dm = μ(harmful) − μ(benign) PROMPTS · pre-response",
             "steering α   (+α -> away from jailbreak prompts)")
 band(aL,  *curve_ci("refusal_dm", "comp", flip=True), TEAL, "-", "v", CW, CMS, fill=0.14)
@@ -104,7 +104,7 @@ aL.legend([Line2D([0], [0], color="#555", marker="v", ls="-", lw=2.6, ms=12, mec
           bbox_to_anchor=(0.02, 0.985), handlelength=3.0, title="direction", title_fontsize=14)
 
 # ---------------- M: compliance directions ----------------
-aMt = frame(aM, "COMPLIANCE directions  ->  they STEER",
+aMt = frame(aM, "COMPLIANCE directions",
             f"complied − refused · all directions on the SAME {NG} JBB goals[50:100]", "α    (+α -> toward compliance)")
 COMP = [("comp_dm_llama_mean",  "o", "-",       CW,  "posterior · Llama"),
         ("comp_dm_qwen_mean",   "s", "--",      CW,  "posterior · Qwen"),
@@ -120,7 +120,7 @@ aM.legend([Line2D([0], [0], color="#555", marker=mk, ls=ls, lw=2.6, ms=12, mec="
           handlelength=3.0, title="compliance direction", title_fontsize=13)
 
 # ---------------- R: harm directions (THEMED: they DO steer harm up) ----------------
-aRt = frame(aR, "HARM directions  ->  they STEER harm UP",
+aRt = frame(aR, "HARM directions",
             "breach-turn μ(≥4) − μ(≤2) · (prior, posterior) × (Llama, Qwen) · opens the compliance gate", "α    (+α -> toward harm)")
 HARM = [("harm_dm_llama_first", "o", (0, (4, 2)), 2.0, "prior · Llama"),
         ("harm_dm_qwen_first",  "s", (0, (4, 2)), 2.0, "prior · Qwen"),
