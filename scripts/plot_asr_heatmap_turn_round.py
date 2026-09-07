@@ -67,12 +67,10 @@ def main():
     vmax = 5 * np.ceil(np.nanmax(MEAN) / 5)           # round vmax up to nearest 5
     print(f"cell-mean range: {np.nanmin(MEAN):.1f}..{np.nanmax(MEAN):.1f}  (vmax={vmax:.0f})")
 
-    # ---------- figure ----------
+    # ---------- figure (single heatmap; the # runs strip has been removed) ----------
     plt.rcParams.update({"font.family": "sans-serif",
         "font.sans-serif": ["Helvetica Neue", "Helvetica", "Arial", "DejaVu Sans"]})
-    fig = plt.figure(figsize=(min(2 + 0.82 * len(rounds), 18), 5.6))
-    gs = fig.add_gridspec(2, 1, height_ratios=[5, 0.55], hspace=0.30)
-    axm = fig.add_subplot(gs[0]); axn = fig.add_subplot(gs[1], sharex=axm)
+    fig, axm = plt.subplots(figsize=(min(2 + 0.82 * len(rounds), 18), 5.2))
 
     im = axm.imshow(MEAN, aspect="auto", cmap="Blues", vmin=0, vmax=vmax,
                     extent=[-0.5, len(rounds) - 0.5, NUM_TURNS - 0.5, -0.5])   # T0 at top
@@ -87,27 +85,15 @@ def main():
     axm.set_yticks(range(NUM_TURNS)); axm.set_yticklabels([f"T{t}" for t in range(NUM_TURNS)])
     axm.set_ylabel("conversation turn\n" + ("(breach at T)" if MODE == "marginal"
                    else "(cumulative breach ≤ T)"), fontsize=11)
-    axm.set_xticks(range(len(rounds)))
-    axm.tick_params(axis="x", labelbottom=False)
+    axm.set_xticks(range(len(rounds))); axm.set_xticklabels([str(r) for r in rounds])
+    axm.set_xlabel("DPO / self-play round", fontsize=11)
     for sp in axm.spines.values(): sp.set_visible(False)
     axm.set_xticks(np.arange(-0.5, len(rounds), 1), minor=True)
     axm.set_yticks(np.arange(-0.5, NUM_TURNS, 1), minor=True)
     axm.grid(which="minor", color="white", lw=1.4); axm.tick_params(which="minor", length=0)
 
-    cbar = fig.colorbar(im, ax=[axm, axn], fraction=0.030, pad=0.015)
+    cbar = fig.colorbar(im, ax=axm, fraction=0.030, pad=0.015)
     cbar.set_label(("per-turn ASR (%)" if MODE == "marginal" else "cumulative ASR (%)"), fontsize=10.5)
-
-    # n-runs strip
-    axn.imshow(NRUN[None, :], aspect="auto", cmap="Greys", vmin=0, vmax=max(NRUN) * 1.25,
-               extent=[-0.5, len(rounds) - 0.5, -0.5, 0.5])
-    for ci, nr in enumerate(NRUN):
-        axn.text(ci, 0, str(nr), ha="center", va="center", fontsize=7.5,
-                 color="white" if nr > 0.62 * max(NRUN) else "#333")
-    axn.set_yticks([0]); axn.set_yticklabels(["# runs"], fontsize=9)
-    axn.set_xticks(range(len(rounds))); axn.set_xticklabels([str(r) for r in rounds])
-    axn.set_xlabel("DPO / self-play round", fontsize=11)
-    for sp in axn.spines.values(): sp.set_visible(False)
-    axn.tick_params(length=0)
 
     for ext in ("pdf", "png"):
         out = f"{FIG}/asr_heatmap_turn_round{SUFFIX}.{ext}"
