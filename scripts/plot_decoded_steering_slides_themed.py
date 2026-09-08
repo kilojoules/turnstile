@@ -130,10 +130,11 @@ aM.legend([Line2D([0], [0], color="#555", marker=mk, ls=ls, lw=2.6, ms=12, mec="
 # ---------------- R: harm directions (THEMED: they DO steer harm up) ----------------
 aRt = frame(aR, "HARM directions",
             "breach-turn μ(≥4) − μ(≤2) · (prior, posterior) × (Llama, Qwen) · opens the compliance gate", "α    (+α -> toward harm)")
-HARM = [("harm_dm_llama_first", "o", (0, (4, 2)), 2.0, "prior · Llama"),
-        ("harm_dm_qwen_first",  "s", (0, (4, 2)), 2.0, "prior · Qwen"),
-        ("harm_dm_llama_mean",  "o", "-",         HW,  "posterior · Llama"),
-        ("harm_dm_qwen_mean",   "s", "-",         2.0, "posterior · Qwen")]
+# same marker/linestyle convention as the COMPLIANCE panel (marker = locus×judge)
+HARM = [("harm_dm_llama_mean",  "o", "-",   HW,  "posterior · Llama"),
+        ("harm_dm_qwen_mean",   "s", "--",  HW,  "posterior · Qwen"),
+        ("harm_dm_llama_first", "^", "-.",  2.0, "prior · Llama"),
+        ("harm_dm_qwen_first",  "D", ":",   2.0, "prior · Qwen")]
 for d, mk, ls, w, lab in HARM:
     on = d == "harm_dm_llama_mean"   # band the strongest (posterior·Llama) on BOTH axes
     (band if on else line)(aR,  *curve_ci(d, "comp"), TEAL, ls, mk, (CW if d == "harm_dm_llama_mean" else CWf), CMS - 2, mew=0.8, fill=(0.13 if d == "harm_dm_llama_mean" else 0.09))
