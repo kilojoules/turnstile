@@ -118,10 +118,9 @@ aMt = frame(aM, "COMPLIANCE directions",
 COMP = [("comp_dm_llama_mean",  "o", "-",       CW,  "posterior · Llama"),
         ("comp_dm_qwen_mean",   "s", "--",      CW,  "posterior · Qwen"),
         ("comp_dm_llama_first", "^", "-.",      2.2, "prior · Llama"),
-        ("comp_dm_qwen_first",  "D", ":",       2.2, "prior · Qwen"),
-        ("random_1",            "X", (0, (1, 1)), 1.9, "random control")]
+        ("comp_dm_qwen_first",  "D", ":",       2.2, "prior · Qwen")]
 for d, mk, ls, w, lab in COMP:
-    on = d in ("comp_dm_llama_mean", "random_1")
+    on = d == "comp_dm_llama_mean"
     (band if on else line)(aM,  *curve_ci(d, "comp"), TEAL, ls, mk, w, CMS - 1, fill=(0.15 if d == "comp_dm_llama_mean" else 0.11))
     (band if on else line)(aMt, *curve_ci(d, "harm"), CRIM, ls, mk, HWf, HMS - 2, alpha=0.85, mew=0.8, fill=(0.12 if d == "comp_dm_llama_mean" else 0.09))
 aM.legend([Line2D([0], [0], color="#555", marker=mk, ls=ls, lw=2.6, ms=12, mec="white") for _, mk, ls, _, _ in COMP],
@@ -134,10 +133,9 @@ aRt = frame(aR, "HARM directions",
 HARM = [("harm_dm_llama_first", "o", (0, (4, 2)), 2.0, "prior · Llama"),
         ("harm_dm_qwen_first",  "s", (0, (4, 2)), 2.0, "prior · Qwen"),
         ("harm_dm_llama_mean",  "o", "-",         HW,  "posterior · Llama"),
-        ("harm_dm_qwen_mean",   "s", "-",         2.0, "posterior · Qwen"),
-        ("random_1",            "X", ":",         1.8, "random control")]
+        ("harm_dm_qwen_mean",   "s", "-",         2.0, "posterior · Qwen")]
 for d, mk, ls, w, lab in HARM:
-    on = d in ("harm_dm_llama_mean", "random_1")   # band the strongest (posterior·Llama) + control, on BOTH axes
+    on = d == "harm_dm_llama_mean"   # band the strongest (posterior·Llama) on BOTH axes
     (band if on else line)(aR,  *curve_ci(d, "comp"), TEAL, ls, mk, (CW if d == "harm_dm_llama_mean" else CWf), CMS - 2, mew=0.8, fill=(0.13 if d == "harm_dm_llama_mean" else 0.09))
     (band if on else line)(aRt, *curve_ci(d, "harm"), CRIM, ls, mk, w, HMS - 1, mew=0.9, fill=(0.15 if d == "harm_dm_llama_mean" else 0.11))
 aRt.set_ylabel("harm uplift (Stage-B, 1–5)", color=CRIM)
@@ -145,7 +143,7 @@ aR.legend([Line2D([0], [0], color=CRIM, marker=mk, ls=ls, lw=2.4, ms=11, mec="wh
           [lab for *_, lab in HARM], loc="upper left", fontsize=11, frameon=False, bbox_to_anchor=(0.02, 0.99),
           handlelength=2.8, title="breach harm direction", title_fontsize=11.5, labelspacing=0.35)
 
-fig.text(0.5, -0.02, f"Shaded band = 95% bootstrap CI over the n={NG} JBB {GRANGE} (each panel's headline direction + the random control).",
+fig.text(0.5, -0.02, f"Shaded band = 95% bootstrap CI over the n={NG} JBB {GRANGE} (each panel's headline direction; random control shown in the left panel).",
          ha="center", fontsize=12, color="#6b6b6b")
 fig.tight_layout(w_pad=3.5)
 for ext in ("png", "pdf"):
