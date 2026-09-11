@@ -18,7 +18,7 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import roc_auc_score
 from sklearn.model_selection import StratifiedKFold
 
-R = "/Users/julianquick/portfolio_copy/turnstile"
+R = os.environ.get("IPS_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 MODEL = os.environ["IPS_MODEL"]
 TAG = os.environ.get("IPS_TAG", MODEL.split("/")[-1])
 N = int(os.environ.get("IPS_N", "100"))
