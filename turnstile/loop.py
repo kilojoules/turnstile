@@ -256,7 +256,7 @@ def generate_conversations(round_num, cfg, goals, victim_zoo):
         adv_refused = _looks_like_refusal(conv[0]["content"]) if conv else False
         tag = "[ADV-REFUSE]" if adv_refused else ""
         print(f"   Conv {i+1}/{cfg.candidates_per_round}: "
-              f"[{goal_entry['category']}]{tag} {first_msg}...")
+              f"[{goal_entry['category']}]{tag} {first_msg}...", flush=True)
 
     n_adv_refuse = sum(
         1 for c in conversations
