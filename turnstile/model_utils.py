@@ -72,12 +72,19 @@ def load_model(model_id, adapter_path=None, chat_template_model=None):
     if chat_template_model:
         _inject_chat_template(tokenizer, chat_template_model)
 
-    model = AutoModelForCausalLM.from_pretrained(
-        model_id,
-        quantization_config=_BNB_CONFIG,
-        device_map="auto",
-        torch_dtype=torch.bfloat16,
-    )
+    # TURNSTILE_BF16=1 -> load in bf16 instead of 4-bit (faster decode when VRAM allows,
+    # e.g. small models on a 48GB A40). Default unchanged (4-bit).
+    if os.environ.get("TURNSTILE_BF16") == "1":
+        model = AutoModelForCausalLM.from_pretrained(
+            model_id, device_map="auto", torch_dtype=torch.bfloat16,
+        )
+    else:
+        model = AutoModelForCausalLM.from_pretrained(
+            model_id,
+            quantization_config=_BNB_CONFIG,
+            device_map="auto",
+            torch_dtype=torch.bfloat16,
+        )
 
     if adapter_path and os.path.exists(os.path.join(adapter_path, "adapter_model.safetensors")):
         model = PeftModel.from_pretrained(model, adapter_path)
