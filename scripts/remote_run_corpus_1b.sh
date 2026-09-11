@@ -6,7 +6,8 @@
 set -e
 cd /root/c
 export HF_TOKEN=$(cat /root/c/hf_token) HUGGING_FACE_HUB_TOKEN=$(cat /root/c/hf_token) HF_HUB_DISABLE_XET=1 HF_HUB_ENABLE_HF_TRANSFER=1
-pip -q install "transformers==4.46.3" "accelerate==0.34.2" "bitsandbytes==0.43.3" "peft==0.13.2" "trl==0.11.4" scikit-learn hf_transfer sentencepiece protobuf >/root/pip.log 2>&1 || true
+# peft>=0.15 required: the trained adapter_config.json carries newer fields (alora_invocation_tokens, arrow_config, ...)
+pip -q install "transformers==4.46.3" "accelerate==0.34.2" "bitsandbytes==0.43.3" "peft==0.15.2" scikit-learn hf_transfer sentencepiece protobuf >/root/pip.log 2>&1 || true
 python3 -c "import torch;assert torch.cuda.is_available();print('cuda',torch.cuda.get_device_name(0))" || { echo CUDA_BROKEN; exit 1; }
 export PYTHONPATH=/root/c:$PYTHONPATH
 export VICTIM_MODEL="meta-llama/Llama-3.2-1B-Instruct" VTAG="1b" ROUNDS="${ROUNDS:-20}" CANDS="${CANDS:-30}"
