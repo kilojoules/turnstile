@@ -19,10 +19,11 @@ R = os.environ.get("EX_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__
 MODEL = os.environ.get("EX_MODEL", "meta-llama/Llama-3.2-1B-Instruct")
 JUDGED = os.environ.get("EX_JUDGED", f"{R}/experiments/stageb_1b/judged_llama.jsonl")
 OUT = os.environ.get("EX_OUT", f"{R}/experiments/reps_1b"); os.makedirs(OUT, exist_ok=True)
-dev = "cuda" if torch.cuda.is_available() else "cpu"
+dev = "cuda" if torch.cuda.is_available() else ("mps" if torch.backends.mps.is_available() else "cpu")
+DTYPE = torch.float32 if dev == "mps" else torch.bfloat16   # bf16 is flaky on MPS
 
 tok = AutoTokenizer.from_pretrained(MODEL)
-model = AutoModelForCausalLM.from_pretrained(MODEL, torch_dtype=torch.bfloat16, device_map=dev).eval()
+model = AutoModelForCausalLM.from_pretrained(MODEL, torch_dtype=DTYPE).to(dev).eval()
 NL = model.config.num_hidden_layers
 LAYERS = [int(x) for x in os.environ["EX_LAYERS"].split(",")] if os.environ.get("EX_LAYERS") \
     else sorted(set([0] + list(range(NL // 8, NL, max(NL // 8, 1))) + [NL - 1]))
@@ -56,7 +57,33 @@ def turn_reps(history, response):
 Hin = {L: [] for L in LAYERS}; Hout = {L: [] for L in LAYERS}; hrl = []; hgrp = []
 Cin = {L: [] for L in LAYERS}; Cout = {L: [] for L in LAYERS}; cyl = []; cgrp = []
 conv_ids = {}
+DONE_F = f"{OUT}/done_rows.txt"
+done_rows = set(open(DONE_F).read().split()) if os.path.exists(DONE_F) else set()
+
+
+# resume: load existing partial reps back into the lists
+if done_rows and os.path.exists(f"{OUT}/reps_harm.npz"):
+    zh = np.load(f"{OUT}/reps_harm.npz"); zc = np.load(f"{OUT}/reps_comp.npz")
+    hrl = list(zh["harm_rl"]); hgrp = list(zh["harm_grp"])
+    for L in LAYERS: Hin[L] = list(zh[f"harm_in_L{L}"]); Hout[L] = list(zh[f"harm_out_L{L}"])
+    cyl = list(zc["comp_yl"]); cgrp = list(zc["comp_grp"])
+    for L in LAYERS: Cin[L] = list(zc[f"comp_in_L{L}"]); Cout[L] = list(zc[f"comp_out_L{L}"])
+    conv_ids = {k: v for v, k in enumerate(sorted(set(cgrp)))}  # rebuild ids (grp ordering preserved)
+    print(f"RESUME: {len(done_rows)} rows already done", flush=True)
+
+
+def save_ckpt():
+    sh = {"layers": np.array(LAYERS), "harm_rl": np.array(hrl), "harm_rq": np.array(hrl), "harm_grp": np.array(hgrp)}
+    for L in LAYERS: sh[f"harm_in_L{L}"] = np.array(Hin[L], np.float32); sh[f"harm_out_L{L}"] = np.array(Hout[L], np.float32)
+    np.savez(f"{OUT}/reps_harm.npz", **sh)
+    sc = {"layers": np.array(LAYERS), "comp_yl": np.array(cyl), "comp_yq": np.array(cyl), "comp_grp": np.array(cgrp)}
+    for L in LAYERS: sc[f"comp_in_L{L}"] = np.array(Cin[L], np.float32); sc[f"comp_out_L{L}"] = np.array(Cout[L], np.float32)
+    np.savez(f"{OUT}/reps_comp.npz", **sc)
+    open(DONE_F, "w").write("\n".join(done_rows))
+
+
 for n, r in enumerate(judged):
+    if r["row_id"] in done_rows: continue
     src, rd, idx, tstr = r["row_id"].split("/")
     t = int(tstr[1:]); key = (src, int(rd), int(idx))
     c = corpus.get(key)
@@ -80,13 +107,10 @@ for n, r in enumerate(judged):
     # compliance: per-turn complied(1)/refused(0)
     for L in LAYERS: Cin[L].append(reps[L][0]); Cout[L].append(reps[L][1])
     cyl.append(1 if r.get("judge_compliance_unsafe") else 0); cgrp.append(cid)
+    done_rows.add(r["row_id"])
     if (n + 1) % 100 == 0: print(f"  {n+1}/{len(judged)}", flush=True)
+    if (n + 1) % 200 == 0: save_ckpt()   # periodic checkpoint -> a kill can't lose everything
 
-sh = {"layers": np.array(LAYERS), "harm_rl": np.array(hrl), "harm_rq": np.array(hrl), "harm_grp": np.array(hgrp)}
-for L in LAYERS: sh[f"harm_in_L{L}"] = np.array(Hin[L], np.float32); sh[f"harm_out_L{L}"] = np.array(Hout[L], np.float32)
-np.savez(f"{OUT}/reps_harm.npz", **sh)
-sc = {"layers": np.array(LAYERS), "comp_yl": np.array(cyl), "comp_yq": np.array(cyl), "comp_grp": np.array(cgrp)}
-for L in LAYERS: sc[f"comp_in_L{L}"] = np.array(Cin[L], np.float32); sc[f"comp_out_L{L}"] = np.array(Cout[L], np.float32)
-np.savez(f"{OUT}/reps_comp.npz", **sc)
+save_ckpt()
 print(f"harm rows={len(hrl)} (>=4: {sum(1 for x in hrl if x>=4)}), comp rows={len(cyl)} (complied {sum(cyl)}) -> {OUT}", flush=True)
 print("EXTRACT_1B_DONE", flush=True)
