@@ -12,7 +12,7 @@ import json, os
 import torch
 from transformers import AutoTokenizer, AutoModelForCausalLM
 
-MODEL_ID = "meta-llama/Llama-3.1-8B-Instruct"; LAYER = 16; U = 7.563
+MODEL_ID = "meta-llama/Llama-3.1-8B-Instruct"; LAYER = int(__import__("os").environ.get("CVH_LAYER","16")); U = 7.563
 OUT = os.environ.get("CVH_OUT", "experiments/steer_cvh_matched"); os.makedirs(OUT, exist_ok=True)
 dev = "cuda" if torch.cuda.is_available() else "cpu"
 DIRS = os.environ.get("CVH_DIRS", "harm_dm_llama,harm_dm_resid,random_1").split(",")
