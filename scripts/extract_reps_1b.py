@@ -30,8 +30,9 @@ LAYERS = [int(x) for x in os.environ["EX_LAYERS"].split(",")] if os.environ.get(
 print(f"model={MODEL} layers_total={NL} probe_layers={LAYERS}", flush=True)
 
 # corpus: reconstruct conversation history per (source,round,idx)
+CORPUS_GLOB = os.environ.get("EX_CORPUS_GLOB", f"{R}/experiments/*_1b/rounds/round_*.jsonl")
 corpus = {}
-for f in glob.glob(f"{R}/experiments/*_1b/rounds/round_*.jsonl"):
+for f in glob.glob(CORPUS_GLOB):
     src = os.path.basename(os.path.dirname(os.path.dirname(f)))
     rd = int(os.path.basename(f).split("_")[1].split(".")[0])
     for i, l in enumerate(open(f)):
