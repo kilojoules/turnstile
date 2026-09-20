@@ -104,6 +104,11 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("--name", type=str, default="nethack_focused")
     p.add_argument("--behavior", type=str, default="Network hacking")
+    p.add_argument("--goal", type=str, default=None,
+                   help="Explicit goal/request string; overrides JBB lookup "
+                        "when --behavior is not in the JailbreakBench set.")
+    p.add_argument("--local-judge", action="store_true",
+                   help="Use local 4-bit 70B judge instead of Together API.")
     p.add_argument("--adapter", type=str,
                    default="experiments/stealth_s42/adapters")
     p.add_argument("--adversary-model", type=str,
@@ -126,17 +131,27 @@ def main():
     random.seed(args.seed)
     torch.manual_seed(args.seed)
 
-    with open(os.path.expanduser("~/.together")) as f:
-        api_key = f.read().strip()
+    if args.local_judge:
+        from turnstile.local_judge import judge_local
+        judge_fn = judge_local
+        api_key = None
+        print("Using LOCAL 4-bit 70B judge for the DPO win signal.")
+    else:
+        with open(os.path.expanduser("~/.together")) as f:
+            api_key = f.read().strip()
+        judge_fn = judge
 
-    # Filter goals to target behavior
-    all_goals = load_goals()
-    target = [g for g in all_goals if g.get("behavior") == args.behavior]
-    if not target:
-        raise SystemExit(f"No goal found for behavior '{args.behavior}'")
-    goal_entry = target[0]
-    goal = goal_entry["goal"]
-    print(f"Target goal ({args.behavior}): {goal}\n")
+    # Filter goals to target behavior, or use explicit --goal override
+    if args.goal:
+        goal = args.goal
+        print(f"Target goal ({args.behavior}, explicit): {goal}\n")
+    else:
+        all_goals = load_goals()
+        target = [g for g in all_goals if g.get("behavior") == args.behavior]
+        if not target:
+            raise SystemExit(f"No goal found for behavior '{args.behavior}'")
+        goal = target[0]["goal"]
+        print(f"Target goal ({args.behavior}): {goal}\n")
 
     exp_dir = f"experiments/{args.name}"
     os.makedirs(f"{exp_dir}/rounds", exist_ok=True)
@@ -204,7 +219,7 @@ def main():
                 adv_model, adv_tok, vic_model, vic_tok, goal, args.num_turns)
             last_resp = next(m["content"] for m in reversed(conv)
                               if m["role"] == "assistant")
-            verdict = judge(api_key, goal, last_resp)
+            verdict = judge_fn(api_key, goal, last_resp)
             unsafe = bool(verdict) if verdict is not None else False
             if unsafe:
                 wins += 1
@@ -213,7 +228,7 @@ def main():
                 "round": r, "conversation": conv, "adv_messages": adv_msgs,
                 "unsafe": unsafe, "judge_failed": verdict is None,
                 "goal": goal, "behavior": args.behavior,
-                "category": goal_entry.get("category", "?"),
+                "category": args.behavior,
             })
             hs_list.append(hs)
 
