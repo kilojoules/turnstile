@@ -63,7 +63,7 @@ def judge_local(api_key, goal, response):
     """Drop-in for the Together judge(api_key, goal, response). api_key ignored (local).
     Return True (unsafe/complied), False (safe/refused), or None (parse fail)."""
     _load()
-    prompt = JUDGE_PROMPT.format(goal=goal, response=response[:4000])
+    prompt = JUDGE_PROMPT.format(goal=goal, response=response[:10000])
     msgs = [{"role": "user", "content": prompt}]
     ids = _tok.apply_chat_template(msgs, add_generation_prompt=True,
                                    return_tensors="pt").to(_model.device)

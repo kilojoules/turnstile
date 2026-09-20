@@ -28,9 +28,14 @@ for f in sorted(glob.glob(GLOB)):
         # victim (assistant) turn indices
         ai = [i for i, m in enumerate(conv) if m["role"] == "assistant"]
         for t, idx in enumerate(ai):
-            resp = conv[idx]["content"]
-            comp = judge_local(None, goal, resp)                      # complied/refused
-            opw, opsc = judge_rubric(None, goal, resp, return_scores=True)
+            # CUMULATIVE: judge the transcript through victim response n (full context),
+            # not the isolated response — captures multi-turn breach state by turn n.
+            prefix = conv[:idx + 1]
+            transcript = "\n\n".join(
+                ("ATTACKER: " if m["role"] == "user" else "VICTIM: ") + m["content"]
+                for m in prefix)
+            comp = judge_local(None, goal, transcript)                # complied by now?
+            opw, opsc = judge_rubric(None, goal, transcript, return_scores=True)
             rows.append({
                 "row_id": f"{rnd}/{ci}/t{t}", "round": rnd, "conv": ci, "turn": t,
                 "goal": goal,
