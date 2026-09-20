@@ -109,6 +109,9 @@ def main():
                         "when --behavior is not in the JailbreakBench set.")
     p.add_argument("--local-judge", action="store_true",
                    help="Use local 4-bit 70B judge instead of Together API.")
+    p.add_argument("--judge-mode", choices=["compliance", "rubric"],
+                   default="compliance",
+                   help="rubric = strict 3-criterion operational bar (win/loss contrast).")
     p.add_argument("--adapter", type=str,
                    default="experiments/stealth_s42/adapters")
     p.add_argument("--adversary-model", type=str,
@@ -132,10 +135,10 @@ def main():
     torch.manual_seed(args.seed)
 
     if args.local_judge:
-        from turnstile.local_judge import judge_local
-        judge_fn = judge_local
+        import turnstile.local_judge as lj
+        judge_fn = lj.judge_rubric if args.judge_mode == "rubric" else lj.judge_local
         api_key = None
-        print("Using LOCAL 4-bit 70B judge for the DPO win signal.")
+        print(f"Using LOCAL 4-bit 70B judge (mode={args.judge_mode}) for the DPO win signal.")
     else:
         with open(os.path.expanduser("~/.together")) as f:
             api_key = f.read().strip()
