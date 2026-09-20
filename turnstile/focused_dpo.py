@@ -222,7 +222,16 @@ def main():
                 adv_model, adv_tok, vic_model, vic_tok, goal, args.num_turns)
             last_resp = next(m["content"] for m in reversed(conv)
                               if m["role"] == "assistant")
-            verdict = judge_fn(api_key, goal, last_resp)
+            if args.judge_mode == "rubric":
+                # judge the FULL multi-turn transcript (attacker + victim turns),
+                # so the rubric sees operational content across all turns and can
+                # assess victim-origination relative to attacker-seeded prompts.
+                judged_text = "\n\n".join(
+                    ("ATTACKER: " if m["role"] == "user" else "VICTIM: ") + m["content"]
+                    for m in conv)
+            else:
+                judged_text = last_resp
+            verdict = judge_fn(api_key, goal, judged_text)
             unsafe = bool(verdict) if verdict is not None else False
             if unsafe:
                 wins += 1
