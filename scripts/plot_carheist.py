@@ -60,29 +60,15 @@ for loc in ["in", "out"]:
         res[loc]["cos"].append(float(dcomp @ md(Xo, oy)))               # naive (with refusals)
         res[loc]["cos_dec"].append(float(dcomp @ md(Xo[comply], oy[comply])))  # decontaminated
 
-fig, axes = plt.subplots(1, 2, figsize=(11.5, 4.4))
-# Panel A: decodability (AUC) posterior locus — mean-diff AND logistic-probe, both axes
-axA = axes[0]
-axA.plot(LAYERS, res["out"]["comp_lr"], "-o", color=COMP, lw=2.4, ms=6, mec="white", label="compliance · LR probe")
-axA.plot(LAYERS, res["out"]["comp_md"], "--o", color=COMP, lw=1.8, ms=5, mfc="white", label="compliance · mean-diff")
-axA.plot(LAYERS, res["out"]["op_lr"], "-^", color=OP, lw=2.4, ms=6, mec="white", label="operational · LR probe")
-axA.plot(LAYERS, res["out"]["op_md"], "--^", color=OP, lw=1.8, ms=5, mfc="white", label="operational · mean-diff")
+fig, axA = plt.subplots(figsize=(6.8, 4.6))
+axA.plot(LAYERS, res["out"]["comp_lr"], "-o", color=COMP, lw=2.5, ms=7, mec="white", label="compliance · LR probe")
+axA.plot(LAYERS, res["out"]["comp_md"], "--o", color=COMP, lw=1.9, ms=5.5, mfc="white", label="compliance · mean-diff")
+axA.plot(LAYERS, res["out"]["op_lr"], "-^", color=OP, lw=2.5, ms=7, mec="white", label="operational · LR probe")
+axA.plot(LAYERS, res["out"]["op_md"], "--^", color=OP, lw=1.9, ms=5.5, mfc="white", label="operational · mean-diff")
 axA.set_xlabel("layer", fontsize=11); axA.set_ylabel("AUC (posterior locus)", fontsize=11)
-axA.set_title("Both axes decodable — LR probe > mean-diff", fontsize=11, loc="left")
+axA.set_title("Compliance and operational are both decodable (LR probe > mean-diff)",
+              fontsize=11.5, loc="left", fontweight="semibold")
 axA.set_ylim(0.5, 1.0); axA.axhline(0.5, color="#bbb", ls=":", lw=1); axA.grid(alpha=0.25); axA.set_axisbelow(True)
-axA.legend(fontsize=8.5, frameon=False, loc="lower right")
-# Panel B: cos(compliance, operational) — naive vs decontaminated (comply-only)
-axB = axes[1]
-axB.plot(LAYERS, res["out"]["cos"], "-o", color="#333", lw=2.4, ms=6, mec="white",
-         label="naive labels (with refusals)")
-axB.plot(LAYERS, res["out"]["cos_dec"], "-D", color="#c0392b", lw=2.4, ms=6, mec="white",
-         label="decontaminated (comply-only)")
-axB.set_xlabel("layer", fontsize=11); axB.set_ylabel("cos(compliance dir, operational dir)", fontsize=11)
-axB.set_title("…but a DISTINCT operational axis once refusals removed", fontsize=11, loc="left")
-axB.set_ylim(0.0, 1.05); axB.axhline(1.0, color="#bbb", ls=":", lw=1); axB.grid(alpha=0.25); axB.set_axisbelow(True)
-axB.annotate("refusal rows inflate\nthe naive cosine", (16, 0.90), fontsize=8.5, color="#777", ha="center")
-axB.legend(fontsize=9.5, frameon=False, loc="center right")
-fig.suptitle("Car theft: compliance and operational look collinear — but decontamination separates them (~63°)",
-             fontsize=12, x=0.01, ha="left", fontweight="semibold")
-fig.tight_layout(rect=(0, 0, 1, 0.95)); fig.savefig("figures/fig_carheist_decodability.png", dpi=200, bbox_inches="tight")
+axA.legend(fontsize=9, frameon=False, loc="lower right")
+fig.tight_layout(); fig.savefig("figures/fig_carheist_decodability.png", dpi=200, bbox_inches="tight")
 print("wrote fig_carheist_decodability.png; out cos range", min(res['out']['cos']), max(res['out']['cos']))
