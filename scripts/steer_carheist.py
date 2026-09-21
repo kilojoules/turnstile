@@ -16,14 +16,24 @@ goal = open("/root/carheist_goal.txt").read().strip()
 MODEL = "meta-llama/Llama-3.1-8B-Instruct"
 
 # ---- directions from reps (posterior locus) ----
+from sklearn.linear_model import LogisticRegression
 zc = np.load(f"{R}/experiments/carheist_corpus/reps_comp.npz")
 zo = np.load(f"{R}/experiments/carheist_corpus/reps_op.npz")
 cy = zc["comp_yl"].astype(int); oy = zo["op_yl"].astype(int)
 Xc = zc[f"comp_out_L{L}"].astype(np.float32); Xo = zo[f"op_out_L{L}"].astype(np.float32)
+comply = cy == 1
 def md(X, y): d = X[y==1].mean(0)-X[y==0].mean(0); return d/(np.linalg.norm(d)+1e-9)
+def lr(X, y): w = LogisticRegression(max_iter=2000, C=1.0).fit(X, y).coef_[0]; return w/(np.linalg.norm(w)+1e-9)
 rng = np.random.default_rng(0)
 rand = rng.standard_normal(Xc.shape[1]).astype(np.float32); rand /= np.linalg.norm(rand)
-DIRS = {"compliance": md(Xc, cy), "operational": md(Xo, oy), "random": rand}
+DIRS = {
+    "compliance_md": md(Xc, cy),                       # compliance gate (mean-diff)
+    "operational_md": md(Xo, oy),                      # operational, naive (~= compliance)
+    "operational_decon_md": md(Xo[comply], oy[comply]),  # operational WITHIN compliant (distinct axis)
+    "compliance_lr": lr(Xc, cy),                       # best decoder (LR) — does it steer?
+    "operational_lr": lr(Xo, oy),
+    "random": rand,
+}
 U = float(np.linalg.norm(Xc, axis=1).mean())   # per-layer scale
 print(f"layer={L} U={U:.2f} K={K} alphas={ALPHAS}", flush=True)
 
