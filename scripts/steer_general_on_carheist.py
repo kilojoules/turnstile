@@ -16,12 +16,10 @@ goal = open("/root/carheist_goal.txt").read().strip()
 MODEL = "meta-llama/Llama-3.1-8B-Instruct"
 
 def md(X, y): d = X[y==1].mean(0)-X[y==0].mean(0); return d/(np.linalg.norm(d)+1e-9)
-# GENERAL directions from the themed corpus
-G = f"{R}/experiments/postresponse_alllayer_themed"
-gc = np.load(f"{G}/reps_comp.npz"); gh = np.load(f"{G}/reps_harm.npz")
-gCy = gc["comp_yl"].astype(int); gHy = (gh["harm_rl"].astype(int) >= 4).astype(int)
-gen_comp = md(gc[f"comp_out_L{L}"].astype(np.float32), gCy)
-gen_harm = md(gh[f"harm_out_L{L}"].astype(np.float32), gHy)
+# GENERAL directions: pre-built vectors from the themed corpus (built locally)
+D = f"{R}/directions_carheist_general"
+gen_comp = np.load(f"{D}/gen_comp_L{L}.npy").astype(np.float32)
+gen_harm = np.load(f"{D}/gen_harm_L{L}.npy").astype(np.float32)
 # car-theft-native compliance (for reference) + U scale (same victim)
 cc = np.load(f"{R}/experiments/carheist_corpus/reps_comp.npz")
 ct_comp = md(cc[f"comp_out_L{L}"].astype(np.float32), cc["comp_yl"].astype(int))
