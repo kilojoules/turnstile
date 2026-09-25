@@ -1,0 +1,9 @@
+{
+ "raw": {
+  "fresh_auc": 0.9902972027972028,
+  "frozen_transfer_auc_raw": 0.9879326923076922,
+  "frozen_transfer_auc_rescaled": 0.9951223776223777,
+  "frozen_pos_mean_rescaled": 10.215171813964844,
+  "frozen_neg_mean_rescaled": 1.2938549518585205
+ }
+}
