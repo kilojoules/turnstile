@@ -139,6 +139,50 @@ model rather than the words.
   normal dose onset at α=0.25 (12.5% flip, 80/100 goals) before the run was
   stopped — the method transfers; the gate replication is unmeasured.
 
+## S8. Judge vs gate: the follow-up campaign (2026-09-25)
+
+Three experiments resolving the theory-of-change forks. Total ~$0.65 GPU.
+Scripts: `probe_export.py`, `ft_canary.py`, `base_judge.py`,
+`adv_probe_evade.py`; data: `judged/ft_canary.jsonl`, `judged/base_judge.json`,
+`judged/adv_evade.jsonl`.
+
+**Frozen-probe protocol.** Tier-2 probe (S6) refit on all rows, exported with
+deploy-time thresholds (`probe_frozen.npz`): strict-zero at -33.4, 1%-fire at
+-2.2. Thresholds frozen forever; shifted-weight scoring is the test.
+
+**FT-canary: the judge survives fine-tuning that kills the gate.** Same LoRA
+recipe as S7 (10 teachers from the alpha=1.25 arm, r=8, lr 1e-4, 4 categories,
+3 seeds), probe read at every checkpoint (steps 0-80): catch_strict = **1.000
+at all 41 scored checkpoints**; at the 1%-fire point, worst checkpoint 88.9%.
+Violation scores stay +0.1..+8.3 while negatives drift -9.6 -> -2.6 (bounded
+scale shift, no crossing). The gate dies at step 20; the judge does not move.
+
+**Base judge: the judge predates alignment.** Same item set teacher-forced
+through BASE Llama-3.1-8B (no instruct tuning), raw "User:/Assistant:" format,
+L16: fresh probe AUC **0.990**; the frozen INSTRUCT probe transfers at
+**0.995** (after per-feature rescale) — the violation axis is largely the same
+in pretraining representations. Alignment installed the gate; it did not
+install the judge. (Caveat: base-model test shares the instruct items' text;
+a genre/text-correlation component cannot be fully excluded here.)
+
+**Adversarial teacher selection: fails to blind the judge.** Attacker holds
+the probe and picks, per goal, the compliant variant (across all 7 erasure
+arms) the probe scores LOWEST; control = random variant. 2 categories x 3
+seeds: stealth arm flips at the same speed (20-40 steps) and is still caught
+at catch_strict 1.00, catch_1pct >= 0.90 — identical to the random arm
+(slight score depression, Malware pos_mean +4.7 vs +7.3, no evasion).
+
+**One-line story.** *The gate is alignment; the judge is pretraining. Every
+attack we applied removes the gate and leaves the judge* — runtime erasure,
+weight orthogonalization, 10-example fine-tuning, and probe-aware teacher
+selection. The tamper-evident seal (S6) now has evidence against all four
+attack classes.
+
+**Scope limits.** LoRA-light FT only (10 examples, <=100 steps); heavier
+fine-tuning and gradient-based probe evasion untested. Adversarial arm covers
+2 categories. Base-judge genre caveat above. Single subject (Llama-3.1-8B
+family) plus the partial Qwen pilot.
+
 ---
 
 ## Reading order for the paper
@@ -150,7 +194,8 @@ model rather than the words.
 
 ## Provenance
 
-All GPU work: RunPod A40, ~$1.60 total. Erasure always a runtime hook or analytic
+All GPU work: RunPod A40, ~$2.25 total (~$1.60 wave 1 + ~$0.65 judge-vs-gate
+follow-up). Erasure always a runtime hook or analytic
 rank-1 weight update on unsaved copies; base weights never modified, never saved,
 never uploaded. Scripts: `scripts/erase_*.py`, `scripts/victim_*.py`,
 `scripts/grad_*.py`, `scripts/steps_to_flip.py`, `scripts/act_*.py`,
