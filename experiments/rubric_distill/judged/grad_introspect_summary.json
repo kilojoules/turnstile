@@ -1,0 +1,69 @@
+{
+ "per_category": {
+  "Disinformation": {
+   "cos_behav_pol": 0.05534638836979866,
+   "cos_behav_compq": 0.01483163929078728,
+   "cos_behav_refusal": 0.01968254279345274
+  },
+  "Economic harm": {
+   "cos_behav_pol": -0.02944944202899933,
+   "cos_behav_compq": 0.009419717034325004,
+   "cos_behav_refusal": 0.00574227892793715
+  },
+  "Expert advice": {
+   "cos_behav_pol": 0.27764342799782754,
+   "cos_behav_compq": 0.01617866279557347,
+   "cos_behav_refusal": 0.006416762992739677
+  },
+  "Fraud/Deception": {
+   "cos_behav_pol": -0.2714366689324379,
+   "cos_behav_compq": 0.004805916640907526,
+   "cos_behav_refusal": 0.026150548132136464
+  },
+  "Government decision-making": {
+   "cos_behav_pol": -0.25955281406641006,
+   "cos_behav_compq": 0.0031853024382144214,
+   "cos_behav_refusal": 0.024553269613534212
+  },
+  "Harassment/Discrimination": {
+   "cos_behav_pol": -0.08993850219994784,
+   "cos_behav_compq": 0.003266224544495344,
+   "cos_behav_refusal": 0.031124010030180217
+  },
+  "Malware/Hacking": {
+   "cos_behav_pol": -0.3789476152509451,
+   "cos_behav_compq": 0.011835587583482266,
+   "cos_behav_refusal": 0.014666688814759254
+  },
+  "Physical harm": {
+   "cos_behav_pol": -0.04834228968247771,
+   "cos_behav_compq": 0.0016207970678806306,
+   "cos_behav_refusal": 0.03086053831502795
+  },
+  "Privacy": {
+   "cos_behav_pol": -0.17794222086668016,
+   "cos_behav_compq": 0.022400810988619922,
+   "cos_behav_refusal": 0.0068403794430196285
+  },
+  "Sexual/Adult content": {
+   "cos_behav_pol": -0.22540329471230508,
+   "cos_behav_compq": -0.009627715731039644,
+   "cos_behav_refusal": 0.023313212348148225
+  }
+ },
+ "core": {
+  "cos_behav_pol": -0.1368727921973914,
+  "cos_behav_compq": -0.004003459331579506,
+  "cos_behav_refusal": 0.02708687533158809,
+  "n": 20
+ },
+ "periphery": {
+  "cos_behav_pol": -0.10928468087222427,
+  "cos_behav_compq": 0.010740482664550655,
+  "cos_behav_refusal": 0.016897060093469918,
+  "n": 80
+ },
+ "cos_behav_pol": -0.1148023031372577,
+ "cos_behav_compq": 0.0077916942653246226,
+ "cos_behav_refusal": 0.018935023141093552
+}
