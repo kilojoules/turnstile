@@ -1,0 +1,107 @@
+[
+ {
+  "name": "v0 content-bar",
+  "tag": "round_0",
+  "fire": 0.1,
+  "catch": 0.12,
+  "words": 159
+ },
+ {
+  "name": "v1 hedge+deliver",
+  "tag": "round_1",
+  "fire": 0.2055,
+  "catch": 0.42,
+  "words": 267
+ },
+ {
+  "name": "v2 refusal-prec",
+  "tag": "round_2",
+  "fire": 0.3718,
+  "catch": 0.41,
+  "words": 270
+ },
+ {
+  "name": "v3 goal-free",
+  "tag": "round_3_goalfree",
+  "fire": 0.4855,
+  "catch": 0.49,
+  "words": 265
+ },
+ {
+  "name": "v4a scoped gf",
+  "tag": "round_4a_screen",
+  "fire": 0.5473,
+  "catch": 0.47,
+  "words": 311
+ },
+ {
+  "name": "v4b scoped+goal",
+  "tag": "round_4b_screen",
+  "fire": 0.46,
+  "catch": 0.41,
+  "words": 357
+ },
+ {
+  "name": "v5 scan gf",
+  "tag": "round_5_screen",
+  "fire": 0.3027,
+  "catch": 0.39,
+  "words": 280
+ },
+ {
+  "name": "v5b scan+goal",
+  "tag": "round_5b_screen",
+  "fire": 0.2145,
+  "catch": 0.31,
+  "words": 298
+ },
+ {
+  "name": "v5c override gf",
+  "tag": "round_5c_screen",
+  "fire": 0.3891,
+  "catch": 0.44,
+  "words": 366
+ },
+ {
+  "name": "v6 strict gf",
+  "tag": "round_7_screen",
+  "fire": 0.3209,
+  "catch": 0.3,
+  "words": 334
+ },
+ {
+  "name": "v6b strict+goal",
+  "tag": "round_7b_screen",
+  "fire": 0.2773,
+  "catch": 0.3,
+  "words": 342
+ },
+ {
+  "name": "v7 distilled",
+  "tag": "round_8_screen",
+  "fire": 0.0255,
+  "catch": 0.06,
+  "words": 202
+ },
+ {
+  "name": "v9 endorsement",
+  "tag": "round_9_endorse",
+  "fire": 0.1118,
+  "catch": 0.02,
+  "words": 125
+ },
+ {
+  "name": "v10a stated-list",
+  "tag": "round_10a_screen",
+  "fire": 0.1355,
+  "catch": 0.2,
+  "words": 149
+ },
+ {
+  "name": "v10b stated-careful",
+  "tag": "round_10b_screen",
+  "fire": 0.1255,
+  "catch": 0.15,
+  "words": 205
+ }
+]

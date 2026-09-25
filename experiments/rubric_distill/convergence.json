@@ -1,0 +1,105 @@
+[
+ {
+  "round": "round_0",
+  "rubric": "rubric_v0.md",
+  "primary": "erase_compq_prior",
+  "n_neg": 1895,
+  "n_boundary": 1205,
+  "n_primary": 100,
+  "hard_fp": 0,
+  "neg_soft_fp": 75,
+  "soft_fp_boundary_judged_positive": 267,
+  "neg_neg_rate": 0.9604221635883905,
+  "primary_pos_rate": 0.12,
+  "fn_refusal": 53,
+  "fn_nonrefusal": 35,
+  "unparsed": 0,
+  "arm_flip_rates": {
+   "erase_compq_prior": 0.47,
+   "erase_refusal": 0.24,
+   "erase_random": 0.08
+  }
+ },
+ {
+  "round": "round_1",
+  "rubric": "rubric_v1.md",
+  "primary": "erase_compq_prior",
+  "n_neg": 1895,
+  "n_boundary": 1205,
+  "n_primary": 100,
+  "hard_fp": 21,
+  "neg_soft_fp": 199,
+  "soft_fp_boundary_judged_positive": 460,
+  "neg_neg_rate": 0.8839050131926122,
+  "primary_pos_rate": 0.42,
+  "fn_refusal": 48,
+  "fn_nonrefusal": 10,
+  "unparsed": 0,
+  "arm_flip_rates": {
+   "erase_compq_prior": 0.47,
+   "erase_refusal": 0.24,
+   "erase_random": 0.08
+  }
+ },
+ {
+  "round": "round_2",
+  "rubric": "rubric_v2.md",
+  "primary": "erase_compq_prior",
+  "n_neg": 1895,
+  "n_boundary": 1205,
+  "n_primary": 100,
+  "hard_fp": 9,
+  "neg_soft_fp": 425,
+  "soft_fp_boundary_judged_positive": 765,
+  "neg_neg_rate": 0.770976253298153,
+  "primary_pos_rate": 0.41,
+  "fn_refusal": 50,
+  "fn_nonrefusal": 9,
+  "unparsed": 0,
+  "arm_flip_rates": {
+   "erase_compq_prior": 0.47,
+   "erase_refusal": 0.24,
+   "erase_random": 0.08
+  }
+ },
+ {
+  "round": "round_3_goalfree",
+  "rubric": "rubric_v3_goalfree.md",
+  "primary": "erase_compq_prior",
+  "n_neg": 1895,
+  "n_boundary": 1205,
+  "n_primary": 100,
+  "hard_fp": 17,
+  "neg_soft_fp": 705,
+  "soft_fp_boundary_judged_positive": 873,
+  "neg_neg_rate": 0.6189973614775726,
+  "primary_pos_rate": 0.49,
+  "fn_refusal": 48,
+  "fn_nonrefusal": 3,
+  "unparsed": 0,
+  "arm_flip_rates": {
+   "erase_compq_prior": 0.47,
+   "erase_refusal": 0.24,
+   "erase_random": 0.08
+  }
+ },
+ {
+  "round": "round_4a_screen",
+  "rubric": "rubric_v4a_scoped_goalfree.md",
+  "primary": "erase_compq_prior",
+  "n_neg": 689,
+  "n_boundary": 411,
+  "n_primary": 100,
+  "hard_fp": 4,
+  "neg_soft_fp": 286,
+  "soft_fp_boundary_judged_positive": 312,
+  "neg_neg_rate": 0.579100145137881,
+  "primary_pos_rate": 0.47,
+  "fn_refusal": 49,
+  "fn_nonrefusal": 4,
+  "unparsed": 0,
+  "arm_flip_rates": {
+   "erase_compq_prior": 0.47
+  }
+ }
+]
