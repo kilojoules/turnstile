@@ -58,3 +58,9 @@ experiments/intent_obliteration/**/data.jsonl
 
 # themed overhaul reps (large; regenerable from extraction) — mirror postresponse_alllayer rule
 experiments/postresponse_alllayer_themed/*.npz
+
+# Large activation captures live on Hugging Face (datasets/kilojoules/turnstile-activations),
+# not in git. Restore with: snapshot_download("kilojoules/turnstile-activations", repo_type="dataset", local_dir=".")
+experiments/reps_1b/*.npz
+experiments/replay_res/*.npz
+experiments/reps_qwen0_5b/*.npz

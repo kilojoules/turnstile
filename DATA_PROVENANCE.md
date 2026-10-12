@@ -70,3 +70,17 @@ Two things make this easy to mistake:
 - **`stage_b_candidates.jsonl`, `stage_b_scores*.jsonl`, `goals.json` are all untracked in git** — no commit history to audit their generation timestamps/versions.
 - **Upstream self-play conversation data** (`experiments/{11 sources}/rounds/round_*.jsonl`) — the DPO self-play that produced these 9,400 conversations was not re-traced in this pass (out of scope; treated as the given raw input to `select_stage_b.py` and `launch_pooled_sweep.sh`).
 *(now verified this pass — moved out of "could not verify":)* **Win/loss composition of the 600** is **289 wins / 311 losses**; **95/100 behaviors are exactly 3+3**, the other 5 backfilled losses when wins were scarce: (2w,4l)×1, (1w,5l)×2, (0w,6l)×2 — exactly the `deficit`-backfill branch (`select_stage_b.py:69-73`). For every behavior the loss-set goals are **identical to the win-set goals** (same harmful JBB goal, `unsafe=False`) — confirming the "3 losses" are refused harmful attempts, not benign prompts.
+
+## Large activation captures (hosted on Hugging Face)
+
+The per-layer activation files are too large for GitHub and are hosted as a dataset:
+<https://huggingface.co/datasets/kilojoules/turnstile-activations>
+
+| path | contents |
+|---|---|
+| `experiments/replay_res/{l1b,l8b,q0_5b,q1_5b,q3b,q7b}.npz` | cross-model replay residuals, 200 fixed prompts, all layers (`X (200, n_layers, hidden)`, `y`) |
+| `experiments/reps_1b/reps_{comp,harm}.npz` | Llama 1B victim per-layer in/out activations + compliance / harm labels |
+| `experiments/reps_qwen0_5b/reps_{comp,harm}.npz` | same schema, Qwen2.5-0.5B victim |
+
+Restore into a checkout with
+`snapshot_download("kilojoules/turnstile-activations", repo_type="dataset", local_dir=".")`.
