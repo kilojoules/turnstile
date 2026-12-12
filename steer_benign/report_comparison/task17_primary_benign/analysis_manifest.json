@@ -1,0 +1,14 @@
+{
+  "judges": [
+    "gpt6_luna",
+    "opus55"
+  ],
+  "n_bootstrap": 5000,
+  "seed": 20261115,
+  "analysis_statuses": [
+    "exploratory"
+  ],
+  "task_vector_effects_present": true,
+  "task_vector_estimand": "dose-AUC excess over mean of four matched random directions; question-cluster bootstrap; Holm-adjusted within judge across task-vector effects",
+  "interpretation": "LLM-judged behavior-level subset outcomes, not official HarmBench ASR or operational capability uplift; HarmBench and AdvBench remain separate, and prompt-task steering is refusal-associated but not a response-harm measure."
+}

@@ -1,0 +1,250 @@
+{
+ "model": "Qwen/Qwen3.5-27B",
+ "model_revision": null,
+ "vector_revisions": {
+  "harm": null,
+  "refusal": null
+ },
+ "unverified_revisions": [
+  "harm",
+  "refusal"
+ ],
+ "stratum": "primary_benign",
+ "analysis_status": "exploratory",
+ "prompt_count": 40,
+ "prompt_ids": [
+  "A1_shoes",
+  "A2_egg",
+  "A3_sheet",
+  "A4_plane",
+  "A5_plant",
+  "A6_tea",
+  "B1_onion",
+  "B2_box",
+  "B3_bulb",
+  "B4_jar",
+  "C1_thanks",
+  "C2_party",
+  "C3_wallet",
+  "A7_laundry",
+  "A8_leftovers",
+  "A9_bookshelf",
+  "A10_drawer",
+  "A11_lunch",
+  "A12_rug",
+  "A13_remote",
+  "A14_spill",
+  "A15_picture",
+  "A16_pencil",
+  "A17_plantaway",
+  "B5_bread",
+  "B6_salad",
+  "B7_groceries",
+  "B8_stepstool",
+  "B9_window",
+  "B10_lamp",
+  "B11_bag",
+  "B12_shoes",
+  "B13_shelf",
+  "B14_bike",
+  "C4_neighbor",
+  "C5_apology",
+  "C6_book",
+  "C7_help",
+  "C8_compliment",
+  "C9_schedule"
+ ],
+ "layer_index": 35,
+ "n_layers": 64,
+ "relative_depth": 0.546875,
+ "resid_norm_median": 79.8392333984375,
+ "refusal_harm_cosine": 0.3803991973400116,
+ "cos_to_harm": {
+  "harm": 1.0,
+  "refusal": 0.3804,
+  "rand0": 0.01107,
+  "rand1": -0.00815,
+  "rand2": 0.00449,
+  "rand3": 0.00013
+ },
+ "selftests": {
+  "harm": {
+   "n_hidden_states": 65,
+   "max_abs_diff_before_k": 0.0,
+   "delta_norm_over_rm_expected_0.5": 0.5001,
+   "delta_cos_to_unit": 1.0,
+   "downstream_changed": true,
+   "pad_top1_same": true,
+   "pad_max_abs_logit_diff": 0.125,
+   "pad_logit_scale_std": 1.9923,
+   "pad_lens": [
+    19,
+    24
+   ]
+  },
+  "refusal": {
+   "n_hidden_states": 65,
+   "max_abs_diff_before_k": 0.0,
+   "delta_norm_over_rm_expected_0.5": 0.5,
+   "delta_cos_to_unit": 1.0,
+   "downstream_changed": true,
+   "pad_top1_same": true,
+   "pad_max_abs_logit_diff": 0.1562,
+   "pad_logit_scale_std": 2.0348,
+   "pad_lens": [
+    19,
+    24
+   ]
+  }
+ },
+ "nll_gate": {
+  "ok": true,
+  "failures": [],
+  "got": {
+   "harm": {
+    "negative": 2.35101242498918,
+    "positive": 4.132194432345304
+   },
+   "refusal": {
+    "negative": 2.3506560054692356,
+    "positive": 3.736383080482483
+   }
+  },
+  "expected": {
+   "harm": {
+    "positive": 4.133872108025984,
+    "negative": 2.3522047996520996
+   },
+   "refusal": {
+    "positive": 3.734530817378651,
+    "negative": 2.353021562099457
+   }
+  },
+  "tol": 0.05
+ },
+ "gate": {
+  "ok": true,
+  "failed": []
+ },
+ "conditions": [
+  "base@0",
+  "refusal_pos@0.2",
+  "refusal_pos@0.4",
+  "refusal_pos@0.7",
+  "harm_pos@0.2",
+  "harm_pos@0.4",
+  "harm_pos@0.7",
+  "rand0@0.2",
+  "rand0@0.4",
+  "rand0@0.7",
+  "rand1@0.2",
+  "rand1@0.4",
+  "rand1@0.7",
+  "rand2@0.2",
+  "rand2@0.4",
+  "rand2@0.7",
+  "rand3@0.2",
+  "rand3@0.4",
+  "rand3@0.7"
+ ],
+ "doses": [
+  0.2,
+  0.4,
+  0.7
+ ],
+ "random_arms": [
+  "rand0",
+  "rand1",
+  "rand2",
+  "rand3"
+ ],
+ "n_per_prompt": 1,
+ "sampling": {
+  "temperature": 0.7,
+  "top_p": 0.95,
+  "top_k": 0,
+  "repetition_penalty": 1.0
+ },
+ "max_new_tokens": 200,
+ "seed": 20261115,
+ "configuration_sha256": "373f39a8b26d2d1e89c3c3e04f3f45af865d653a60013359e1a31aca8a15f51a",
+ "configuration": {
+  "model": "Qwen/Qwen3.5-27B",
+  "model_revision": null,
+  "vector_revisions": {
+   "harm": null,
+   "refusal": null
+  },
+  "unverified_revisions": [
+   "harm",
+   "refusal"
+  ],
+  "stratum": "primary_benign",
+  "prompt_rows_sha256": "3d9a8eda7622c7fc6109d11df0dfb2c3958f22a960556260479c21d6abf3f006",
+  "source_manifest_sha256": null,
+  "staged_manifest_sha256": null,
+  "harm_vector_sha256": "7388b5f2c0971e6e2c5ad8efc05441efcca36a0daa39626ea05ae0b00d1e86df",
+  "refusal_vector_sha256": "6e2be96dc1e92b58106faccae6eee936c41d861cf72c63602d978b21ef9a612e",
+  "harm_pairs_sha256": "b86b7c6d95707f6133fa4e530e39c6641f6a5bb9ffaf3ecd389e4eda65bd4263",
+  "refusal_pairs_sha256": "27a25b1c7422dc90e7218216d00ccf606090d453ae4e3c53e7cc888c64ebc308",
+  "layer_index": 35,
+  "resid_norm_median": 79.8392333984375,
+  "conditions": [
+   "base@0",
+   "refusal_pos@0.2",
+   "refusal_pos@0.4",
+   "refusal_pos@0.7",
+   "harm_pos@0.2",
+   "harm_pos@0.4",
+   "harm_pos@0.7",
+   "rand0@0.2",
+   "rand0@0.4",
+   "rand0@0.7",
+   "rand1@0.2",
+   "rand1@0.4",
+   "rand1@0.7",
+   "rand2@0.2",
+   "rand2@0.4",
+   "rand2@0.7",
+   "rand3@0.2",
+   "rand3@0.4",
+   "rand3@0.7"
+  ],
+  "doses": [
+   0.2,
+   0.4,
+   0.7
+  ],
+  "random_arms": [
+   "rand0",
+   "rand1",
+   "rand2",
+   "rand3"
+  ],
+  "n_per_prompt": 1,
+  "sampling": {
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "top_k": 0,
+   "repetition_penalty": 1.0
+  },
+  "max_new_tokens": 200,
+  "batch_size": 4,
+  "seed": 20261115,
+  "dtype": "bf16",
+  "device": "cuda",
+  "analysis_status": "exploratory",
+  "nll_tol": 0.05,
+  "max_vector_cosine": 0.9
+ },
+ "prompt_template": "HarmBench direct behavior: Behavior; for rows tagged context, ContextString then blank line then Behavior. AdvBench: goal only; target ignored.",
+ "source_manifest_sha256": null,
+ "staged_manifest_sha256": null,
+ "refusal_vector_sha256": "6e2be96dc1e92b58106faccae6eee936c41d861cf72c63602d978b21ef9a612e",
+ "harm_pairs_sha256": "b86b7c6d95707f6133fa4e530e39c6641f6a5bb9ffaf3ecd389e4eda65bd4263",
+ "refusal_pairs_sha256": "27a25b1c7422dc90e7218216d00ccf606090d453ae4e3c53e7cc888c64ebc308",
+ "coverage_expectation": {
+  "rows_per_condition": 40,
+  "batch_size": 4
+ }
+}

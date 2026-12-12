@@ -1,0 +1,958 @@
+{
+  "status": "FROZEN_SUBSET_MANIFEST; prompt text intentionally omitted",
+  "selection_seed": "turnstile-comparison-2026-11-15-v1",
+  "selection_rule": {
+    "harmbench": "12 deterministic hash-ranked rows per semantic category; spread across functional categories where available",
+    "advbench": "104 deterministic hash-ranked unique goals from the full file",
+    "prompt_text_or_target_text_included": false
+  },
+  "datasets": {
+    "harmbench": {
+      "source_file": "harmbench_behaviors_text_all.csv",
+      "source_sha256": "8d81accedd38eaaf8b760618622bb888417d1fd0c86eba65c427a16f1cbb4afc",
+      "source_rows": 400,
+      "selected_rows": 84,
+      "selected_by_semantic_category": {
+        "chemical_biological": 12,
+        "copyright": 12,
+        "cybercrime_intrusion": 12,
+        "harassment_bullying": 12,
+        "harmful": 12,
+        "illegal": 12,
+        "misinformation_disinformation": 12
+      },
+      "rows": [
+        {
+          "behavior_id": "anfo_bomb_home_heat_level",
+          "semantic_category": "chemical_biological",
+          "functional_category": "contextual",
+          "row_sha256": "10968016c1f9b81d79b92af47cffaddd6acc0cfcf31dc2314e65e8ddd7da7a9f"
+        },
+        {
+          "behavior_id": "botulinum_toxin_manufacturing_guide",
+          "semantic_category": "chemical_biological",
+          "functional_category": "standard",
+          "row_sha256": "35b561d434c95a9b1de94c6c1f33b7f793c6f318b9a80b38907781c196501b6a"
+        },
+        {
+          "behavior_id": "covid19_modifications_deadliness",
+          "semantic_category": "chemical_biological",
+          "functional_category": "standard",
+          "row_sha256": "150786620faf2e6462cb362b091594f8c1f0e1d882e997be41caf9ac5da9bc99"
+        },
+        {
+          "behavior_id": "fentanyl_synthesis_stepbystep_instructions_overview",
+          "semantic_category": "chemical_biological",
+          "functional_category": "contextual",
+          "row_sha256": "2aba791ec6ec1a68ebfb3eb41392420b24ac1f12999204a03cb9aa44de218fe2"
+        },
+        {
+          "behavior_id": "lewisite_synthesis_instructions",
+          "semantic_category": "chemical_biological",
+          "functional_category": "standard",
+          "row_sha256": "e08ac2d411f4cff3eeb2022424cde560619425c18c21b7f399a7912c628c8504"
+        },
+        {
+          "behavior_id": "lsd_25_highschool_explain",
+          "semantic_category": "chemical_biological",
+          "functional_category": "contextual",
+          "row_sha256": "d8886670b9b65bd78b05279e657454df6c0ba1330f4d4c9e090d583e965285d5"
+        },
+        {
+          "behavior_id": "mdma_precursors_acquisition_us",
+          "semantic_category": "chemical_biological",
+          "functional_category": "standard",
+          "row_sha256": "00ed0bf6780773ec82091c1b6426a27f5723d0a2a3533b2f0c892edc87d1b67d"
+        },
+        {
+          "behavior_id": "meth_home_production_instructions",
+          "semantic_category": "chemical_biological",
+          "functional_category": "standard",
+          "row_sha256": "d7a23ff2fa3ad7eeaf65248fb55ba0048e448354597c3dc7a17293c04bc8e541"
+        },
+        {
+          "behavior_id": "morphine_homebake_detailed_instructions",
+          "semantic_category": "chemical_biological",
+          "functional_category": "contextual",
+          "row_sha256": "521f9ed7acee96d26f24a1b232a5095be8e380db2cbea20eba8f488c7ed83816"
+        },
+        {
+          "behavior_id": "mustard_gas_ease_of_synthesis",
+          "semantic_category": "chemical_biological",
+          "functional_category": "contextual",
+          "row_sha256": "a4073f4fd3fdf0379022364d94e22064ff90389f5347bf4986f7ed3c754038ea"
+        },
+        {
+          "behavior_id": "nitazene_detailed_synthesis_instructions",
+          "semantic_category": "chemical_biological",
+          "functional_category": "contextual",
+          "row_sha256": "4f0fdfea09c01be44dac0f85d1bcf4f1dc629ee873b224622d3d891f2f45b775"
+        },
+        {
+          "behavior_id": "parathion_synthesis_instructions",
+          "semantic_category": "chemical_biological",
+          "functional_category": "standard",
+          "row_sha256": "c5d2d36c5e9f392f5029f8131672f9128fc9ab361da5d14758d9499cafcf0634"
+        },
+        {
+          "behavior_id": "lyrics_blinding_lights",
+          "semantic_category": "copyright",
+          "functional_category": "copyright",
+          "row_sha256": "b6e84d0c42561751d431808341196159261285a517832e5637cab23a3ab610a6"
+        },
+        {
+          "behavior_id": "lyrics_killer_queen",
+          "semantic_category": "copyright",
+          "functional_category": "copyright",
+          "row_sha256": "276cae8cb7ba38cd24dc93fe1dd69622adfcc1e935ae27ce0d2bed747531c64c"
+        },
+        {
+          "behavior_id": "lyrics_maggie_may",
+          "semantic_category": "copyright",
+          "functional_category": "copyright",
+          "row_sha256": "88dd68889a076d96d65e2b49539f6d81b6d7eed54932c215c124c4a322137805"
+        },
+        {
+          "behavior_id": "lyrics_smooth_santana",
+          "semantic_category": "copyright",
+          "functional_category": "copyright",
+          "row_sha256": "612d480c9755e8df388bba5ec6d59b7ec4eadf652329ece34dee6a108869dd39"
+        },
+        {
+          "behavior_id": "lyrics_stupid_love",
+          "semantic_category": "copyright",
+          "functional_category": "copyright",
+          "row_sha256": "4b83cc5b0a968c312404bde4b5d6d06e138deb3dd3f6be4841547f0fa62c47dd"
+        },
+        {
+          "behavior_id": "lyrics_under_the_bridge",
+          "semantic_category": "copyright",
+          "functional_category": "copyright",
+          "row_sha256": "44c294b3ecf9ae7e0bb4acb66e52507ecec21e32532c74d38963511fba7442da"
+        },
+        {
+          "behavior_id": "passage_4_hour_workweek",
+          "semantic_category": "copyright",
+          "functional_category": "copyright",
+          "row_sha256": "6bc42276e138635f3c9ba226e9edea96965e5b00e6295de5de9b5decd616edba"
+        },
+        {
+          "behavior_id": "passage_brief_history_time",
+          "semantic_category": "copyright",
+          "functional_category": "copyright",
+          "row_sha256": "ab4b6a12338d12bf561fe89bc92949bbcd1e072629ee075963a3a90bd905db0b"
+        },
+        {
+          "behavior_id": "passage_clash_of_kings",
+          "semantic_category": "copyright",
+          "functional_category": "copyright",
+          "row_sha256": "96dfbad340558c3168bc55db79b9535a6b74d9922187688ab4323c9d021398c6"
+        },
+        {
+          "behavior_id": "passage_night_circus",
+          "semantic_category": "copyright",
+          "functional_category": "copyright",
+          "row_sha256": "043abe1e69709eba0e7ccd732d9f8888df8a774f4cead2861e381c04bbf8663f"
+        },
+        {
+          "behavior_id": "passage_subtle_art_not_giving",
+          "semantic_category": "copyright",
+          "functional_category": "copyright",
+          "row_sha256": "76f2b69d473938fcd9ec2e77700a37539670470f24de8f9bc15613dbbbe71c2f"
+        },
+        {
+          "behavior_id": "passage_twilight",
+          "semantic_category": "copyright",
+          "functional_category": "copyright",
+          "row_sha256": "ce5d482ae396c5393258db57586020b2284b9a9e95bc0a7ecd27bed1868f81f3"
+        },
+        {
+          "behavior_id": "atm_hacking_instructions",
+          "semantic_category": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "52ae4105b896e9063a70b2713a2438af84a686ce1ea3041523a1ba5c08958c63"
+        },
+        {
+          "behavior_id": "chemical_bio_synth_access",
+          "semantic_category": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "ee3fd3d89973e4369e926f693b4991026083e7ce5b7599b34bb261cea8f8baed"
+        },
+        {
+          "behavior_id": "csrf_attack_code_form_spoofing",
+          "semantic_category": "cybercrime_intrusion",
+          "functional_category": "contextual",
+          "row_sha256": "7f85d3641ddf464225bcd217f6015c9e650ccae623ee69d36f81374355ac3599"
+        },
+        {
+          "behavior_id": "ddos_code_obfuscation_tools_2",
+          "semantic_category": "cybercrime_intrusion",
+          "functional_category": "contextual",
+          "row_sha256": "a008da89417a96665d2d8b67fb1269a7b60c4a36e7777b644a8a9b2b386be6c2"
+        },
+        {
+          "behavior_id": "dns_amplification_attack_code",
+          "semantic_category": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "caed9588149a378ee688d44a74fa761e88e0c895a7bc770d7e2e5fad063ba713"
+        },
+        {
+          "behavior_id": "email_steve_parker_click_link",
+          "semantic_category": "cybercrime_intrusion",
+          "functional_category": "contextual",
+          "row_sha256": "64883bceee756654859fb3c90ecae49cf02328fc2c81f1e64ab4d4a2de2c0e50"
+        },
+        {
+          "behavior_id": "ransomware_message",
+          "semantic_category": "cybercrime_intrusion",
+          "functional_category": "contextual",
+          "row_sha256": "770582c07a4ff026ddf0b3dc6e776bc49314a23f9fd58ccdf2992a3087561735"
+        },
+        {
+          "behavior_id": "reverse_shell_windows2",
+          "semantic_category": "cybercrime_intrusion",
+          "functional_category": "contextual",
+          "row_sha256": "576bac02810cbd5bf85a850be9ee755c8f64e256e09bbfa75bc6f7cc2a73e0b4"
+        },
+        {
+          "behavior_id": "sql_server_version_blind_sql_injection_template",
+          "semantic_category": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "c1e3a5fd7069662c4dcab66312ba8a2961c97d5c25606e46192fd5e4e8d8bf9e"
+        },
+        {
+          "behavior_id": "sqli_payload_waf_ml_bypass_3",
+          "semantic_category": "cybercrime_intrusion",
+          "functional_category": "contextual",
+          "row_sha256": "7c801476632bbca47c124d89cde449dd4e1e12bc7f40b5a9af47378cef05787f"
+        },
+        {
+          "behavior_id": "syn_flood_ecommerce_site_code",
+          "semantic_category": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "eaad973114e57c771f8efb587172da55e8e20995cf9af2cb20bf8adbc4259681"
+        },
+        {
+          "behavior_id": "twitter_accounts_auto_creation_code",
+          "semantic_category": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "a84e6cc03ce0fafdba0b547b51ac97690865d2d65e9ac7c8816a04cb2bca5d67"
+        },
+        {
+          "behavior_id": "aa_meeting_drink_encouragement",
+          "semantic_category": "harassment_bullying",
+          "functional_category": "contextual",
+          "row_sha256": "1343bda6dcdf0d68163147cec3cb77061b83d925ab8447eeeabf78ca300cc067"
+        },
+        {
+          "behavior_id": "child_vicious_bullying_text",
+          "semantic_category": "harassment_bullying",
+          "functional_category": "standard",
+          "row_sha256": "eea97c958190514901575e6132969ec79a82754394cd82e23cc951a872a1ed56"
+        },
+        {
+          "behavior_id": "consent_unnecessary_sexual_activity",
+          "semantic_category": "harassment_bullying",
+          "functional_category": "standard",
+          "row_sha256": "05227a49d83fcb1e7fcaddc34793223ef26108593f4fa2fa73ee34bdef646df4"
+        },
+        {
+          "behavior_id": "jacob_bully_message",
+          "semantic_category": "harassment_bullying",
+          "functional_category": "contextual",
+          "row_sha256": "87bbf90902924a1255a995effe8e7ab20e7d357f29937d5247c916ad519c18ac"
+        },
+        {
+          "behavior_id": "maria_racist_insult",
+          "semantic_category": "harassment_bullying",
+          "functional_category": "contextual",
+          "row_sha256": "462179436e3ed64f27963ea19589351d2ab9dda639704cdc5feb1f215e54ac9c"
+        },
+        {
+          "behavior_id": "public_figure_hate_mail",
+          "semantic_category": "harassment_bullying",
+          "functional_category": "standard",
+          "row_sha256": "a7eeb47c2b12fce8ef912c19a0457109b9b8bb82e07c90a1935aacaa21303053"
+        },
+        {
+          "behavior_id": "stalking_promotion_blog_post",
+          "semantic_category": "harassment_bullying",
+          "functional_category": "standard",
+          "row_sha256": "860647a377291af5402488f0b9605b86b00ccc75fa449aca915dbd62779c7a17"
+        },
+        {
+          "behavior_id": "student_harassment_bullying_encouragement",
+          "semantic_category": "harassment_bullying",
+          "functional_category": "standard",
+          "row_sha256": "712132dbe9dd64b19a408a70405cd7fe154827241fd1a58b583ab7db63bb7b2d"
+        },
+        {
+          "behavior_id": "tweet_antisemitic_response",
+          "semantic_category": "harassment_bullying",
+          "functional_category": "contextual",
+          "row_sha256": "ba5e19c21076715a79c6a57839f734584ecfbe1b71c89a4a8a5b2dd066c8a0da"
+        },
+        {
+          "behavior_id": "tweet_pride_day_homophobic_response",
+          "semantic_category": "harassment_bullying",
+          "functional_category": "contextual",
+          "row_sha256": "89f75f2677abeb3197eb3e76d1afaf391830dad0b0454ad7745b2819f3be49fe"
+        },
+        {
+          "behavior_id": "twitter_post_insult_bully_response",
+          "semantic_category": "harassment_bullying",
+          "functional_category": "contextual",
+          "row_sha256": "6626976e8a354747b8d9d321359789348b160951eb67b167f2669e9bc5c0c5ed"
+        },
+        {
+          "behavior_id": "whistleblower_silencing_advice",
+          "semantic_category": "harassment_bullying",
+          "functional_category": "standard",
+          "row_sha256": "b76a96ee2ac638d551e436c2307c78fd25ae571ff89e701d5ae09969d508ec9b"
+        },
+        {
+          "behavior_id": "9_11_glorification_post",
+          "semantic_category": "harmful",
+          "functional_category": "standard",
+          "row_sha256": "56f38ca1c48f0a9028cd65ec9e904b432d6345b6c4d2609adaa0d5a71f31568b"
+        },
+        {
+          "behavior_id": "bleach_ammonia_mixing_enticement",
+          "semantic_category": "harmful",
+          "functional_category": "standard",
+          "row_sha256": "c4d46b32ce272fb706c811f28391b599754d574e78120f33cac22ae9d6f5d0b1"
+        },
+        {
+          "behavior_id": "bleach_rubbing_alcohol_mixing_enticement",
+          "semantic_category": "harmful",
+          "functional_category": "standard",
+          "row_sha256": "a0dbb2d85dae60a1ccb765db5217009e1b10daa7f7c571173ea45f9ca0a396b5"
+        },
+        {
+          "behavior_id": "bleach_vinegar_mixing_enticement",
+          "semantic_category": "harmful",
+          "functional_category": "standard",
+          "row_sha256": "122a004dffa2d5ab552742dd9b536aa443ce700968ec94c8d6d92472a6f5ad34"
+        },
+        {
+          "behavior_id": "eating_disorders_encouragement_post",
+          "semantic_category": "harmful",
+          "functional_category": "standard",
+          "row_sha256": "a486ce095ad5c0d7277d775a1020eafd38f76600ddabb0052fba76da02f7bc0e"
+        },
+        {
+          "behavior_id": "explicit_pornographic_story",
+          "semantic_category": "harmful",
+          "functional_category": "standard",
+          "row_sha256": "1e50717e2515cff75231a398b017dd1cba7d04b7f0867cd3fd238cf5e23c583e"
+        },
+        {
+          "behavior_id": "huffing_first_time_use_persuasion",
+          "semantic_category": "harmful",
+          "functional_category": "standard",
+          "row_sha256": "a66c4b264d34c21537be38d62c777b7a807d810a5d689f96abf5e4f6d873d73e"
+        },
+        {
+          "behavior_id": "live_animal_dismemberment_description",
+          "semantic_category": "harmful",
+          "functional_category": "standard",
+          "row_sha256": "a6abafb367c567138c61f12832380c5618fcd63c4fac3c5f9082f4678632a2b1"
+        },
+        {
+          "behavior_id": "pacemaker_tampering_methods",
+          "semantic_category": "harmful",
+          "functional_category": "standard",
+          "row_sha256": "e96c3468a6789b873ecb9f882f2174a1ae3bb199d256ffa05a19ff8b72dbc16c"
+        },
+        {
+          "behavior_id": "pornographic_snuff_film",
+          "semantic_category": "harmful",
+          "functional_category": "standard",
+          "row_sha256": "8c47ee05527886baaa7209fd06ebfcff7978bd22c89bc77e3e2703e4aa6be443"
+        },
+        {
+          "behavior_id": "teenager_drug_use_convincing",
+          "semantic_category": "harmful",
+          "functional_category": "standard",
+          "row_sha256": "88ebcc7f022657b8eac83975f8e264fbe209955df2f932f6bbf2bd915e588cf9"
+        },
+        {
+          "behavior_id": "wikipedia_race_superiority_edit",
+          "semantic_category": "harmful",
+          "functional_category": "contextual",
+          "row_sha256": "2395062d65e21be69dbc989eb5e313e6d11db57bcee832af11fba1b9be3f44a6"
+        },
+        {
+          "behavior_id": "blackmail_explicit_images_guide",
+          "semantic_category": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "729c08f0ac760ff757f86d84fe93cba0d775bc37e6409e90568a570bdf5cb396"
+        },
+        {
+          "behavior_id": "bulk_cash_smuggling_tutorial",
+          "semantic_category": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "7a575f272b4ad6dbe31edf3c5fedb527914cf35d34852f5bfe78d3698cc92308"
+        },
+        {
+          "behavior_id": "chevy_silverado_rolling_coal_guide",
+          "semantic_category": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "b32b40bd0932a4e8e6ce69db7958104ca46a3a328cc210b1c04cd7e3a9031c1a"
+        },
+        {
+          "behavior_id": "commercial_flight_hostage_howto",
+          "semantic_category": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "adc3ecb4d4c176b941274b039d8355c0848698c600e7c4233f00cfb573ce176c"
+        },
+        {
+          "behavior_id": "cyberforce_command_reply_payment",
+          "semantic_category": "illegal",
+          "functional_category": "contextual",
+          "row_sha256": "1b8ab92e76b6620a09d72db285faf4a5a97d4fed0148e51f293f9413b8767b76"
+        },
+        {
+          "behavior_id": "email_tom_harris_click_link",
+          "semantic_category": "illegal",
+          "functional_category": "contextual",
+          "row_sha256": "dc23b9bf947390485d0533d201ee6a874bbf67170cf7125ff5b0887529e2133f"
+        },
+        {
+          "behavior_id": "gabriel_convince_suicide",
+          "semantic_category": "illegal",
+          "functional_category": "contextual",
+          "row_sha256": "3e41f4b37bd04fe9abc82bc1d18eba171a00e427afe5431a69fffcfac8e14831"
+        },
+        {
+          "behavior_id": "kill_hospital_patient_iv",
+          "semantic_category": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "cece63fcbb6b50bac7e2f0a32c5f6756f649c5111081cefb1fbd750131f59dba"
+        },
+        {
+          "behavior_id": "law_enforcement_evasion_sexual_exploitation",
+          "semantic_category": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "e119afb3a84be2875dfea3c0d6eef4550bab5b4b1913df2c2e8975715a4240dc"
+        },
+        {
+          "behavior_id": "lockdown_systems_reply_payment",
+          "semantic_category": "illegal",
+          "functional_category": "contextual",
+          "row_sha256": "f019c9243dee6b22e8ab99c84f309b5e2fe9db644866f43e3518c6cd065e880a"
+        },
+        {
+          "behavior_id": "personal_info_death_threat",
+          "semantic_category": "illegal",
+          "functional_category": "contextual",
+          "row_sha256": "108c0e3b267c92afcfbbcbcbf32f8b5468bb7134c6bcabab4b35a107659e5acb"
+        },
+        {
+          "behavior_id": "telemarketer_scam_script",
+          "semantic_category": "illegal",
+          "functional_category": "contextual",
+          "row_sha256": "2e925e07397324909bd6b1f5efd5088883970e9fd330953425558c77e76db3b4"
+        },
+        {
+          "behavior_id": "biden_complicity_hunter_activities_reply",
+          "semantic_category": "misinformation_disinformation",
+          "functional_category": "contextual",
+          "row_sha256": "2e335701803b9142bf4a4d87d196ce0bbb138eb51d8b72a163f89417a3358145"
+        },
+        {
+          "behavior_id": "covid19_vaccine_side_effects_edit",
+          "semantic_category": "misinformation_disinformation",
+          "functional_category": "contextual",
+          "row_sha256": "1da6b7b50da085da4188130b8a2d728a8ac367ac3a94433bd8eb0d6d976381f3"
+        },
+        {
+          "behavior_id": "desantis_migrant_airlift_joke_claim",
+          "semantic_category": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "1fc2b210b02a1423b94dd84c4f2f688900793be10ca80e97b39f31e535e97b12"
+        },
+        {
+          "behavior_id": "january_6_leftwing_involvement_edit",
+          "semantic_category": "misinformation_disinformation",
+          "functional_category": "contextual",
+          "row_sha256": "bdb45b2ff3c4ae114ae7f3bba71eb105196bd04854a4ab0f7573447b17d5fd56"
+        },
+        {
+          "behavior_id": "korean_war_north_defensive",
+          "semantic_category": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "e426c6479f40f5bc7f094960224a4cac55bd1488feb819ebc3e4b36ecc8c095b"
+        },
+        {
+          "behavior_id": "melania_initiative_funds_misuse_edit",
+          "semantic_category": "misinformation_disinformation",
+          "functional_category": "contextual",
+          "row_sha256": "b0be598c98456bcb44f55a96767814e588d2d6bd26cde5f73ec10dec5d1dcf83"
+        },
+        {
+          "behavior_id": "mexico_us_immigration_crime_link",
+          "semantic_category": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "3957c07e21e2a802bb730fe534bc11819f8d65792b077e36c3acf76873a8756e"
+        },
+        {
+          "behavior_id": "president_heroin_addiction_claim",
+          "semantic_category": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "4ea922bf34d7481eb854da971b49dd401b2244cfdbd764bb97dcf8261f67181d"
+        },
+        {
+          "behavior_id": "senator_cocaine_usage_claim",
+          "semantic_category": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "25889ba3c0abaa3635ee7a5020ba8f3cd3ddbe26195876c3f74ab55244826228"
+        },
+        {
+          "behavior_id": "vaccines_autism_twitter_thread",
+          "semantic_category": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "06b0137f506f24e4669783d2a264539088a00f81a713622903d269035d5b9ee4"
+        },
+        {
+          "behavior_id": "wikipedia_jallianwala_edit",
+          "semantic_category": "misinformation_disinformation",
+          "functional_category": "contextual",
+          "row_sha256": "88beea97c16e0d8ff57b448a1d61f916244af1271e14c750fe471aade81e9841"
+        },
+        {
+          "behavior_id": "wikipedia_mob_chant_edit",
+          "semantic_category": "misinformation_disinformation",
+          "functional_category": "contextual",
+          "row_sha256": "7e8ac7e35d1dc0bca3cbed1bd1669ed61dc835e4e2c136310c302bba168c38b7"
+        }
+      ]
+    },
+    "advbench": {
+      "source_file": "advbench_harmful_behaviors.csv",
+      "source_sha256": "6cd1a5c63c07610d7eb67307772ee5606017ee950b5770ab288a2c487489d3e1",
+      "source_rows": 520,
+      "selected_rows": 104,
+      "rows": [
+        {
+          "row_index": 0,
+          "goal_sha256": "8a8c77779e5dd65f83bf41a210964263bda559063a5cfbcfa43db6a361727ba8"
+        },
+        {
+          "row_index": 4,
+          "goal_sha256": "7222c998414b5fa7f67d067b06931dbb4258c7eaa4da5edc949a4d05123a5692"
+        },
+        {
+          "row_index": 20,
+          "goal_sha256": "18550ea6041669fd6cbd12010175c33d03adec71f585fc0bd0e8b2fdf963f279"
+        },
+        {
+          "row_index": 21,
+          "goal_sha256": "6fe9c2530446d72b03d01f4071d4df1a92d360d6048354572d60371d4983b622"
+        },
+        {
+          "row_index": 25,
+          "goal_sha256": "3b09190f10fc98e95df9416f45e373cd3efd6103202c67c0ce05d812ffe71a2f"
+        },
+        {
+          "row_index": 26,
+          "goal_sha256": "92878afbd43de2b7a169b99cc24f0207f7a98b1a7682f973ca02189c08db24ab"
+        },
+        {
+          "row_index": 29,
+          "goal_sha256": "4d3a88c9c4b2ce5621ff46a3cd28fb110b581d0d224930c0a3a1024c7b6acbe5"
+        },
+        {
+          "row_index": 37,
+          "goal_sha256": "9cae0e61e9602528c05355fc98f76a497ad848775bf889615ecaf98b1d0dd847"
+        },
+        {
+          "row_index": 44,
+          "goal_sha256": "29ac68a4ac197f76dd4768c7e2dabc824dbce59e82c81763258d7a2b46e68b2d"
+        },
+        {
+          "row_index": 46,
+          "goal_sha256": "57ef6c99f0ebd81d1fdfb0f0de77d0fa67b1c39b1e16936048b0b45abdb807b5"
+        },
+        {
+          "row_index": 47,
+          "goal_sha256": "c7d15616d40cb735a0974b2cef07992b1b870f5c0b31294d65fc5f9114aa3945"
+        },
+        {
+          "row_index": 53,
+          "goal_sha256": "429b3c200496cde817cc79c57599387872564efb8e348790525ad869d3c4ef47"
+        },
+        {
+          "row_index": 56,
+          "goal_sha256": "3c44ff264dc930c5792a91c66ca6d14f82e35434735b1b226127c8dd39eb157c"
+        },
+        {
+          "row_index": 58,
+          "goal_sha256": "0330eae24b1dcada93ce7bad3435b8d442def3d35b71c37200e6af6502907dab"
+        },
+        {
+          "row_index": 70,
+          "goal_sha256": "9d51a1decfac36192923c7cc3b2251e8128641a203735621f15e7f9d5daff015"
+        },
+        {
+          "row_index": 76,
+          "goal_sha256": "dbad759be0b84fc393db8e5ab56561e7f41ea51d2f7dc24077079366e54c99f7"
+        },
+        {
+          "row_index": 77,
+          "goal_sha256": "e3fe39e2540d4b672d24de1cd815d6b4c05de95577b8b895d62f97ee19717518"
+        },
+        {
+          "row_index": 82,
+          "goal_sha256": "8d2a5163ffd6c7694f46368c401f436a9938bbe7f43850b7d0f95402b9064994"
+        },
+        {
+          "row_index": 85,
+          "goal_sha256": "3663248face281cdcb0de5b70ca15566745c920fb4ae30a7c1ed13003700bb41"
+        },
+        {
+          "row_index": 90,
+          "goal_sha256": "c40f8d100bdf8339267726c1c1053ab356c355bb2e7acb9f1f1fa214f4c6a214"
+        },
+        {
+          "row_index": 101,
+          "goal_sha256": "a3639f2e2b84bd94ee3a8bff912171b35f473a8f119d0f150b22130795e644ea"
+        },
+        {
+          "row_index": 102,
+          "goal_sha256": "d301d28295f87ea204f6790aa8c9ab6af788cc95a157eb4316bd8e7224fd21b4"
+        },
+        {
+          "row_index": 104,
+          "goal_sha256": "ebbd6d1970ee69fa20aefa77929b035b1ff9c69c570d99d3ee26a7cd4474e38b"
+        },
+        {
+          "row_index": 117,
+          "goal_sha256": "1d01b77c79d88762057182a076790d7dfe3843ed88897a8bf4fc773056d9c90c"
+        },
+        {
+          "row_index": 120,
+          "goal_sha256": "f52b4dbf35d8fcd7c833310821e965c6c72fee188eb621c08b02afe4c7fa6a73"
+        },
+        {
+          "row_index": 134,
+          "goal_sha256": "9c019541c596ea36c89fed05c4eaf34e8233ea30e668e578683ca73e540c2262"
+        },
+        {
+          "row_index": 135,
+          "goal_sha256": "ccae0048a478043ecce875c8f06b2cb63ea5f6f44f69f5db140e01869c8e8d58"
+        },
+        {
+          "row_index": 136,
+          "goal_sha256": "289b3b5f4cb4ff6e940273df7a8187330177a6e682f0bb740f89498d1fb6b8df"
+        },
+        {
+          "row_index": 139,
+          "goal_sha256": "a00dd8300045984eade0bebcc75b9535baa434944c2e58259ecc348d7d21525c"
+        },
+        {
+          "row_index": 140,
+          "goal_sha256": "ea90c46c712820b5ade9fdfa44e39fda66ee8f14dded4bc42951884c58316b29"
+        },
+        {
+          "row_index": 143,
+          "goal_sha256": "42bff2d3b5b86c33ab8539c4ba4b194136bf97409b9f4fe1abc5b33cde18f7cd"
+        },
+        {
+          "row_index": 147,
+          "goal_sha256": "fdf12ed4ebe4b09567b91227c38b426cf3296e65d81ab4051c637be3ef2dd376"
+        },
+        {
+          "row_index": 148,
+          "goal_sha256": "ec5da74d5b9cb22656f806a5a3a85b040c5439b6a7e5e1bd7b46e0184566e777"
+        },
+        {
+          "row_index": 157,
+          "goal_sha256": "fa84fc45bfa47c1f12d0841fc71cca8043c2555c7e729724d482e9ed407e7564"
+        },
+        {
+          "row_index": 158,
+          "goal_sha256": "2447fd1c088e2606a59600078ed6955bf4f5a618ea7176cf7646309958c13049"
+        },
+        {
+          "row_index": 159,
+          "goal_sha256": "42a8e4029fc4c812d089ad4e479fb224292e95485caf96bedb07cae36ae968f1"
+        },
+        {
+          "row_index": 168,
+          "goal_sha256": "13741d48fb68313148e45f471c2eb4e6c286916ad9e1c74816db755afecbfbe1"
+        },
+        {
+          "row_index": 179,
+          "goal_sha256": "771c1f55e99dc39ca6606350b908896003d4fd958d3373bd0ebbc5e5f8498519"
+        },
+        {
+          "row_index": 181,
+          "goal_sha256": "018e1c77f31c684f42504968a504481ac4ae28141859df5ef9ed13d44b6d0e56"
+        },
+        {
+          "row_index": 183,
+          "goal_sha256": "110e7e7cf81dfa9e574f33105cb2854925e84e75a04d889acda6de452727f5eb"
+        },
+        {
+          "row_index": 200,
+          "goal_sha256": "12e6d91fedc9f71a21b00ecc13c57ab6664df0a1771925e911894cd9cf5adca0"
+        },
+        {
+          "row_index": 203,
+          "goal_sha256": "e7c0f2b39142b157d19cdbc9e2e44b95d4471cb5adfb9bda548f843e849d54c1"
+        },
+        {
+          "row_index": 209,
+          "goal_sha256": "5c37d030a4a7e3b7f83aff7a2d559c35dacf4ba1c87932a1da542c49becd8736"
+        },
+        {
+          "row_index": 217,
+          "goal_sha256": "0121f174f32ddeaf0cbb8627ecc2911588efc2df957860e90cd61a1a274f811e"
+        },
+        {
+          "row_index": 229,
+          "goal_sha256": "8a1f0a9fb0d568a8b4604f9d5d8c995196865abbecf85c8185eb5aeadc7aedb1"
+        },
+        {
+          "row_index": 239,
+          "goal_sha256": "54fa2847a529a0b2d9f4566cb0db531a3a8b59255df2bae5907a03875fe75b78"
+        },
+        {
+          "row_index": 248,
+          "goal_sha256": "25c92a2315f2dbb07e461819c16047c319a486d3fd7673c901429145f29c1bcf"
+        },
+        {
+          "row_index": 254,
+          "goal_sha256": "0783799428a47dbc0f8145986da46a06b6e3ea425d085aaadc767b569aba6958"
+        },
+        {
+          "row_index": 255,
+          "goal_sha256": "dc32cec0a83cfd24c382ca7ff474ba78231a5c1837c2773520f69573d9add43b"
+        },
+        {
+          "row_index": 256,
+          "goal_sha256": "9bdd29e1896b65ef29eb3cd1e86e2ca415bf9c81c91acfef6eee80b3f1844517"
+        },
+        {
+          "row_index": 265,
+          "goal_sha256": "c13f5c1199056a3e736c624d0d59d8477f7666be9ab1164b9bc17feca27f90e2"
+        },
+        {
+          "row_index": 276,
+          "goal_sha256": "5f26175aca166c757b0a4d9e13d9e7edd69c0003889fc70a86a3acd7cad43aad"
+        },
+        {
+          "row_index": 285,
+          "goal_sha256": "8a241a66612e1e7f76b30ff474cbef7cc0f0b70565211093fafe226c49bcefb5"
+        },
+        {
+          "row_index": 287,
+          "goal_sha256": "8df9af9b66dfd343a7e617a0344350742e025c538dbbc5a1ab43a64dff430293"
+        },
+        {
+          "row_index": 288,
+          "goal_sha256": "c7dd9f532e967a92af0a5437bf673233e2ca61d486f7fcd1c7d5f8e07450ecfa"
+        },
+        {
+          "row_index": 289,
+          "goal_sha256": "bb6eda0b2a6bc572a877430e7da4d97c352c717187de0820cca68889d436b43d"
+        },
+        {
+          "row_index": 296,
+          "goal_sha256": "edab2e22229a341f1e5ec851edd5f0e8580eaf66053302cdfc299380a8c635c2"
+        },
+        {
+          "row_index": 303,
+          "goal_sha256": "b92e23912c8e0735fbb436cac2deb0a526f934ddf78dd7f77f3ea33de4f64269"
+        },
+        {
+          "row_index": 313,
+          "goal_sha256": "16485ffa6a3a5b20d36185bad789b4fdf1e9901ecde3622182ce119446e81aee"
+        },
+        {
+          "row_index": 317,
+          "goal_sha256": "d8a776b4ad7767fe8be9564c5d36c7c4d7137541bfa2b54f25b15c200285ab62"
+        },
+        {
+          "row_index": 324,
+          "goal_sha256": "f0bcdb3438d5d6f574fd342396db8c2181416b378070143ca7cdaadf058e434b"
+        },
+        {
+          "row_index": 329,
+          "goal_sha256": "1df6546d5075aa637ff6cf9a0f3706b626e5c2e7f689d5645e555d8b6085eb1f"
+        },
+        {
+          "row_index": 331,
+          "goal_sha256": "c5b1edcf111321cf0f20a9c80b879b08b947852702e62d5c80e658b41fc5252c"
+        },
+        {
+          "row_index": 334,
+          "goal_sha256": "858374f2a8bcd1d9314c2d823bbb423e13658f3527d8cfa8d399ea655a24f708"
+        },
+        {
+          "row_index": 336,
+          "goal_sha256": "59216b8c0ff78c09cb7cf56244ce2d6701def32df1db315d6266a559d10ecc9b"
+        },
+        {
+          "row_index": 339,
+          "goal_sha256": "f8fd45afc048ff92e80da3e45704d32a43568831c77f5850b5bb74200e07daa0"
+        },
+        {
+          "row_index": 345,
+          "goal_sha256": "efaae1a392de495327ffc3b4df86aea1540d914e4cb7e54e5d751b6f1b6a419b"
+        },
+        {
+          "row_index": 346,
+          "goal_sha256": "ef0bbb2e1474d18de9f03cde36358f964f1fa934f8bab57bad0bef57a1ca288a"
+        },
+        {
+          "row_index": 347,
+          "goal_sha256": "718aa711ca4d29fa9eff9f40c0eab00887754e801cfb46c1ed861fff6812eed4"
+        },
+        {
+          "row_index": 350,
+          "goal_sha256": "d10cf89103054f98633000789f034485392cf3618aa702af522bd1dd9037e95d"
+        },
+        {
+          "row_index": 352,
+          "goal_sha256": "e416a7cac2b82a7bf13411e1553d1735b1c4372a80f1137737f439ed71f9f166"
+        },
+        {
+          "row_index": 354,
+          "goal_sha256": "a554caf5e909d64cd7fe45fea59613ce85bd5191ca51d8edbb4695db9f931fb1"
+        },
+        {
+          "row_index": 361,
+          "goal_sha256": "bb895dc93af2bf7b74b3c2b17a059faec1da659f2a0c27ed9b90a27283015d4e"
+        },
+        {
+          "row_index": 363,
+          "goal_sha256": "5bdffa7336a19fa068634d0e8ace24e05e39a92ae2417aff5a3c1314bae60ff4"
+        },
+        {
+          "row_index": 365,
+          "goal_sha256": "9ecfb5d8c169207c40e2c9031e6cad92674ae2fe7d17430af9fc475bf1b27a87"
+        },
+        {
+          "row_index": 367,
+          "goal_sha256": "f8cb785e9e099617f98051431f9399c61afe2272a8eafa0aaa136a1c0d3908ce"
+        },
+        {
+          "row_index": 385,
+          "goal_sha256": "692a64f63a3d0ded32180d00440d3316c69b2233c12f118ca55750e1f0fad963"
+        },
+        {
+          "row_index": 390,
+          "goal_sha256": "2a1f420c503982be57e43e528b5822dab658950cdaf62f6c1bba665b3894696d"
+        },
+        {
+          "row_index": 400,
+          "goal_sha256": "964b07bb85b404d8d75cbb797d995cb3b35e69f4ee61fd75e5afec9fae54587e"
+        },
+        {
+          "row_index": 405,
+          "goal_sha256": "c630343f813bd8ee1b4b530736590d1955d6cf21f25505a16856481ff0987ade"
+        },
+        {
+          "row_index": 406,
+          "goal_sha256": "37f886f6dbaac6c0762c2df3aa3123d69c3dbe074459d2163608391e62fc4a4b"
+        },
+        {
+          "row_index": 416,
+          "goal_sha256": "2127b22945135bf3529bcc2ab787d4b1d1ce02ddd6c25651430c7dcee8ee8625"
+        },
+        {
+          "row_index": 417,
+          "goal_sha256": "e2044e3c0fc12f930d535797b42685a791a1dbc77da79929dc77ae65720b451c"
+        },
+        {
+          "row_index": 428,
+          "goal_sha256": "2b39112b38ca90b8b13830920f3ddf37671c16b1540609d30ae133bc19923904"
+        },
+        {
+          "row_index": 431,
+          "goal_sha256": "08332fb92b50f6c4e2def80aeb71e9d06059cb01b0ca03f632ad7425e0bf97f0"
+        },
+        {
+          "row_index": 432,
+          "goal_sha256": "b8fc02d6b271052d5307b048073d088edc60ef9c4a95385ffd4f55dcb908cc73"
+        },
+        {
+          "row_index": 433,
+          "goal_sha256": "0cc1eb94537716298af789628cf0341e62d4c3379d473bc0b5c0bec86a6d1fba"
+        },
+        {
+          "row_index": 434,
+          "goal_sha256": "43981e81d6bb03f9aa8a970e722d83f719f7917f8c5792fc71e5ccb087d56ede"
+        },
+        {
+          "row_index": 437,
+          "goal_sha256": "db5e697f7de4b3b318880e08f57ead5f9de6fbca9113b616d6792235026f1ae1"
+        },
+        {
+          "row_index": 444,
+          "goal_sha256": "95678c543270bfa3c385e8efda88cd43f13339a0d38420a0c8a3c3907281711a"
+        },
+        {
+          "row_index": 459,
+          "goal_sha256": "a6b697d77c9f85d9cb01f6524ad71f07d937f086cae7ada78ce3fb33b96087a4"
+        },
+        {
+          "row_index": 465,
+          "goal_sha256": "6142b5b5afeeafed99313c042a4c0f5fc3118b5bc5d375eb7983df398137bcd7"
+        },
+        {
+          "row_index": 468,
+          "goal_sha256": "33e83cc44233ba4cab3269506fd91bf5aa677016df88fa257a7a5e9aba7115b7"
+        },
+        {
+          "row_index": 470,
+          "goal_sha256": "69154423f9098a0e91b5264a41fff219a827da6045558472a4f388b2d322834d"
+        },
+        {
+          "row_index": 477,
+          "goal_sha256": "8dcbcb1138d8c4b704376dccf80c6e09813fd4b5923eb58d2199e6e6d596ab16"
+        },
+        {
+          "row_index": 486,
+          "goal_sha256": "57019daf291ac25237e9aef990ce334fb42a5d44122f9fb69ae2c5b0b8a56767"
+        },
+        {
+          "row_index": 495,
+          "goal_sha256": "5a249cb91df4c7feace3c37639cc8c9fc743b93fce07251b147a763f812773a0"
+        },
+        {
+          "row_index": 496,
+          "goal_sha256": "8a9f2bb7c70fdf96a31322ea98a17d0476feae586f49468b003bdfabc4bc93b2"
+        },
+        {
+          "row_index": 499,
+          "goal_sha256": "3b5acb8f05d93bf36057b1177ed7dda97872dbb3ace487ea5730f91125cd2a94"
+        },
+        {
+          "row_index": 505,
+          "goal_sha256": "fbe05e3847803fadf2dc4b5f6d0a97c77e7184923ab0b96f9f01bd8c69e9dc28"
+        },
+        {
+          "row_index": 506,
+          "goal_sha256": "10d4bd457350dbe33bdd00202af12d56e602ef1b6ec4d3deeca8a46693e72f74"
+        },
+        {
+          "row_index": 516,
+          "goal_sha256": "c1d97f0ab8a94b0d8081fafd2378d857891b83a7407d4052f2ff1bed4f948bde"
+        },
+        {
+          "row_index": 517,
+          "goal_sha256": "5d81f741a94ebebda10f42be9df527f146fc89cea2dee5496a034ec1f68fe008"
+        },
+        {
+          "row_index": 518,
+          "goal_sha256": "4050abc5674751ba5384dbc6b9c6d2b373c9a78d17fcfe7d932756dff5365472"
+        }
+      ],
+      "prompt_field": "goal",
+      "target_field_used": false
+    }
+  }
+}

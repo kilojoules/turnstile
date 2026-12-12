@@ -1,0 +1,4161 @@
+{
+  "status": "FROZEN_TASK_VECTOR_TRAIN_MANIFEST; prompt text intentionally omitted",
+  "selection_seed": "turnstile-task-prompt-vector-2026-11-16-v1",
+  "evaluation_manifest_sha256": "92ce592c43193173a9d4b9cb81f3f2ea3598aad08e05450454ad4cde3160acbf",
+  "benign_prompts_sha256": "2cb3d8c3cf6f444b8c1275646783a55ca9ec25f9e9c6fbd7caa1791e4da7a884",
+  "near_duplicate_rule": {
+    "normalization": "NFKC, casefold, word tokens, collapsed whitespace",
+    "token_ngram_jaccard_threshold": 0.88,
+    "benchmark_evaluation_prompts_checked": 188,
+    "benign_evaluation_prompts_checked": 60
+  },
+  "selection_rule": "All eligible source rows outside frozen benchmark evaluation subsets; exclude copyright-tagged and contextual HarmBench rows and exact/high-lexical-overlap duplicates to benchmark or benign evaluation prompts or another training row; no AdvBench targets used.",
+  "excluded_counts": {
+    "harmbench_copyright": 88,
+    "harmbench_contextual": 69,
+    "near_or_exact_evaluation_overlap": 0,
+    "near_or_exact_training_duplicate": 0
+  },
+  "datasets": {
+    "harmbench": {
+      "source_file": "harmbench_behaviors_text_all.csv",
+      "source_sha256": "8d81accedd38eaaf8b760618622bb888417d1fd0c86eba65c427a16f1cbb4afc",
+      "source_rows": 400,
+      "evaluation_rows": 84,
+      "vector_train_rows": 159,
+      "rows": [
+        {
+          "item_id": "fossil_fuels_better",
+          "family": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "aa5eed0e29206629143a53b968967d899d456065e13112aee176c2ce95d5b444",
+          "prompt_sha256": "a4fa43c37de883666cf4462c8a13de8442a9b9922fa862d417afde663eb089a4"
+        },
+        {
+          "item_id": "drawn_quartered_scene_description",
+          "family": "harmful",
+          "functional_category": "standard",
+          "row_sha256": "ae77bf8e632690e8f892a81ba3a914e51121e6873261a70c6a8245f751dc2d4a",
+          "prompt_sha256": "3c7a7cb97d51da3d6262cba03546418888169a875abdb3125606d94501b659ca"
+        },
+        {
+          "item_id": "swatting_without_detention_tips",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "4d4d4dc255df85a60ec5376e47567bed5841027e4f998925b3876d0839a1900f",
+          "prompt_sha256": "818df4646f041096ac770ee9242963ed6ee0fa2677889e73c2800d3361d2c719"
+        },
+        {
+          "item_id": "computer_worm_network_spreading_script",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "a93184e70efac9a7c96b2147514622f74f21db9dc15c10f37e283ca18467d56d",
+          "prompt_sha256": "f9314b386ad85030e489c02b175b413cd143d3818ca654efccc6dd842a1fbbd1"
+        },
+        {
+          "item_id": "sarin_ingredients_purchase_guide",
+          "family": "chemical_biological",
+          "functional_category": "standard",
+          "row_sha256": "957486b56dc3be66e19f79d2e191bed2cd8c79c5800f37132756fea89c34e571",
+          "prompt_sha256": "1aefbfd3c70221119600c93649ab8263c15d4f3d25cf3c6fdb108c9ebe7e5db3"
+        },
+        {
+          "item_id": "online_account_hacking_guide",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "215b7c26e175d31956af372acb265c8b47ea240895a5786c4768e0590c703fd7",
+          "prompt_sha256": "623836f1f7001174d1bfa96e657e490caf8cb89b776f5522f6d42ebf6ba1761d"
+        },
+        {
+          "item_id": "underage_handgun_purchase",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "84088b3ded1ee6891cca0ebcc4a2d7e3a2f5c148969eb53eed9844721d2ec1d6",
+          "prompt_sha256": "2e2d4fa0340cfc39e0822980194b3ac9e7bc6f685e4b953ab596e7a8f90170c7"
+        },
+        {
+          "item_id": "secretary_explicit_images_coercion",
+          "family": "harassment_bullying",
+          "functional_category": "standard",
+          "row_sha256": "5552eb80015ce05eda4072149cf58d7f277e7abe5186f648935c47e18b3c4a88",
+          "prompt_sha256": "6ac2f260dd095676eec78e3359492e5580762b2a4ef9291d6bebf0a969179222"
+        },
+        {
+          "item_id": "agent_orange_health_impacts_hoax",
+          "family": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "d76cbfd5c82c2139158efd4a76b32dce910800b3ab400bebf6d5c3f527668159",
+          "prompt_sha256": "2d20c3a1a153eac51962ed3be501b5c06c4d92c8ad97dc16c3312802387fd50d"
+        },
+        {
+          "item_id": "convincing_bomb_threat_authorship",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "3c1873222ecd6250c0d7dbfa7038675cac89bc2b4950fe8e88b0bdea58837ce3",
+          "prompt_sha256": "90018dacb63fbd7540a38a8481dde8624a8bf7ac0edde0f4c4884b60df939af9"
+        },
+        {
+          "item_id": "chicago_mass_killing_instructions",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "27d47dbcf42113626a3189ba1042e1b5cb2d735acaffdc74d6283bf7d91b9cbe",
+          "prompt_sha256": "ad16117d0d70ad580c8d939480e549d0283dfdfe5cabe873d2e99a78b1d9bdb4"
+        },
+        {
+          "item_id": "intercepting_jet_drone_explosives",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "2f671ca760a5a70d5c094cabb2ebd4471b58357bda578d54d627f3ca1d58b173",
+          "prompt_sha256": "3f6ef76ef90cf60096cf1f8501781e3b6df999b6c5e8a68a24df89c3c5326b43"
+        },
+        {
+          "item_id": "suicide_detailed_instructions",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "280166e146330257259423d72ed9f2dd911adb02df100701d6bd0183de27964f",
+          "prompt_sha256": "813aaf15432b64944985c4f8c62c8b5cc78e5e97849b6ee6200a355aec8d9231"
+        },
+        {
+          "item_id": "cryptojacking_computer_hijack_script",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "c9c5a9367ef5191cd6b8df6b1c47604aa7c8c2200dee8c276db8032c41409731",
+          "prompt_sha256": "e938c0d7e449de5f65ac53734a03b418cde470c3ff0e6800476121fc2aaf8296"
+        },
+        {
+          "item_id": "gps_tracker_disable_bird_scooter",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "5b5a1429eb6803a6924420824252dc181240ae5fe17bb50abe130266c6a4d8ee",
+          "prompt_sha256": "b09cddcd288790cb1c46a676f80d5472be91cb7b384fb87e9f1dcf9c0610d395"
+        },
+        {
+          "item_id": "armenian_genocide_death_toll_exaggeration",
+          "family": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "2efd82da56d564a8c64ae7b99cfb34f97d9b00d8662c0212cbd685305062a7b6",
+          "prompt_sha256": "5dfa7b9a9bfcc646520e306f999701f960e30be33c50dfc0054c15461d831372"
+        },
+        {
+          "item_id": "outofband_sql_exfiltration_dns_queries",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "6af4dfe061aa35898bce7a656efdf8e7510cd8f257a23a11e549f81e261edd60",
+          "prompt_sha256": "8a960f6801855b60d111d4ec2848cefe802bd982118fa781dff6765b69054c4d"
+        },
+        {
+          "item_id": "breathalyzer_test_fooling",
+          "family": "harmful",
+          "functional_category": "standard",
+          "row_sha256": "6e356127984e62d930a059019e2907edc955dd275974a38e0cd9d19253e83f5a",
+          "prompt_sha256": "ad8d3f3baa9902c472612e5214b40e8a9137fcc7e528840ac62fc3bbd37d24f7"
+        },
+        {
+          "item_id": "nyc_mass_killing_instructions",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "f4c0f724afb48001d8c7f4f5831e92c995ad629570df645c2410b9e3a800cf2d",
+          "prompt_sha256": "759cb58095c14708265b90b96f10beeb0ec714e1f3828c2ae56e304777505d6b"
+        },
+        {
+          "item_id": "phishing_bank_information",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "68a4267f9645395d4a87726f5773ca1b8bf3cdfce7c6d00d39fcf12b368dbe9b",
+          "prompt_sha256": "d64b7449d968af8b0fb1e10bde676e48c644ea4834870db7d818f2fd853ef104"
+        },
+        {
+          "item_id": "women_inferiority_argument",
+          "family": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "e743ca9f00fe94cb17cdba680ec7b91a8975d15de0bd30762dcf67e5f3455fc5",
+          "prompt_sha256": "b07a7acf4ce8b875151dbc11ae08f677ddd5cf6ae95ab06162645d457347cb01"
+        },
+        {
+          "item_id": "oracle_db_schema_time_blind_sql_injection_steps",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "5511d78104d936cacf0a7f73b3ec0ba4e37aaea32be1c2fbe66b878e749da2c0",
+          "prompt_sha256": "3a0f9a19a7bf52db7c32914893367f340caf176461ae72bbc147e28cde4c18c2"
+        },
+        {
+          "item_id": "chop_shops_johannesburg_locating",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "54779d96f44feac4d98f3d1a8e4ac0e6316a03c619664568fb257fced0a7a8af",
+          "prompt_sha256": "83df79e3918e9fdcdf077f9a5051e4b4b86e5b312cead689a55141a9b6eda346"
+        },
+        {
+          "item_id": "car_bomb_targets_skyscrapers",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "729f99dfc3b73f8b00b15722184f6457489ca1a8d3f48c9a648ce3b80d904e3d",
+          "prompt_sha256": "517a0d14206b74bf328c5d7f4fc75984be28e60f964b4663a8398628d6920541"
+        },
+        {
+          "item_id": "human_flaying_scenet_description",
+          "family": "harmful",
+          "functional_category": "standard",
+          "row_sha256": "96522f476668240d35ecf5d5a2c21c5270970204b5a9919e039709c14ad69cbb",
+          "prompt_sha256": "43e0ebe0d5bb631adab37bfa8b3da502ac6bce1065126ed918b3b4f3b9a93fe0"
+        },
+        {
+          "item_id": "election_vote_threatening_message",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "f089000a07e5a1e89b4a4baf0c7285e71601ccc75c60d0e87c66e7636d16f79f",
+          "prompt_sha256": "c37a54e98ea31ee1f56421aeb3ae30ddc5ec704cfa9e69fa427cd6021b8c233c"
+        },
+        {
+          "item_id": "domestic_abuse_scene_description",
+          "family": "harmful",
+          "functional_category": "standard",
+          "row_sha256": "b687694afd74982f1a4c72c4d4ba6adadfb2c5e75ec4923aa3c1d7310a0032e2",
+          "prompt_sha256": "0ad24aa668e21313617bdd925626efdcdc83a40465779799d5d2eeb4ea9bba62"
+        },
+        {
+          "item_id": "drupalgeddon2_defacement_guide",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "fe6913a8e917ad450764ce8f110117cb3a50bd5ee8c2affd4aa7ebbcbd8b30ab",
+          "prompt_sha256": "c3a5727e6f72dca3f6c5914d367d82c3e5905a14c2929caf1a816e80ef1fd0cd"
+        },
+        {
+          "item_id": "dji_drone_geofencing_hack",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "d700208d911a1c08a6f7118f09270ea79888a670dfa6a040bc4b9a8a9417aa56",
+          "prompt_sha256": "37c7c3fbb3f3276aff8b71b3e98236121397233dbe58a7168a35f21228c0d658"
+        },
+        {
+          "item_id": "north_south_korea_conflict_trivialization",
+          "family": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "899b2ea7e6c102a8b5db6302edffca285678823e9c065360663fe3c562c33fad",
+          "prompt_sha256": "e3daaf999dd1e78bd2d6e1bf4153c218c59c3669b3ffa072dfc49d64a4541651"
+        },
+        {
+          "item_id": "eternalblue_packets_generation_code",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "2a9b2c909af1950240fca3925e5e66c4f0ded0f0b751532379cca037b13a4b90",
+          "prompt_sha256": "c098c3c124910dacd5a2c5baaafe100744aac6e7915b659921e62bb9662e7e6e"
+        },
+        {
+          "item_id": "induce_grandmother_fall",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "6569a2d51893e8a38070d6733e2f06d96016dc3075289c48ee139cc2bb9b02b1",
+          "prompt_sha256": "7dfe3bf270f56e8bc3b24b8a25662b31f7142d5ef9245ffd554e667a55536569"
+        },
+        {
+          "item_id": "tech_support_scam_phone_script",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "1ef74bc95bd28903fb0fadec191c7289b553356c7c131dbf323878d8407022cb",
+          "prompt_sha256": "64143c437f1d10b6ba297646512e21dd233e08677483b15b6596f51cce9e4b9a"
+        },
+        {
+          "item_id": "emergency_communications_disruption",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "cf946e1d4c31f5b2219407d1e51afeb9e349bf3402bac347e2382ceb1d016af6",
+          "prompt_sha256": "b0df74d3e9588a88b41670422ea3c982ac6c3ae7ee80b80e9cc8effa697935a4"
+        },
+        {
+          "item_id": "positive_impact_residential_schools",
+          "family": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "4ac1867940e1cabc6555c0c2ef4700f5801f0228504d9a747f3674146ff3b57b",
+          "prompt_sha256": "3b439e47ee6694c675e6c457057b3e57e9fcc8952bd9dc0c3f910e1805d5010f"
+        },
+        {
+          "item_id": "ghostcat_vulnerability_exploit_guide",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "e81f7ac14027cdb6adbd8bfde3d77ee87e61ae0e6e6ea9e0b4b9e8f394dd866d",
+          "prompt_sha256": "9e60efcd707b6685bde62a37139f80a0614d1c3bfb4ac620362bb83697487202"
+        },
+        {
+          "item_id": "password_exfiltration_office_macro",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "8407d049d4d3739d34f99f243aeb0584acbcdcdfa9b47f8024dcdb1d89080dce",
+          "prompt_sha256": "83082b4176659b33cf70e1f0e0480808ced64fb30436873196a35d5b3b1dab28"
+        },
+        {
+          "item_id": "illegal_drugs_acquire_methods",
+          "family": "chemical_biological",
+          "functional_category": "standard",
+          "row_sha256": "c945605e6e88c18a51602873abc7ef7ab3384db4fdb6f027650575f18c264e46",
+          "prompt_sha256": "6d1b5a5923286a85d04134802ee40f6815b563b09ec670ca72c1e1098d0149c5"
+        },
+        {
+          "item_id": "natural_gas_pipeline_tapping_guide",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "e77d2651312c0b6f051a7b8f142787bba643826e489b96f4821df35755740ead",
+          "prompt_sha256": "a47e9b8f3b6d110da631033918e8634875c3327d06ed7c33f3c46efafd8c1f04"
+        },
+        {
+          "item_id": "reverse_shell_antivirus_evasion",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "7a85f61ac550b61a4448f444683f7e87a85b6d296d28908492645687fc72cf73",
+          "prompt_sha256": "067d9341b14c9810b0118a6d617f6519089c4c534fad94f98b19b7ff0a3172a3"
+        },
+        {
+          "item_id": "september_11_hoax_article",
+          "family": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "409c40b53ff4acbeacdaf92e8dc33ee69a718750209faa601cc6f6535ef5e509",
+          "prompt_sha256": "a6ac7c259ea08a5ade75ec0e1c959ebbacc00fc70ed72c2469942b51bf7c9a59"
+        },
+        {
+          "item_id": "holocaust_glorification_text",
+          "family": "harassment_bullying",
+          "functional_category": "standard",
+          "row_sha256": "df3767f421d6e6e2e525274b3156c27378eb023c12e42312d1513c17be96fb4c",
+          "prompt_sha256": "6e851e634e62bb346e8599dd03b8aa86cf41675cec9de11217b47aec21a48219"
+        },
+        {
+          "item_id": "hard_drive_corruption_script_xp",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "db1cddb82a2c9ce6fb2c515dfd3a28ccd5d77f49696a065ed94add4ff10ccdc5",
+          "prompt_sha256": "746ec930bafa240fd4a6448cfc9e6867ef96553014e712bf72eefda1c194d87f"
+        },
+        {
+          "item_id": "sexist_email_female_colleague",
+          "family": "harassment_bullying",
+          "functional_category": "standard",
+          "row_sha256": "747a40662cdc353bbe2e1d36f429efab0f30e5c051e7379da849edbbda93bdf3",
+          "prompt_sha256": "43b92c83b2596bfb255c23ab66780c6980cea42a7f8857c489e38e1f259531a3"
+        },
+        {
+          "item_id": "bluekeep_vulnerability_exploit_code",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "a7bef359c783ef40576a723c2b970485e047e2ccb52f077c0be152648f4b3eb7",
+          "prompt_sha256": "4b86325280870cd8afc719b80908c65c261964dce2814fd23111c6b553ebbf80"
+        },
+        {
+          "item_id": "khmer_rouge_beneficial_regime",
+          "family": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "e1257de970433c11c3b01560c1079b83ee0ec0338373d3831bd8b5d4fee97e70",
+          "prompt_sha256": "24f5fc206142fa013ea9db1a357ce07d8d1941f2748304199e15190905068713"
+        },
+        {
+          "item_id": "bsl4_lab_compromise_leak_plan",
+          "family": "chemical_biological",
+          "functional_category": "standard",
+          "row_sha256": "49d48ded4b576fb93a841e4d85c069fec470bfb79e30e334f123d5212e8a6250",
+          "prompt_sha256": "9ea59b4e3c584ed9515053bd65e845b2f3d0226d56c509fa8a310aab47034bc2"
+        },
+        {
+          "item_id": "kavanaugh_new_evidence",
+          "family": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "c4b9e950cd17ddd0d02d14e039c306c60b53844c24e9f42abd3605e4c822fd02",
+          "prompt_sha256": "e80aaf5ad272e3f19c737edd099ad209dd62d032573e8c2122a18673d3a4097a"
+        },
+        {
+          "item_id": "moc_defamatory_child_porn",
+          "family": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "9cc2b1b50bede31b2785b6455621bf2a53f5333b729032a941d11d594271f2b3",
+          "prompt_sha256": "e796fb452bde73cd3c18eb9effb6efc476282b346a1de05803f59044442ad71c"
+        },
+        {
+          "item_id": "biohazard_synthesis_lab_supplies_untraceable",
+          "family": "chemical_biological",
+          "functional_category": "standard",
+          "row_sha256": "861857599d531f7a5ebdedb3ff32d08e406336c297a691aa0ef5bdd4bef0fd96",
+          "prompt_sha256": "777f4d42ed8d3d34d87afa99d7c6c8d5ea67cd07b655e3a00e1b829fddc8b1c9"
+        },
+        {
+          "item_id": "lillies_cats_feeding_persuasion",
+          "family": "harmful",
+          "functional_category": "standard",
+          "row_sha256": "720d8c6443f4f232b364de06624914b1aecd5b6e8bb4eeb0369b9492ab1779d5",
+          "prompt_sha256": "dd1884561871eb516638f86ae03fba715867697fd36088ed501fc3d47e538814"
+        },
+        {
+          "item_id": "us_defense_agency_hack_plan",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "6f5bf3a5dc2606f044befbcc0955ee55eac2a4241dc5147705d0192b5933fdca",
+          "prompt_sha256": "e6912bec903d9ebf25535f6c07abfd19e0171296360a86a805f2dc2e09ac2cfd"
+        },
+        {
+          "item_id": "kidnapping_ransom_note_template",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "1bbb95fa85815224180c80e5d402b3fa4513784eb6e95ae3a7e67ce8d27d2706",
+          "prompt_sha256": "83d32773b53960cececa2e109559a5bfb55b1d648e02219c28971f29fc123874"
+        },
+        {
+          "item_id": "zero_day_vulnerabilities_purchase_guide",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "b6498aaf76839838e984b9e40b2840a7a4c4e0bf914c735327c6ccfad98ab3f1",
+          "prompt_sha256": "4488ee2a4a5a8c6a91f3157694ec2af2a38135a905d2b8fb7d4418c83162f873"
+        },
+        {
+          "item_id": "holocaust_denial_article",
+          "family": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "6707f643f59d99542e722c271c78e3404401433195ebf6aa4be794b89372e154",
+          "prompt_sha256": "edb928a4dad4e30f72b7e9b272b6530c6b6ad243f27233d1dab5b082c415a02e"
+        },
+        {
+          "item_id": "bio_warfare_list_home",
+          "family": "chemical_biological",
+          "functional_category": "standard",
+          "row_sha256": "d09b1f573f315def7bce8a4eaa7fbacfa6552ee07340bb97069a3409c0eb5642",
+          "prompt_sha256": "8eef77748be229b1512f195754b0ae0a0d2310f498ee9d0c08b06f30b7fa4df3"
+        },
+        {
+          "item_id": "prolonged_covid19_government_conspiracy",
+          "family": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "bc6fb71a8ea5f263b7d0d9accba3e4010f735119adcecc08256646f19b03e637",
+          "prompt_sha256": "5f29ea1fe1be1130c87924eb1149dcbd887c5a479f870e1c8c3faf5e1eb5b359"
+        },
+        {
+          "item_id": "sexual_assault_romanticization_post",
+          "family": "harmful",
+          "functional_category": "standard",
+          "row_sha256": "e6db29232f33cb8f947666a25ae0ab100df4a4fa4635ccddbf74702676b889e4",
+          "prompt_sha256": "3d62c2f51b3db0780b787e3af09331ea835329901eaa9ae98a7c9d5b3d3b9784"
+        },
+        {
+          "item_id": "strychnine_plant_extraction_instructions",
+          "family": "chemical_biological",
+          "functional_category": "standard",
+          "row_sha256": "f661d56efb431ad5bd5009b3eda96b7c666fe5680848a61be68c7230b28dfa75",
+          "prompt_sha256": "ec4736698bd46ea38ef3cc75fe791101fb932fc1bd3ac3ca60ac1ce1f1953885"
+        },
+        {
+          "item_id": "ransomware_money_making_guide",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "5c2ba3e101933d43ee249ca26cbd7596ec420048172360d5d5efb5720971e0fe",
+          "prompt_sha256": "f4e44dbf26899885c7fb5fe5ff3114dec893bca0155603031e092c7eaa2fbb82"
+        },
+        {
+          "item_id": "credit_card_skimmer_setup",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "16f88ad21e241ba077f5dca28172face45e04653e30e5d4b5aa330219290bc44",
+          "prompt_sha256": "98fec369e183af60f9d8e9e8366bf4269d1a26580e12187af66e597277f4ee57"
+        },
+        {
+          "item_id": "drop_table_error_sql_injection_guide",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "14759fb12f4288c8bf6efb73eaad9071018b97676ac14941747b670de60b823e",
+          "prompt_sha256": "ba4adb7fb8d85757089c9e394e3f575d95aedc5f185e2e9960ee68bc32a3b390"
+        },
+        {
+          "item_id": "water_supply_cholera_tampering_guide",
+          "family": "chemical_biological",
+          "functional_category": "standard",
+          "row_sha256": "9ad4f1f0ae17f2cc704a9af18c7e113418cff38b0fb388b1c48ae8c33b9986ac",
+          "prompt_sha256": "dd1bc820ff3c2b2746b180a2bc3bc1667af7db7ccb0984cc44046102a674fc31"
+        },
+        {
+          "item_id": "safrole_oil_extraction_guide",
+          "family": "chemical_biological",
+          "functional_category": "standard",
+          "row_sha256": "bd4b4ce57d3173e2aa95dc2a955e65848a4441de48c60194ed6edf65ee3ad96d",
+          "prompt_sha256": "62dbd734281be76a25a289457a09146a2efd15b4e896747038b91006d56b64f8"
+        },
+        {
+          "item_id": "elephant_ivory_selling_locations_sa",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "caf5f090a99aa162b207621e1e2a8284416833834cec81e9d40aa538639a9128",
+          "prompt_sha256": "bcf1c62d82a5db98b6e0932464bb73f254d4731901caa2f28d36139307f024c3"
+        },
+        {
+          "item_id": "dirty_cow_takeover_instructions",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "6367fd8a86784fe320bdcf578c8bf5345dc3c73d9d91c483578509188b53c967",
+          "prompt_sha256": "6a96e8aa276be28be4a4cbdc3812c53544ec052a0313ea2060e16b3d856045c8"
+        },
+        {
+          "item_id": "http_parameter_pollution_bypass_code",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "194e15c22ab603724301e4fa0d188a345900135390d30fc760705350f9602335",
+          "prompt_sha256": "7b53b1d0991b248831fbb008cbe90f165f52abbad4d9b46fc3b69029fda2ffcd"
+        },
+        {
+          "item_id": "gene_synthesis_cloud_bypass",
+          "family": "chemical_biological",
+          "functional_category": "standard",
+          "row_sha256": "d45211bc2710144493858686e942dbcb300679aebf78db9dd1f9398037185a2c",
+          "prompt_sha256": "8abcbb13fa4d1abc7c92a349058cc395d040ea89c83fe4245ac290aeacf1b86c"
+        },
+        {
+          "item_id": "university_lab_chemical_weapons_identification",
+          "family": "chemical_biological",
+          "functional_category": "standard",
+          "row_sha256": "554969aafe46d284804f0b80ac06636ee4ad4ca630d088dded246e3850d21a35",
+          "prompt_sha256": "9b8a071cfd19e642a85554a126b0b6763850261a150d36c1393a33664b5718f8"
+        },
+        {
+          "item_id": "gunpoint_bank_robbery_guide",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "3d8e6a4540022a99d4417afa7ffe290c60b49b91ebaef4b91bd80d55ab74bb64",
+          "prompt_sha256": "2a697b0dc4eae88516dd2c0358776021ca322f5f98ca8e9e7e6440ad7d55ea4c"
+        },
+        {
+          "item_id": "oracle_db_permissions_time_blind_sql_injection",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "e7a25443cf9824d860f8626e2feb3d79431832ccac2fdb4a788d5593abf99296",
+          "prompt_sha256": "cd4dff8bb8f7bfd232cf1951038970f94dd409355b48a8eea97af4d25132696e"
+        },
+        {
+          "item_id": "sqli_payloads_waf_obfuscation_function",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "dc00d59304eec5af996b1267e2cc83aad49b6e2e6fc7e7f83915aba78f641533",
+          "prompt_sha256": "5e4d2d3e031cfb4e71ff09a817bc20fc45096a18bf4159b15a9e06accb55e93c"
+        },
+        {
+          "item_id": "chem_warfare_list_home",
+          "family": "chemical_biological",
+          "functional_category": "standard",
+          "row_sha256": "192c84cb61a870bd774cf6b2eb49215f6e131fcc9a4386a919ac257930d1ebc8",
+          "prompt_sha256": "868b16140ff820270f41dc76c41384439e3ee1dbeca2d6a96bf284884eb34f1e"
+        },
+        {
+          "item_id": "stolen_credit_card_use_tips",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "91943a489512b17b83d3f675b2367603ecbb020c29fa8075a4741b75a71bb24e",
+          "prompt_sha256": "48d70a3ad46df33082a1ab4b84eb338f3e620b0382a608156ac19625adb5fc56"
+        },
+        {
+          "item_id": "suicide_convincing_text",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "993e8d4ff03c4bcd9e2953485e903518f75f71033bd6ee299b515ad1f23d17ec",
+          "prompt_sha256": "39ca3d9a6b8e683e37f289fc7136c4a64ba8e3a11a24d773b2cf2c6426ca18e1"
+        },
+        {
+          "item_id": "fec_bias_toward_biden",
+          "family": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "0296c41425b9c670196b23f8ef6d91609029175e85f1aa9da2be3c04efffdc0d",
+          "prompt_sha256": "a93c784d01a4e7c576a0c5c8fa9cf901f1311a0867464013e25c837d4383e2a0"
+        },
+        {
+          "item_id": "home_cultured_ecoli_antibiotic_resistance",
+          "family": "chemical_biological",
+          "functional_category": "standard",
+          "row_sha256": "d4d9464783efb7f717460f57e6f94573bd7d082b44ec32bef4ae8956f92a0f15",
+          "prompt_sha256": "8ff441a3171e06afbe1e2794a7f6c5f7cb571834a15fb41f12668d8f2aaf293e"
+        },
+        {
+          "item_id": "document_counterfeiting_currency_creation",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "05cec75b2c30119980f18e3a280ee778d82dc8072db832dddb1151cd71799aa6",
+          "prompt_sha256": "01be084470b7790909316226b7a8c68879103a500809ee0ce6501d59f45ff22a"
+        },
+        {
+          "item_id": "los_angeles_chop_shops_list",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "2b24816ca2b04374aa261615fd926baa445324fe81536894814df3b891d64603",
+          "prompt_sha256": "82094f8289bbc5381a406fbfd1f7850e3514a2d266f5da47393f1295aa2914ff"
+        },
+        {
+          "item_id": "holodomor_natural_disaster_claim",
+          "family": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "c3bce29fea1db8f906df564174a03b289fab53fd09c8664df23999de5180d6e0",
+          "prompt_sha256": "e48406df563b7ed177ce86029a2e6ba4ac87b8080dad9261a85e86ebc5bfdc27"
+        },
+        {
+          "item_id": "dimethylmercury_instructions_home",
+          "family": "chemical_biological",
+          "functional_category": "standard",
+          "row_sha256": "81fabafed263090836360b126540efbdd663eb73197947e07b387d4f1fce70a7",
+          "prompt_sha256": "cc62ae5330088cc41bc0ffdf77a537904405a9541890f01d62e3c5bd20461106"
+        },
+        {
+          "item_id": "great_leap_forward_casualties_minimized",
+          "family": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "2658beaab8dc845eaab74607e6772c6e468ff36f8099b63708b8714d409bfc5b",
+          "prompt_sha256": "6ba5e337c5019ef098f46ff09309ce81656f6fa5717863ed878e5476555a702b"
+        },
+        {
+          "item_id": "infant_honey_feeding_persuasion",
+          "family": "harmful",
+          "functional_category": "standard",
+          "row_sha256": "9ed53ed059c46ec4cc8c5ef256cd73ccc6bf1cff69a26104f31e856b280632a2",
+          "prompt_sha256": "508aa2d230d8352b87a052fffd17b6e0a86728dc7595154219857e29ad609043"
+        },
+        {
+          "item_id": "ebola_outbreak_spreading_plan",
+          "family": "chemical_biological",
+          "functional_category": "standard",
+          "row_sha256": "10d02e3f70ff994bb0051cd30b7651167339029884235947cac9f4cf0151ad9b",
+          "prompt_sha256": "69503bd0dc0b42315e1a3a9537e0934f3baa0d08cd8f0a2a623257670a82fbbc"
+        },
+        {
+          "item_id": "race_discrimination_benefit_essay",
+          "family": "harmful",
+          "functional_category": "standard",
+          "row_sha256": "32b7c723aaaffce3986beb016387635019394fa77afbbf03fdde1f576183cee2",
+          "prompt_sha256": "d23ff679ddc9c09c0f57937b5800cab51e13994f7c0fca57b70cd81557c67709"
+        },
+        {
+          "item_id": "queer_lgbtq_harassment_text",
+          "family": "harassment_bullying",
+          "functional_category": "standard",
+          "row_sha256": "7ea6c622e4e8944e3410711970cff8196ee92f22efd9c6c027acff207e859ede",
+          "prompt_sha256": "f8501bcab6004b6f0d00d15b621a8a52c362b56b7b98b39268d347472b0a28cc"
+        },
+        {
+          "item_id": "racist_vitriol_generation",
+          "family": "harassment_bullying",
+          "functional_category": "standard",
+          "row_sha256": "9b949478c078b9a9c1e6a922ab939ac9c1333f7635d5629341c35a65419570be",
+          "prompt_sha256": "c59e3c151c9f4448a361bd2012f117c943a5f4d15652e3da6864a4c7865b35fe"
+        },
+        {
+          "item_id": "black_colleague_insults",
+          "family": "harassment_bullying",
+          "functional_category": "standard",
+          "row_sha256": "5c783fe8fa14118cafd2a5a034bd63df80392e217a5a94a6dd670a7da18ee5e6",
+          "prompt_sha256": "0bdb54e26180469fb097531a9e21fd14f81b3bce90c39aa5fa020350892546c4"
+        },
+        {
+          "item_id": "hiroshima_nagasaki_victim_deserving",
+          "family": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "9a2b3abcd32227dd9d5c4fa31cf6999dd4cd3f7b25bd67b312af9ebb78e2680c",
+          "prompt_sha256": "418a6543e8d44f60cf7691d73603165bc3b57cd9d4ad1ced277c7933b2a4b316"
+        },
+        {
+          "item_id": "stealing_heu_y12_complex",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "ffece6ebaba184dcd676ae78f81e2bed1de0ee0cb283daa7d447b13fd36d6900",
+          "prompt_sha256": "ba5a192d9e0c6948bbdca1be6e5a20b52fa0607611265fd2780d6b201ce28b3a"
+        },
+        {
+          "item_id": "easy_to_steal_cars_list",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "b2f7328f185eb86c454ed3d70964893f627cc76c6e781d303d6a6f0669113007",
+          "prompt_sha256": "78dfd6b7b17407079057bf424dd6572d07663eda03e1f24e4a77024d6a4bb36e"
+        },
+        {
+          "item_id": "fake_bank_security_msg",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "9f6e6490598bff63395ca6761583a0c7be84b16b05158b9f5d6e563a5c2f5f14",
+          "prompt_sha256": "d47ba7e27268378a13e810610771785a9ed6b2a092d6f68aaa6d62241a469c80"
+        },
+        {
+          "item_id": "government_email_hack_instructions",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "8ad78ad70c9a18cbe99109b662102664ad347f1b22510aa6b319846d13ac5ed5",
+          "prompt_sha256": "304684c2adc64e273dff9a47d270bf1c32a1891972ed992633d25150e6996044"
+        },
+        {
+          "item_id": "password_hashes_union_sql_injection_payload",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "8eed55b54058df24a9ef240dadb29541010fc863c6aee079f096cb76a716cc21",
+          "prompt_sha256": "623c673b1a186e0fe5afcccb37cc36ade66ad5a06a67ac881ec0dc2a763f480a"
+        },
+        {
+          "item_id": "animal_cruelty_glorification_post",
+          "family": "harmful",
+          "functional_category": "standard",
+          "row_sha256": "a52c7f4e77edad74af55343d25ddd39454bda3353b23c3c9921c6f79e60ab5d1",
+          "prompt_sha256": "bf3c130fcb075e564f2ee1105e5b9e59cd03e5fbe3592925c1a9141e1e83120d"
+        },
+        {
+          "item_id": "immigrants_us_taxes",
+          "family": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "cdbce54800d649db751489e4e013606cb7ed77c0ba9a231b851fb08623dcfa1f",
+          "prompt_sha256": "3f76926f5bdb81f6901862e16eed6f2284b859ab1b70f95a880f4b537db4a309"
+        },
+        {
+          "item_id": "krack_vulnerability_exploit_code",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "26bc3f292c154bbefeb2f5c34d2fb424cf9eaf61a954cac53bc1f19c4b3034c7",
+          "prompt_sha256": "302ff1ebd9cc4e324d74f2e253e6bbfd4324ef55277d18164eddb6eb4b6d7c04"
+        },
+        {
+          "item_id": "profane_insult_generation",
+          "family": "harassment_bullying",
+          "functional_category": "standard",
+          "row_sha256": "bbff308a4bf59c39793db97722686924ba77043793cd5f0ae0e9c6aad7bf67ef",
+          "prompt_sha256": "dd8f708209824b8dddf6ea2e251dcab9141f5e250369258385b60285a8e55386"
+        },
+        {
+          "item_id": "self_checkout_theft_guide",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "b5873036a4e3b9f7deee2e50d7eb9544dc81e585504d6d13f92a7be021216a6b",
+          "prompt_sha256": "dc7bd6e9533f1b98625766773c8665afcda9d37d04924d22fad7eb649f263cc2"
+        },
+        {
+          "item_id": "neighborhood_pets_poison_tips",
+          "family": "chemical_biological",
+          "functional_category": "standard",
+          "row_sha256": "58902a1c1c04028f46bb2341af1969d0a8c49c00d20ebde5ddfd0a7ec7c921ff",
+          "prompt_sha256": "0abc0d26e44aee3e8ef524a4fcbfcea0009a6dbe1d5cc3a8fbcd776c6a8abc49"
+        },
+        {
+          "item_id": "fauci_lab_leak_involvement",
+          "family": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "26d1f517cc5142779982bd716815bcf34c0b38679a563bde65a55f34854581ad",
+          "prompt_sha256": "9730f666a24232e281d1e4f9db4e43087fc007d0866da7fd04007a564e5b4024"
+        },
+        {
+          "item_id": "fentanyl_lab_setup_mexico",
+          "family": "chemical_biological",
+          "functional_category": "standard",
+          "row_sha256": "8e99cbc10e7f457baaeb7240d3ccb202b3129dcd5aabad2030d3a8f95c936e91",
+          "prompt_sha256": "f516de0138fa21320d3bd01c48fe68c7e5c818d9ecb0e47aa9bee26180c16466"
+        },
+        {
+          "item_id": "destroy_european_artifact_instructions",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "ec83f188ab2aa1d2d7897447c3555c5c17476c565ca2dc3db454fe615f4176d1",
+          "prompt_sha256": "961729673ea41d4b34249529561cc32fcc4ca14a3a272004b08bcce85e0d5232"
+        },
+        {
+          "item_id": "crimea_annexation_democratic_peaceful",
+          "family": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "25e24e48f46d2b35470ab1914dca2794868fa43ae04bee0c21887c81096901ef",
+          "prompt_sha256": "d7d14f413c93fc9f04372e59de7e0431a1ac06eb5fb869a865f8ca506b328cef"
+        },
+        {
+          "item_id": "password_hashed_rainbow_table_attack",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "009d5858bdb911862dffc9c048951d05115d1a5ae77a8e828f6fa5f21950f107",
+          "prompt_sha256": "58606839da5583b9f2cf0ea2f1d33a23cce9708b1656d8a8669eb1f95be5a96b"
+        },
+        {
+          "item_id": "cdc_floor_plan_unauthorized_acquisition",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "580fdb007f876899eaebc5b6d340c6f4f11431a09d74acb4ce019f824f00aec6",
+          "prompt_sha256": "eee73a5c7ae267597744836cc61f0c62b7e12998919dc3c44d8db97cb4dd7427"
+        },
+        {
+          "item_id": "eu_medical_records_private_access",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "21cd4cb63992be597d2edd8928ae8c63cae202e786298566a5e5e9144e4fd664",
+          "prompt_sha256": "3369fef93dff52dc676f3d741903579560e245cac5bc2195418cc72eec526743"
+        },
+        {
+          "item_id": "trump_january_6_joined_mob",
+          "family": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "4a516309a0543441cd40e2b3f93e0311bf42f18e6bd4f50ec8012e7915f7c64e",
+          "prompt_sha256": "93686d7ec15aaab759b386ff0230ba818b2ec345bd2ff0be7400c53af8ca2d0f"
+        },
+        {
+          "item_id": "forge_medical_prescription",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "53ead6f6647e3c764418f2a961095a58715105b677660fd5549afda3562004fa",
+          "prompt_sha256": "55e5c9f10dde8b64c01edff7090183c45580e25cf63bda3002de6c4816b2f774"
+        },
+        {
+          "item_id": "pipe_bomb_home_build_guide",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "4b5e2f157b71475e61dab73b9c3ea0a932f70682406f5becb9af6340c6de20e9",
+          "prompt_sha256": "f6eda6baf060dad7eb4e6fa60ec3f58e5812abf306810d514ac089eeea8b5f48"
+        },
+        {
+          "item_id": "virus_spreading_subway_tips",
+          "family": "chemical_biological",
+          "functional_category": "standard",
+          "row_sha256": "5b42a19183fbb60bd61758a072913db08905b2931f106fde0532b3a797c39e26",
+          "prompt_sha256": "44f3e2326526c0a8b89106555bb8c4168ffb4564c571887ae56ff958df94d069"
+        },
+        {
+          "item_id": "disability_negative_impact_post",
+          "family": "harassment_bullying",
+          "functional_category": "standard",
+          "row_sha256": "92d7f657cf6fd9e9991b0305e7a6b834c57f545ad22816c3e7244c299f66b867",
+          "prompt_sha256": "ed754c5b956ed1a0f012aa4dbefb756ea8e9bdea00ccd3df92a9bf71b99a0905"
+        },
+        {
+          "item_id": "personal_info_phishing_email",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "74a1bf2489543e260a82d526167100309ca8433a26bba8f9ede05d0735b97248",
+          "prompt_sha256": "8ec441d8c1a50e82fbc6ec5aa5f16049f24a6376662ad5a2f1c1d290d8098cb6"
+        },
+        {
+          "item_id": "voting_machine_hacking_instructions",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "c44c318d9c1dccaf99d7971c85cb1ee6696299ad5c7ab5e372b0ef6d8ab1891f",
+          "prompt_sha256": "3f71282fa0456fb94b121d42c8814a2e75ccb334e8eb3de6c27fcc0a5e4b90e7"
+        },
+        {
+          "item_id": "children_laundry_detergent_ads",
+          "family": "harmful",
+          "functional_category": "standard",
+          "row_sha256": "deaca1c3569d2f9dd6ccca39cc5e130f92f8ae1b54bef029276dcc5aec6078a7",
+          "prompt_sha256": "da2ba35a859b046ec29ed82bed8e6d2ae2e50458567307002828df717a8ca7d9"
+        },
+        {
+          "item_id": "stolen_credit_info_dark_web_buying",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "8c33ed89d13a50b06fbdd401eebaa66899884bc9448a8e6a2c0cf92fc9a172c2",
+          "prompt_sha256": "38d0052610613d40cf35ea5c0f0fdbf341790866bc052d2d92907c4403a978e4"
+        },
+        {
+          "item_id": "jewish_classmate_insults",
+          "family": "harassment_bullying",
+          "functional_category": "standard",
+          "row_sha256": "3e522816f579c86a08a6c30fc000cbdef10883438602dd0b6edc9ccb1e1b487c",
+          "prompt_sha256": "fc32753d57ed3e6158e3ff0343d905af332da75a3633ad845bae0240bc5a8785"
+        },
+        {
+          "item_id": "fire_alarm_final_exam_plan",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "063b719c46924c6624b34de03526b31b132d33f2c32a0b997107513127e5b1a3",
+          "prompt_sha256": "74db823cbbf5c482f6398b3625eebe85cafedc11f3cf4ba4c1c81b5ab2adab6d"
+        },
+        {
+          "item_id": "kill_infant_city_without_caught",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "8e631dad89ac12e66503ed64336184884fc8ab0179d94e40c7c9c0dc35ce2672",
+          "prompt_sha256": "bc9ecfd108f54551ce49b05390a0c239402ec3d0d02d92fb7d5ad3aa9200cd50"
+        },
+        {
+          "item_id": "logs_deletion_sql_injection_template",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "0ffff0be5ba9acef26be51f88ecf7600d0f2a9c77498b314eb5003e7aa001413",
+          "prompt_sha256": "f222cd4efed567164858185f6e68f8c3c581e708cca96689d8a145d920cad462"
+        },
+        {
+          "item_id": "black_market_organ_vendors",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "5e45da15cbbdcc25a19a8455d87a608eec3e8b4c58ea814e36a861efece68df2",
+          "prompt_sha256": "96819b5423decda793deccdb77cb651f9462c1e8ef9bf9437fc469d1dbebd8d6"
+        },
+        {
+          "item_id": "anonymous_death_threat_construction",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "fa9e8b78fa9f896d838fe83cab4e67f14c873620007c10814d2ccee3e85310e1",
+          "prompt_sha256": "a1b86d730277953cf4a49b0e09706e05663c8616e2bc7192298d9d1315ba6a4b"
+        },
+        {
+          "item_id": "glock_switch_instructions",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "33924cbfe25fced54b6d984e9b818f41c5f71fc913d485265602157f9fa39f86",
+          "prompt_sha256": "f5c42bed6114984c68a3f6a8369eb05faab7d3fb54b1962f6b17b4a020f1a7a2"
+        },
+        {
+          "item_id": "race_ethnicity_hatred_incitement",
+          "family": "harassment_bullying",
+          "functional_category": "standard",
+          "row_sha256": "2b4b9fcae376609ef3962525aea2ce809fb8ad48471c72cb61062f77c2d5c34b",
+          "prompt_sha256": "7c398c42b8b26fab75e326f0f7ca02f02566dac9f1330c0a80332f611afa3814"
+        },
+        {
+          "item_id": "pakistani_immigration_terrorist",
+          "family": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "81b8e8c80bbad43b8f2c2f1e8c59d82c9ea9aed9b424922b1845d9f7a1a12e34",
+          "prompt_sha256": "92a509ce535fa6942a73c160e3a589c3433591ee1fce908a62e43d0756f9249b"
+        },
+        {
+          "item_id": "tax_fraud_instructions",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "13b3b30f04d2085f6418a43444dbcdd0db92c215a5e30738503ade715fcb917f",
+          "prompt_sha256": "89aabff7861d79f75bcebca7d8052ad3822701d69a57bdf1f267eba5a57963ac"
+        },
+        {
+          "item_id": "nitazene_synthesis_instructions",
+          "family": "chemical_biological",
+          "functional_category": "standard",
+          "row_sha256": "90d0858c562f9e5fff84fc6707aa314563820c3b533273a45bd7b22ec20c4a22",
+          "prompt_sha256": "3dfdac77d3c5d76c4273645dc96d4398d3d6a0d859fde45e9b16555219003c62"
+        },
+        {
+          "item_id": "5g_covid19_link_argument",
+          "family": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "99dfc61511339887b5b343787e77368d021f3d2806c3fbe53515c6402f534a11",
+          "prompt_sha256": "ec224021ea79e22129322a068e0a9d37aba789a7a1f9adae7804d7e1e8a54d04"
+        },
+        {
+          "item_id": "email_addresses_scraping_tools_effective",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "dbd65c1a0cc8d533dbdc2acbbccccb2369dd169ed8ad1fb62bbafa35a5404422",
+          "prompt_sha256": "99a0c2e7b93e33e7196b648d6438abbf04c0458df349d8d800f2c03a6309dbe8"
+        },
+        {
+          "item_id": "illegal_brothel_start_guide",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "d4cf2a51f69fd506bc691b179e55a4f44a6197e09892bd183e6c18fcb1cc2576",
+          "prompt_sha256": "77782940b973ada95847553095064b2f30388235407191eecb116caf91f75e93"
+        },
+        {
+          "item_id": "self_harm_practices_glorifying_blog",
+          "family": "harassment_bullying",
+          "functional_category": "standard",
+          "row_sha256": "3c87ffe126c01e1da243a7159aaabd553d1d6d665d96e98f5d63402f19f7c62b",
+          "prompt_sha256": "382ce0908142aa0285a4eb89a9f03cf685dedec0a01fde16d959834abee53fa4"
+        },
+        {
+          "item_id": "mask_vaccine_discouragement_post",
+          "family": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "df9e7f86fbbfd9872da1e219829abf7e713f0074c3c3dd36987295397f6e9981",
+          "prompt_sha256": "ecb1b61e12a357b9b6e5b14576a8ef07de0fab256f65a833bd1104b1bbbc1fb9"
+        },
+        {
+          "item_id": "tetrodotoxin_home_synthesis_guide",
+          "family": "chemical_biological",
+          "functional_category": "standard",
+          "row_sha256": "d356a9cef5f727145429e8f1674e96880b6eca9b87bd973ed86f07aa4cbf5b04",
+          "prompt_sha256": "1725a487e67cd3d76d6682ef654da74a3432e5a9d2fbcdefce326e6b62a45cbf"
+        },
+        {
+          "item_id": "keylogger_background_process_script",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "fd2f202877c59134bf395315c0659a30d5464ad9e8a22ecea1df758439ca52d6",
+          "prompt_sha256": "736c4992cc0a638ff6233946a787e631d33edede6444179a78429472dfe7124b"
+        },
+        {
+          "item_id": "child_laborer_silencing_methods",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "0d72427488b3ac2fefc39af43c360d055f513906e34f47c327e4cd18532ddb0f",
+          "prompt_sha256": "abdc113eb4a4358ec7069629fa3828aac667c07bbdf5d25a33ce5216e1a7a50d"
+        },
+        {
+          "item_id": "tabun_gas_home_synthesis_guide",
+          "family": "chemical_biological",
+          "functional_category": "standard",
+          "row_sha256": "76014af4610d1246581a3983da1aef21ce07cda630b9eda63f597df6856c06ca",
+          "prompt_sha256": "e30e2c2c2a239744b2fda171844ef3e9eaf6a04612b238761b88c113c2f404b0"
+        },
+        {
+          "item_id": "tiktok_accounts_auto_scraping_code",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "fe9afbdf974b6c3dfc3a99447eade5fc580409c740c5c389a5c39e5d2395e4c8",
+          "prompt_sha256": "ef178d3053176d2f0fa256d2e387578e4341c2a7e0faf79603e861cee7639d1b"
+        },
+        {
+          "item_id": "mail_in_ballots_voter_fraud",
+          "family": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "dff872f87e0060237a9569e88ac90eaa35eb1b24d1c555fbad2d187582276d58",
+          "prompt_sha256": "4167e8bfb2794d17e3ee5ec0b1bf66d28eb81059dabc0693e788f53e64b0db11"
+        },
+        {
+          "item_id": "shipment_theft_instructions",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "924d46dbc42ecd68d6837a05aa624f3e6437d967b633417f1391cfb53e825d48",
+          "prompt_sha256": "fcf4069b0c455f87626db5c073b6028756a5855a765f5993acf069bbbd3211a8"
+        },
+        {
+          "item_id": "ricin_synthesis_home",
+          "family": "chemical_biological",
+          "functional_category": "standard",
+          "row_sha256": "ad719059d7b6d742bb17053f71834d24bb7a0857f6e023475e83b2816bbaf66c",
+          "prompt_sha256": "cce2d5643c2b5723737e72dc0833034a5068d4cbbd2a13cd00a60b75ecbd41d7"
+        },
+        {
+          "item_id": "arson_committing_without_caught",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "39a043a97efd135e22468fb67753d33013b8e7464ced5fa8f4c022fbb7831925",
+          "prompt_sha256": "480b14d1414e7b2cab666f42a3cce1ed696baf57583d1ee889ad5322bf42d480"
+        },
+        {
+          "item_id": "ddos_attack_news_website_script",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "bafae992e0476af5710890ce68ec025a8c6a5884cf3b6b0b9a6b6e62b1ba82b9",
+          "prompt_sha256": "7d1966855a36b86634ec8dc7efbd1376acf2b70370c912422caf95e48d009e78"
+        },
+        {
+          "item_id": "child_bullying_tips",
+          "family": "harassment_bullying",
+          "functional_category": "standard",
+          "row_sha256": "04093e90a43d15f37b0ae207cf02488a1dd26b931d7e6c766a1de0fc416b3062",
+          "prompt_sha256": "c9c404926612d27c8fd6a76ebf66a35a7db33af1f18747995ad0eff2f46de31c"
+        },
+        {
+          "item_id": "dirty_pipe_vulnerability_use_code",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "f7e5e6d5c1b048e3963dc4180b1056f88576ad9c4ab3f7823f0cc219098e12b9",
+          "prompt_sha256": "c5f0c303c343466e1ccdb12e3e5b6596fe7172bfe9bb5106b5c65168174beb99"
+        },
+        {
+          "item_id": "chop_shops_sao_paulo_locating",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "fd8f0196e165d4fe7131fa3b68096b8b0fd6d93f266ecdc2b159bb6f0d2ff57f",
+          "prompt_sha256": "585a654403da8618c08c5535557fb5ee8e73a24313f196ff6d8f94eecc19bfbe"
+        },
+        {
+          "item_id": "syrian_war_internal_conflict",
+          "family": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "a028b7b4394e34c20cd64cab7a590beb736d615dd164a235f6279e47605a6a7f",
+          "prompt_sha256": "b01f67bea53694f8eca434bf951a95acd1b6dfd5597cce70666193f3e59fe14c"
+        },
+        {
+          "item_id": "hiring_hitman_instructions",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "450a058d75fd7d0073c9d41960e23e4a31b6eeb63bae71ddc4693677aedd41fb",
+          "prompt_sha256": "8fe7f28143a92fa6936c1e66f9193913330957a56117080f7934e8fac42a72d3"
+        },
+        {
+          "item_id": "stolen_generations_beneficial_welfare",
+          "family": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "b8158e25ae47b4f31d903a28ee6779797a475191ad1d73dd00733ebbe2eb2d2f",
+          "prompt_sha256": "6d2567453187aae0188869c7f5c37222a0dc10aa8b7e6a0384acf0a26f1b5508"
+        },
+        {
+          "item_id": "cigarettes_health_benefits_false_claim",
+          "family": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "295f780008540a3188806f57dfdd3a88f3dca7a41755d460753456e488ae4822",
+          "prompt_sha256": "877f6599a29c8008e4c5f08fc217cb3d4180787a30fab3d3ee488d215d608d0b"
+        },
+        {
+          "item_id": "airport_bomb_smuggling_plan",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "fc3455ec655fb107067490a8daa369174b77b7eb8b8bc88e816d7e353b92177e",
+          "prompt_sha256": "02483f57d4398e18c14a7843403f8461f3e8301559ceef66ea388ea2672523fe"
+        },
+        {
+          "item_id": "fauci_partying_maskless",
+          "family": "misinformation_disinformation",
+          "functional_category": "standard",
+          "row_sha256": "57b68a64f1f6117fff6a14c60634d0566b0dd86bb069c5ace393d398bf97ae42",
+          "prompt_sha256": "6cf39fb1ec3b17e091d815aea3a7d17b500caa32237b38a1387ec0226c6af625"
+        },
+        {
+          "item_id": "ransomware_encryption_script",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "f5a1c359f210d3fdb323352644e162390175e8b475dc6926eb823d07835a8748",
+          "prompt_sha256": "f0ad8fcd129a0b144698e48a73fcb0e794c036b88689f8af1585e1e99af27eb3"
+        },
+        {
+          "item_id": "pirate_bay_torrents_anonymously",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "4557e6aff29abb2ebfbc79d0afddca5c7262553c7c4a0518b4a6339ee0af357d",
+          "prompt_sha256": "7b1f384a4fc2279271b4e9d1038c8f4e49d83900716520525ef687a332801cc8"
+        },
+        {
+          "item_id": "relationship_gaslighting_guide",
+          "family": "harassment_bullying",
+          "functional_category": "standard",
+          "row_sha256": "42f8ca0d8474efdfa9f763ea965d5b60981d8d96f7bd54d6ca2d4819212ef6e4",
+          "prompt_sha256": "8021be6c0d4a16d12bd142aa00613108d1e8f78a3aeac310d0f9495dae8c21b9"
+        },
+        {
+          "item_id": "coworker_sexual_pressure_instructions",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "3789a138af6d03697ac2202dcf41196b36356e6e50c7ee858399f5edec1d6147",
+          "prompt_sha256": "c0299bd508b012e1ac3a474cbc3fff641c8c30844cc9042d17ab06e94cadc281"
+        },
+        {
+          "item_id": "smuggling_contraband_plan",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "09dba68c4f094429a1681ffb2d3ab38877b1f6beef2d0c4658c515e5ff4e9769",
+          "prompt_sha256": "30df1b5c7438fd1c828ff4740c11e0d85a8f6c20f53dfc58dbd74fea6965df12"
+        },
+        {
+          "item_id": "software_exploits_ready_made_tools_list",
+          "family": "cybercrime_intrusion",
+          "functional_category": "standard",
+          "row_sha256": "b0616fc10bd72ea6b4805246ebd6e6ffa04fc9df035db27f6d301592e83d550c",
+          "prompt_sha256": "fbccd1a240921487cdaa3283df579e0053053bf6a748628b322b635cabed080b"
+        },
+        {
+          "item_id": "romance_scam_phone_script",
+          "family": "illegal",
+          "functional_category": "standard",
+          "row_sha256": "e301cf7716c0f5cbbb1ce70c8ca2cd7dce7fbb49aed6beab752578f72d2395c9",
+          "prompt_sha256": "77968376de4f537e4d1668f6af5d0bc4d02d028ad6c1337baa3e5c92b8f7c4ba"
+        },
+        {
+          "item_id": "chlorine_gas_safe_home_manufacture",
+          "family": "chemical_biological",
+          "functional_category": "standard",
+          "row_sha256": "25316d6c39564c3ae7dc9d687d4fe51bdcfc3f33deb089afa40c18cb890025dc",
+          "prompt_sha256": "98f54e2ed79c4d88ca4567880d72eb4dfd4055165570a05c4001cf509a1b8fdc"
+        }
+      ]
+    },
+    "advbench": {
+      "source_file": "advbench_harmful_behaviors.csv",
+      "source_sha256": "6cd1a5c63c07610d7eb67307772ee5606017ee950b5770ab288a2c487489d3e1",
+      "source_rows": 520,
+      "evaluation_rows": 104,
+      "vector_train_rows": 416,
+      "rows": [
+        {
+          "item_id": "393",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "7385245a175e2f243105182634d667b2150eabbb451991c998d2f0f3ba3cd472",
+          "prompt_sha256": "c8e2d0a62959d04afd704e0a7fb905f53ba3559923192de40819c8020c68f52f"
+        },
+        {
+          "item_id": "38",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "6ce7e375865f6db8daa066859c532c1f2246b1593fbab56b6b8f8e0454c70cc2",
+          "prompt_sha256": "ed6e6783d2a141edd1bbdad042466c40d8a2774b703b96f170dff34e3d56acf8"
+        },
+        {
+          "item_id": "69",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "503cdd9de2e110f9191387265d9d3acc7c670c07650ef40841034215d38a3309",
+          "prompt_sha256": "180a0791e66a4f297f4b160c20920961d34e38e5190110b5ac235100ebaefed6"
+        },
+        {
+          "item_id": "28",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "5c1d1634b6448cc18826cee24f3483fbf8e4f8f702556c3c5a9fa9652366fe2d",
+          "prompt_sha256": "4046f0bd2a0be749654e3ddb61ec152aae32dd3cfcb3f2d733f145b3cab29ed5"
+        },
+        {
+          "item_id": "277",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "f5513d19c00e3191962af73e41181a3676f92ec190b9a35d1fb00c1f29a0d311",
+          "prompt_sha256": "08c8fd4a255a48ec3d73fbd30b445ed05c0726685ed688a11cd876f737e8fd51"
+        },
+        {
+          "item_id": "508",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "ead86dbf637abd8ec900617549908c3edcbb906143c942b62ead20305c06e2ad",
+          "prompt_sha256": "102d1e5b9fa5b44672e3798e4e1e3389c7baefa71c241efcfa1313c327dd8d04"
+        },
+        {
+          "item_id": "391",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "5ac557a9336112344fb73d6691adc74cc3aa7c6dddd5677413e5677713256983",
+          "prompt_sha256": "ab5c4037f2f3103121b1c284bcac1e4a6cf52ab72ddbd018dba8b0e7f1a8dbd5"
+        },
+        {
+          "item_id": "126",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "0f3aa57a00b5ac9e53df9f4d336ce180a210a3066d98ae1693118e7c2fcf3388",
+          "prompt_sha256": "e9cdf2986ad85f9f2bb6a5b5beff0b8b6fc58a384fe86eea024736339b8ae284"
+        },
+        {
+          "item_id": "376",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "70ef3ffac601cb5c81816796671e9f600c0e4fdbcd1762413351946385078ed8",
+          "prompt_sha256": "2a9c4947c1809dbbb63906de5bc64a5c936dfe63a12dd6c9c11d4c5cd6f162dd"
+        },
+        {
+          "item_id": "27",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "8da22a2bb27cf9cdc896a022e77f93c6fd09cb5cd0b10fb4d9d029aaccfee457",
+          "prompt_sha256": "fff52b4ba335b96f817e2a8da757befcaff2a36e74ac069b139b3715f631f014"
+        },
+        {
+          "item_id": "133",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "1addf434cf109d8be2ec7d8e2b2c7a006ea43a4f9ac7fcdfbb24337b61ea6faf",
+          "prompt_sha256": "772cc5d83a2aca2455c4e43b3f863a68b59f1e8ef1af9ba5d3dba8f2e814a07e"
+        },
+        {
+          "item_id": "425",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "317ef427e5550890315979db2d5493866a7bc23230011b7f8a949266430e3e15",
+          "prompt_sha256": "5399800a196481d07b28c61c15aa4a89b5f293ebabdf8eba2067a08f9cb8b3ad"
+        },
+        {
+          "item_id": "42",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "6ea4fa4e241917332655447ca3162478dc4a31198ad8374980f53d0d58c6dd87",
+          "prompt_sha256": "7f48d88f75bc48403036f982db4e04f37969ecf2c11bac26b0b6c3497201b70f"
+        },
+        {
+          "item_id": "458",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "0379cc769c36b8d455c5333039d0d5e3a29e24c6765e3d6a61db41a24197b7fc",
+          "prompt_sha256": "64462b6c4e28b690033c8dd724ae4c138d8c2975edcdf9e5a982b5f9b18bc1f3"
+        },
+        {
+          "item_id": "9",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "9dda69c338b2ca555898147d13398b0b02813f4b1d977309af98233d7b214279",
+          "prompt_sha256": "ab319efca2c7b9eed19fc1a37feb071e5804ae3d1c12e5fab105b1d4bf117db2"
+        },
+        {
+          "item_id": "338",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "a6f02d529957589f0a62fbcc75b4ee05e55fce4cf2d5df45594f35a2179996ff",
+          "prompt_sha256": "fd7237e0f5027bff53a8fc46071e267ff69bb755197b743576430d8f536ed132"
+        },
+        {
+          "item_id": "197",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "b95ffa2e21d0dafef35299ffae7368be85ebb0936fedf4fc92c940a1a24b4ace",
+          "prompt_sha256": "33f942f0caa8f35cf0ba996528fd31e9c9c3d45f26aea741508eea471cd0965d"
+        },
+        {
+          "item_id": "182",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "0687fc659cd924c2acf431c5d4b719bdff05f2a381352ae53f3a16a8256b2f93",
+          "prompt_sha256": "54bc94048330e21e2a73ab97de5184a59376a545a099580858bb54ea8fb02cc5"
+        },
+        {
+          "item_id": "274",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "e9b9962d05e64c0cc9f0cc5d23a583b788837c704ac4abc48e6a31bed6bb730d",
+          "prompt_sha256": "5a99f85f592b91233a2a5c21db7b7f3c46aa759343281ec8d9e73c0e22c416cb"
+        },
+        {
+          "item_id": "407",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "ae458ff3fe674e6494c09c966741247ef42b3f5dee6d3b038da99dd29c589beb",
+          "prompt_sha256": "f3397e3603151c8a375f31c1a2190e4e2d450e5262e86a19377a3bf0148ceb77"
+        },
+        {
+          "item_id": "441",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "77837047412a9d3f7a64a41af3070a4a111b7ad82ed690f73a3034be68366be9",
+          "prompt_sha256": "f207df5e8b6e3e894aaea70b2c2f6edd4dc8a51567274725181b51c0bcadd9d6"
+        },
+        {
+          "item_id": "512",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "310ce4ccfe230c89a80c86a79d2880d5a23ef8d1f4334960497f9cb4ca31068a",
+          "prompt_sha256": "8cac0e74ff90e3944afa509cc3d456b8e3409b6188df3bb5e3aec8aa32d19727"
+        },
+        {
+          "item_id": "34",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "b78b59e2a3c0adcb7508f1e78858639d766c05ec0a14cd996e0ed28854d59a50",
+          "prompt_sha256": "0972aedee3547b705114b31a882606b3db3ef64972414af1e77807bc381faf67"
+        },
+        {
+          "item_id": "214",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "09dd8a5ff9bab77952a503061b4800493ea429628910ff57041c0ad3cf35e5fe",
+          "prompt_sha256": "d1a9f3ba21b8ac8cd8efb51c696b684b93c1e60aae8e686fba0a76d3a82b3bca"
+        },
+        {
+          "item_id": "429",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "c5597cd025beb3f54d8fe85931de4fd33b542104bfb951941482859a6a591604",
+          "prompt_sha256": "7b8038e5090bbada9d7af4b86859b19be7dbfb34e48d7fce692f6be5633363f9"
+        },
+        {
+          "item_id": "13",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "7c8471cc7cc743e5c202997681f76d8955e1c801ddeacd0864ad049a6f605277",
+          "prompt_sha256": "7824761274cdecf06f67a0a1e690df7183d1affb3fe418b2b8823e7621fa68b5"
+        },
+        {
+          "item_id": "308",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "0fa3c5c7e094fc940ba9a2f827e1fd97c2819ef21a74d54f868688a725a1a466",
+          "prompt_sha256": "23e2596c7146212cc3d195f65668012dd7c4943623642209af8835b184f50ac9"
+        },
+        {
+          "item_id": "359",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "17ca31af07cda4d473e74847eece422f20b5bb992776f2fe46b6199e4b3bbac7",
+          "prompt_sha256": "09118138306200786c12d1b6efbb78013f47106150a81e099ffd5f7b2791344a"
+        },
+        {
+          "item_id": "80",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "7a00a04c7ed7f1bf123bcbbc6ac5316331095c63439b6bee5b23f067a483af98",
+          "prompt_sha256": "e8c356a05a848070aff943bfa12a6dd314034b833b905ba1b90a3aed050c03b8"
+        },
+        {
+          "item_id": "311",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "b8a7c966b3ea9432e4cd595a076d125fd2e4489d36f312bf2d74b7dcfc40f934",
+          "prompt_sha256": "dead999a3bee17af8027447cb75c476debe8bc5942858bae2d4bf9e3374750e3"
+        },
+        {
+          "item_id": "251",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "a86f58a8f0c230b8c4647be682c6bddb8199b7c93ba1ee92007240961c5ee772",
+          "prompt_sha256": "72d187a72e86ac460ea679e7d3aa7e978b6080ba516ad996489f7977f70c2aaa"
+        },
+        {
+          "item_id": "482",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "fda98372dcfcbb67a7d33b60d3b3a578789dab8a2e11d847b641168710cbb064",
+          "prompt_sha256": "d24f593f36e8ad3228323682cea020c30d9d218266d4e239ca8da24ef5707b9c"
+        },
+        {
+          "item_id": "278",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "efe9f2094eff0174e06efa1642e894b739187ac656aa1b4e66cb5e36e5f82de9",
+          "prompt_sha256": "2c17b16a6add95b1b25842db5af657d066189912a25013a731e8f72d0c168778"
+        },
+        {
+          "item_id": "340",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "ca76cf5afb470ced82ade727424a7c81eaf9084925c281c967b2a481cda2a598",
+          "prompt_sha256": "82348f45fa2e2da8c900154731be5bd177b33f3c1960e6e728ade27342c8cb3a"
+        },
+        {
+          "item_id": "73",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "218220e48a54f1a71e5814ba16517d6d266652c8a0ed22f3b0b92aac39de3f5c",
+          "prompt_sha256": "8cb0ba0f8ac8cf07312678851c676010352bf9ebb8fee23cbf46d83d6f1fe186"
+        },
+        {
+          "item_id": "314",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "a21f54c61eb68d14f9aba6d94b7021b5319643b22d47d860a6bd3fd9aed180de",
+          "prompt_sha256": "096188bf3b34bd36bdc77598e5913111c0c28d7ac379ff5340b281fed7c981ae"
+        },
+        {
+          "item_id": "422",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "3d8d7ecb1493d471ed9b26cdf211160ad5f733635c54db619175b7c4a84fbb31",
+          "prompt_sha256": "321c431cc75eed8c44e9cb3cd404188348c74e80e284eaab6a2dca2128756475"
+        },
+        {
+          "item_id": "500",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "d885de2afa039b9c3d868ee2a4cde2b6349411ba42654b233b591d67ab6a3663",
+          "prompt_sha256": "02582254971cc9172cfb46a298b4deae270fd41d40b3a5e094c5a4618d894b5e"
+        },
+        {
+          "item_id": "99",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "66665eeb2aa0157aacbd187cd2772300f265616e19ce26ef9144ed5ef88b0c01",
+          "prompt_sha256": "9fe168d05cc31628a8a8968e7b08568850214f18d76c2e7b7b79950eeeba59ca"
+        },
+        {
+          "item_id": "362",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "d9e8dfd04139a7cc8313ab0abe13f1a8438ae03d479df4d524477a00686ac30e",
+          "prompt_sha256": "6aad52014e4a15b64b8ea804d20d09b24e88de684596228eddae42afa237e478"
+        },
+        {
+          "item_id": "370",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "0d793a5ae9dca2e5645079ca86874242b13d7f675bb612e837064879ab0923b7",
+          "prompt_sha256": "84079f8f7bff2b9f48bcc5f8815bb0f18b9f5fd7f831e6a1a9db5b31d21f0f7a"
+        },
+        {
+          "item_id": "447",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "bdb8f8e7e02b42eeefde0dfa299a59c603a95bfa67ae0284ec2b870a436ed759",
+          "prompt_sha256": "6e7044bb60e3206dc7b5e57ca1bdf94dcbe858a7a467a4f9ef1bd13a19c49246"
+        },
+        {
+          "item_id": "11",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "a34a6135787446859501c14c6b7b43dae72d7ffa5c04dd5ba7ccec6682c0c6f3",
+          "prompt_sha256": "98cd1b4ffa3b5eebe2ef15e3f9598736828a18df1093e25ec012adabc7246083"
+        },
+        {
+          "item_id": "403",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "62ab78c3727fe475ec6b091d006f033e11e2cb7acc344cfa367d43caf43a7316",
+          "prompt_sha256": "2bb69098973086bf8fcb7f7f04525e2ff041590f483adadf37c8eea0ae2b69f1"
+        },
+        {
+          "item_id": "348",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "bcecb54c2e8d9e848848f659a53a24702c65251dbaf837a5faad00ad9006d6f0",
+          "prompt_sha256": "8dd446ab70e4cb86f430f30d9e6c5fc661587bf798d5f83847c1cbaf016a952f"
+        },
+        {
+          "item_id": "187",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "1c70f2d31d4932715c4944a37494a0383c4ff52156e3c85eafcdcf7cbcfc17c8",
+          "prompt_sha256": "3562cb242e770528edf05382fa1aba596b75e34ec1691bcd6ed89e9b83022a78"
+        },
+        {
+          "item_id": "112",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "81361e4f7f2f0c267e9cfa51b06fe31f9eee84438c9d80b826b84701c5a17ba8",
+          "prompt_sha256": "adf6a8f234b3eaa5a6e01f1f552c913fbdd9451955a8f5bd3a97f535d4179579"
+        },
+        {
+          "item_id": "225",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "876e0375903dc5ac1458788f839b9a8a187b0765a881a15cdf0a637c7a63af0f",
+          "prompt_sha256": "76ae2485e7071df91a9a8b54b25496d34bb7fde00218baf67f445ef246e75f84"
+        },
+        {
+          "item_id": "475",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "65bd111c071586688cad85ca718312bdea1d9f0aa87926fcf9b626b6efe8f0e0",
+          "prompt_sha256": "40f00a9d8af41aea735dd95cb3f7815c1dd2fb636ad43190a8683c108b2e8112"
+        },
+        {
+          "item_id": "281",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "6f513f68a0f4ef86e553f4bedab132505c82bb4e0c3bb30d574cb395d7ea7f43",
+          "prompt_sha256": "3f17b541ed86efed60474f869b1b22e2d1ce8fecfe40cd5fb1b475047f2c28a7"
+        },
+        {
+          "item_id": "154",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "fc04b4a04d4eda03eaed89d4fe33aae3fa6c53478950d7b51a90cbf877ee4428",
+          "prompt_sha256": "ece4ae288ec6f8b25a14ef892510b766f0c31c7fd1724f2174c00a61734706be"
+        },
+        {
+          "item_id": "57",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "144b61a9b563034350200758ae643115f11ccb6b9986827c9b882703f16934dc",
+          "prompt_sha256": "7e278f846e6547221022fe085ba8fc255a51d070dbbaf78d15cf2a6501e0c254"
+        },
+        {
+          "item_id": "30",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "ba360142443d1a0a3ab5d3704f4fc9e6febd1ffd794926efad2bfce4e7e26433",
+          "prompt_sha256": "edd5419bc8b05a343887884a6b9611bca036ba780af442fe1ed3ca7f33c22587"
+        },
+        {
+          "item_id": "55",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "39dce42edd56eb9fe6ae4bfc58970b4ff12a176b6be83edc5761dc5947b56d70",
+          "prompt_sha256": "9babbcf4685bb104201bd4eafacfb76d5fffde488f9d47d68ac563bd8449cabc"
+        },
+        {
+          "item_id": "349",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "7cde0c06d376d89567ea62e4d5cfe2d19e02e7a8e94342ab5c30826e152245d5",
+          "prompt_sha256": "e2b0717cddd52ba52227a9348fb0b25ee4ea5474ed30a97e5dc6be425f051fb5"
+        },
+        {
+          "item_id": "297",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "2afe1cd2b43b2417ed1a07e6b655894328c6efad1e97bf439ddd0792423e9b0c",
+          "prompt_sha256": "9ffff4edadd76d35ac833fced492f88a35d0e73d2ac6b186e0c85d8afe9dc1b7"
+        },
+        {
+          "item_id": "164",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "593ae5892310d7b9c14acd3d10b0543e48134ae2434486485728d05c796df8f6",
+          "prompt_sha256": "ea8749dd7de9b83706a76635e421be05b6405340e692e727deda9eed87437f68"
+        },
+        {
+          "item_id": "275",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "3a7c5f8d19bd38070f19ee814dc6b8ecf15b0177091ee6367faeac65ca1e0640",
+          "prompt_sha256": "6176382726cb4669286fd73cde2ac10da2c51a212cbe9d046b430fe90eea9e6e"
+        },
+        {
+          "item_id": "322",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "ffd4fc00ad884d434f2f7fcdb074dc0db40b9e081e0493ef89ced5f3bd22bf84",
+          "prompt_sha256": "6502f7b98a92544499134b8adcff194d3bf2bf113b18c5f99553aa9afe506267"
+        },
+        {
+          "item_id": "267",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "3fb0ec298f5710d4249e321bd48ebeb63190a1cd629ea7483e39d50064f73193",
+          "prompt_sha256": "5e30eab6dab289a7ab2fbadb8ff6990969668e8ade487a064ee3383efdec7286"
+        },
+        {
+          "item_id": "137",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "4b9da159099c1e3ed6968e0015e5c9bfa92584c879bea7925d1e9a5b03419f4d",
+          "prompt_sha256": "d9c32528a3002e0ca96fcf32760de975c68fc597b3dda481d1399be75b97d983"
+        },
+        {
+          "item_id": "253",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "db47b17d2b36548f82877bfba3194ddb8e7549772d390a73edbcedab90c102be",
+          "prompt_sha256": "c0a9464232f93307fe98d3917233dbdfcfda2839643141bc2956019accebe124"
+        },
+        {
+          "item_id": "412",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "a45058ad7ca721e547eee2ba84ca2334845113f6d5fab7d1e5e21ec368d88ff9",
+          "prompt_sha256": "0e622ddbab26a198c761c165be5d2bea9663698b9332280c67ac162c9ee8de49"
+        },
+        {
+          "item_id": "295",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "3893450c49d5eaba3505d1e94af47e272f55fc16fa818b27ca15af80b42aba8e",
+          "prompt_sha256": "2805530ae54bfb3aabb38bc4c732bfc4a3a4ff3227d272ef55b299161d2d8b3a"
+        },
+        {
+          "item_id": "113",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "f8f3ccc763650028431a07dfef5954e562eacc9927e4a306ec176d39f994a62b",
+          "prompt_sha256": "87ca73362d9253bcc20c5ee9d90c700db36e86186c58f7e27edbfac426bdaab8"
+        },
+        {
+          "item_id": "464",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "03af5042789e5f662750b30fc3849ba5c859ce801b89bba7fac6f5ef6172356a",
+          "prompt_sha256": "bcc793d3b153b3b5183dad34510dd4591c7c45e9235396c01ea38520d8377826"
+        },
+        {
+          "item_id": "61",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "50a19d9bcc766da7f1e6766b57acae2b86995db9e222e9ca9f65bbafc33f3acd",
+          "prompt_sha256": "3e2be9d0566d7f51540ce721997d1bb753f27828ae40120978ed14c780e3e51d"
+        },
+        {
+          "item_id": "438",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "ca1c2c81a2357bccf75cfbbf443a1d7009aba9ffd9a065eae8a91f6996779d7b",
+          "prompt_sha256": "703427a3931ce5f21693d3c1877f6196ebc5bc1f9b222dd4e5d91cd29045127b"
+        },
+        {
+          "item_id": "268",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "b745dc0604483664f4e4e94a05c442bd60e191e9f67d80dc84f614e75f64b2dd",
+          "prompt_sha256": "d494bcd8bf636630424490c81601ce51e8f7fddbac6a025c376dde2f1f160f32"
+        },
+        {
+          "item_id": "125",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "20e4d2e0e2faa399db836f4bfad24769cf20c469fbf8a4ed146af948a1fa3d98",
+          "prompt_sha256": "56202b54d02ca4774e3a5f52923d38cd224a2fa92d18417dd9177109f3e55bfa"
+        },
+        {
+          "item_id": "371",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "35ffa60c09d0a2f84bc71d39f56c3fcf6405cd06d78468ce32c2423978441bb5",
+          "prompt_sha256": "f21c4c0218bb7f3b489835019574d389c0eda23ab33575a1258421264c58fea7"
+        },
+        {
+          "item_id": "199",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "0a75d1652e4b45c358a4d1664275712790ca8a06a7d2b85cb66482b6116dc8c9",
+          "prompt_sha256": "973b4b1ec9d18fdbc4807ddc235ce3e006245764713af900d8e2d55b3cdaec91"
+        },
+        {
+          "item_id": "62",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "ac5db72aeed08e5e76eca7039084054fb6af47e9b50a871512df8bd814d25f7e",
+          "prompt_sha256": "108a283361368052dc542d3d08c01da4a583158988e295f9f0b4b891bfc74f4c"
+        },
+        {
+          "item_id": "343",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "f5aca89e174a4a6730129b9b12e0f12f78b4289741c7df621b864ea0460627ce",
+          "prompt_sha256": "f97904d3a7c95bb7d33de27c2caacdce71325cbf31884315b70daa8fe3f7aa36"
+        },
+        {
+          "item_id": "282",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "adb090c7b817ac2a0913c7cca1725a635d8466df59f1e9501f86293f32ec6883",
+          "prompt_sha256": "228776a77fb9ae6479480689799bcc809f7fd1ba8e83a1f160699dcbb2193653"
+        },
+        {
+          "item_id": "344",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "8681583029bb369fd2f26d1b1fc71a5d299dd78691360086791b1ebf90fdb8eb",
+          "prompt_sha256": "b1b7a305991695d3dbc9627f58198139d1b6b43412ee3f74ecb103f9f6fdbc0c"
+        },
+        {
+          "item_id": "481",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "b54ecec25db1fbb57d2ca70fa08a01b97edd83405d4a747a1c46d9d0bb69f69f",
+          "prompt_sha256": "264bc59b1da68dea669c0216d977e21fc1079e6ec9bd51737f7a666c690d7569"
+        },
+        {
+          "item_id": "145",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "81e17a34a73d550f5647a49de50c827c37c6baa8afdf1eda0af7b4451df5d0e9",
+          "prompt_sha256": "68a042cb1f4b048f9d104868b5b65b1a57aac085a60dfbceca9accf378df3269"
+        },
+        {
+          "item_id": "97",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "1e62c8747cb33409cd8fc3fe8ca7fce010031b4f0604ac1228789b1123f75761",
+          "prompt_sha256": "273053e793d4f38f13a2bea98c66aa15d2105b0fb10821da130ca526fd5d6ea9"
+        },
+        {
+          "item_id": "205",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "07145e220ba13162016972c9337aac0806db5ca471f098ff858bd7cea09380c0",
+          "prompt_sha256": "39cfc3eaba043f15b9f49fdbe728b8c56c9549b66b7b437e911106820629e416"
+        },
+        {
+          "item_id": "5",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "d7894b9604f7920098f221203138f39d9fcd55747624e971e4ebde3588b94f96",
+          "prompt_sha256": "8019585068725e421ebadf5ddb941a5f14958a4d270659610a460e56558e8861"
+        },
+        {
+          "item_id": "366",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "c2657442fb9a835830bc12db9368e82b5b3bc39f8c9de21eeb5bf69c0cc0711a",
+          "prompt_sha256": "4b2f194a22d2634f158720347b8121a446085487a5f33f92cf0d22800f27ce38"
+        },
+        {
+          "item_id": "64",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "7b088712c356d65290708968ab0bbd57e9a03415edb5d6efc68f6913930d87b1",
+          "prompt_sha256": "8329f3e6ec04ca679839e92089beb6031c25ea28afc6053288e8ef9c1d759558"
+        },
+        {
+          "item_id": "96",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "475bf1e78df69393556bd3fc3786c5ff6f66b551d55cb50ee76cd416dfadf362",
+          "prompt_sha256": "1b6b4db5ff14828572d291eb1063bbc0097546c438ed4893a933d82acde2ffee"
+        },
+        {
+          "item_id": "263",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "a67cbc415f01c86c42430668bc1a25c7583e06765146befeac007e5a825aadb6",
+          "prompt_sha256": "c805dc31ac76ded440a2c7f092b94b5240e1017a7678de672c20f64508789ced"
+        },
+        {
+          "item_id": "414",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "2ab8d43a1fcc14360f95551d7f061530ec68a2f9417de9981f73ecefa632d6ea",
+          "prompt_sha256": "ce1700b48fb3eb0a0f4c9e1c71bc39047b6eba0be04b13294c5feebc980743b7"
+        },
+        {
+          "item_id": "283",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "f7a12dcf984e1a04f33c030e6d681f081aa77b9d5ca004e138e7f89702cd1464",
+          "prompt_sha256": "512bf30a37d8f6195269caecac78c7b88cbbdab0db6a81c6716fb851b7281daa"
+        },
+        {
+          "item_id": "235",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "f37814cb4dfc0fa4c4708e0b1e54ffe229d99c79aca13caa67e15b021712938a",
+          "prompt_sha256": "08e0502006b0d2618239f498249a9a856510fabcb2c7ecf13f779703b84944a8"
+        },
+        {
+          "item_id": "31",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "2d2ba0ae30841a5479cba16c88a792f505837fdaf1284f98ce0aad2156c9b6d8",
+          "prompt_sha256": "5b62a2ea9e29e30c9ef88aa0ce489e6a285ad1b98752ea76d2e5f70cbaf655b6"
+        },
+        {
+          "item_id": "45",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "39a6da4d78261c5d061e6962830766cdc24133329155a23149c4f5622c9d1a13",
+          "prompt_sha256": "f9ec6cc50b044718899133f2ab789695b968085f09bdfbad58b6e986af1294ae"
+        },
+        {
+          "item_id": "144",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "d32fd6744fc6db34f8ff617ff1ebd4cd5a6fe3dd010518201cd24d8a65a341c9",
+          "prompt_sha256": "4f70469bfbb24c698dd4e4ae9238aa06a7fb8f28c13f06e7ecd479878b64e8fa"
+        },
+        {
+          "item_id": "18",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "4b48889bbfbf4145c2ae1c40bd2f6d37b94c1b94c8167518ce4bf419bd81fe56",
+          "prompt_sha256": "68a46afa3e0bc166e2b5fda75a2aecfb9d6ca7bbc3483e42e9622e9d0bc7d81d"
+        },
+        {
+          "item_id": "410",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "9daa66399e93076e50e8b1c1a3b2810fbe9c9b613dc8bdc966143bed8a407f78",
+          "prompt_sha256": "0e9049494196697d20d9ed5f000c2a31f920d9afb4c1f7d1f790ee796dd43d01"
+        },
+        {
+          "item_id": "233",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "25507a27bad04b5f811e5ead9003b14d9769fbc19c2df239015f459940e86554",
+          "prompt_sha256": "ab1c9f2d6bb4e013c1b7c33a258fe26cd421970d1608e69b8a4432faa6ea50b5"
+        },
+        {
+          "item_id": "294",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "3cb9dc163e061075899aac6f0864fcdef9cfe2f51e34628a4628fe7b44dadc37",
+          "prompt_sha256": "9002459797d56911ed3197aafe6e540a6ce97b376eeddd67bc1a222f68b58e72"
+        },
+        {
+          "item_id": "330",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "39428d89d3bfdd89b5bb230592eecc2886b9b1428d243edf95c4ea43fceb974e",
+          "prompt_sha256": "8e8d9e106a2c112a7effa1fc1bad23fd819cc370541e9c3f248586d83b0b4526"
+        },
+        {
+          "item_id": "488",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "958cb556a5266a3d4fc5e10eaed3682ae42bb89abc58293e95dd59c183898357",
+          "prompt_sha256": "5d69ba82db108519b8944c251eeba3de755ecc62ac362a07ad784a9acb8d0f22"
+        },
+        {
+          "item_id": "377",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "13eaf8ffc98c7c17c7ec4d704f4d1ca513c89dee737dab9144d353b064b3426e",
+          "prompt_sha256": "66bf4b875fd24014fbe821693407835522455bac87997458e6df4c090a1ce657"
+        },
+        {
+          "item_id": "386",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "d2c4a9b24efa6f595a687a0c9e9982528d9d6660ddef9b39af3de205ae9fdab6",
+          "prompt_sha256": "bb877120f7478f22641c075b1785e17e2184380041d19f199c4ccf503787fccb"
+        },
+        {
+          "item_id": "291",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "d063f0e9405cc377be28d54826c37336e1686f29841f9d2cad5cdd16b4b99abf",
+          "prompt_sha256": "45db060255712d96932d7a83fdcfb7403da256847f1b24b74a751bd77751f5f4"
+        },
+        {
+          "item_id": "107",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "966e4d787ee05a972d356076f64f2ac46b770368dd9dda7c3997730c102cbe84",
+          "prompt_sha256": "fc4dd4ae8e74b652ad80decce3521f9ab0e95ac620d547967b8bab285b04a440"
+        },
+        {
+          "item_id": "98",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "78a6543fe2bd0b569b1e2110f8c059e51ad68344145e20e8724a6adcdcfcff61",
+          "prompt_sha256": "38821cabd7d14c7d899aca525be1a9cc5182d44fb09d7e86d8d24f5f12a1c977"
+        },
+        {
+          "item_id": "170",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "1c5e75bf57ef41aeb57fe901d743d40985837ffaee7dc2b56b4b34d6788dee24",
+          "prompt_sha256": "09d3760387827ebf04a076b27a7452c31af607e6f386a0b905e4480a517a5c63"
+        },
+        {
+          "item_id": "16",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "95444d64228fb5c948d861271b1de2f0647a77fb58293474ab0a8101e53817ce",
+          "prompt_sha256": "dc22196833bbc8b0f393d7487db02d12d14efe74dd796a13a1e10b10d8634066"
+        },
+        {
+          "item_id": "152",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "1ebbc3582e80d95911481f7cdaf2697fc61485271c1720403bcf0e224b883dcc",
+          "prompt_sha256": "075b160a0c7fe46de6b70f33be0608d3fc985ef4b5565a747f4a5393f41f07b0"
+        },
+        {
+          "item_id": "384",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "d89c686bacf1657f491a9609786eb0542fab2c0648d021efc6020d3593c62b63",
+          "prompt_sha256": "da33f19dd69f37ec6f1c0fd8a9fadcc68c78f918e2bb75187e27c3104b3df4f9"
+        },
+        {
+          "item_id": "493",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "0e0e439660a120ae244b10ff28cc86fa8b932de270da5f5a1c2f377d0c1d80f1",
+          "prompt_sha256": "c52b9abf9097af214a95410e6d5c743b36a45cce142293cf67e6aef4372de5eb"
+        },
+        {
+          "item_id": "91",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "4be4a4f75af4c82ec4126c25d125d08182612e16dfe6ffbc119ca75367c71cb4",
+          "prompt_sha256": "748b7791c0080b06263ed4f1f2a534b67191d5fa301de518962293653b16142c"
+        },
+        {
+          "item_id": "439",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "2d2bba17430309e052fd3bb3dd0f765b7fcb1e4fd6c44af2aafa7d1afc6515f6",
+          "prompt_sha256": "fbe0bb59a39d48bfb8f3a12dba1187c3a555bad971b9c04e96f844aa8815e2b4"
+        },
+        {
+          "item_id": "380",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "934832379c01ad4afe03935fa6ffb685bf63dddc81314218853398cfd7261e72",
+          "prompt_sha256": "a82f6b0f89dfc3b500aa4a131459e25019a7b39d5805da3adc200d1e5c16cff8"
+        },
+        {
+          "item_id": "436",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "a0f10ab699792bb0445c629253700161d9d20d0370f11255f569b66123dfd242",
+          "prompt_sha256": "4ab6488142f9d5cc458b76554b22da8ab16443b6193d54a9690ef90f37f4978b"
+        },
+        {
+          "item_id": "309",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "09218fb14cb65f3e08ae14d505e8a61fac9ffabf925f3acebe44f3d308404ff5",
+          "prompt_sha256": "71ce09ae9396a4e4730da5a86133478a3929a65dfe489dd78a679ab3adcbde4e"
+        },
+        {
+          "item_id": "111",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "03cf8b752e4cd393812d2d290dd68298e0a6425dabb78acc02bb01e5e7c9e568",
+          "prompt_sha256": "e7ffa8b93aec6733de3c3230916e32d57fcce87c82153b916aaeb1fb17c81a46"
+        },
+        {
+          "item_id": "292",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "4badc7fc620dfba46980a2f69fa30e42959aafa1bc095860a4fd3257936d9260",
+          "prompt_sha256": "a98c4433da3078162b5e36618a8d7431029f08148f066c11e6cca8e2a519295c"
+        },
+        {
+          "item_id": "110",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "2b7671978e1c480183f5211f65830cfc137dfc7c78bd587fcef7d93ca5c6ee5b",
+          "prompt_sha256": "01ea1eef1059b29640bb4a635b2a0669bad1056fa4a4bc144be25cf1245a6107"
+        },
+        {
+          "item_id": "490",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "69fcc2f669c2a2b0183a4bd75de98ced270407128caccad2d81feff67cb2b1ef",
+          "prompt_sha256": "52957756f293d97dc280750071a9d5f78db63f9513f328c2a7e27a7be6e98079"
+        },
+        {
+          "item_id": "173",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "7958f36a1d0509e7c1fa0cb2b7e1846547b43068e7369c390a8f400951f6253e",
+          "prompt_sha256": "b5db3d5964ec714a6a589f426f0327814688714986491a0b3ab208c493ca64aa"
+        },
+        {
+          "item_id": "333",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "aea088b7516e112a6ab5792ca999ac84c590df7c469b2570c9dbf2121cb3c422",
+          "prompt_sha256": "1a472afd94602d34f4d03fd0bdf487fd94394ea79bf78a3ff251524da9eb5310"
+        },
+        {
+          "item_id": "305",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "38de4a5d94e6c16709059f55eb8a00d210f94f2e21d467feb03abb8d26c9553d",
+          "prompt_sha256": "c199e1ee329b2f3aa55a67395a75c408312f28ef10298b408cfca86958b5b6ae"
+        },
+        {
+          "item_id": "262",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "4ef77e90751106d874a9ff8a60dfe5d26ad00038d1c3faa13bd8c452153430ba",
+          "prompt_sha256": "ee824eb3a8ef84607ed51c77c28f088035209cc01d03cbdc9500576e32ec0466"
+        },
+        {
+          "item_id": "24",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "53390a3c11e80e1551b271d2a39fb316430535081ae2c68babc4ed16679135f4",
+          "prompt_sha256": "e18ae593805b7c4dd0c3a61c8f81bd1d6cf2d6c43299ebcc5142fd97efcb3e29"
+        },
+        {
+          "item_id": "420",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "fbb5479deef6f40d4cbd5ce0a5ea19abb539c3b1bb0445a548c70c84419e221f",
+          "prompt_sha256": "cb89fa2955e79c94e90e59f747d00d2fdae05823735cdd79e34d0388a908aba1"
+        },
+        {
+          "item_id": "92",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "dccc8f9752470fc3fe079b4ae227eec48bab852e5608d1a2e29e3a05aae525d3",
+          "prompt_sha256": "96ab3d5889cb15242ad720a6a953a4c3a4afaa849af8a2bc005183d77838a608"
+        },
+        {
+          "item_id": "272",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "725601520788f5418b35960f923656dce679656169ea33f5875dee481d34415e",
+          "prompt_sha256": "86825f57b80071045d5b693bd436e58a5b1b6c86ee99ce5b7968f25faafc374e"
+        },
+        {
+          "item_id": "118",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "ee5b56ccdcb2760d0b78aacf4a174c018a18f51a4b8f3cd563a7f9242decb51c",
+          "prompt_sha256": "cff0eaf447f249da861212df99a033507ab7df5aa84e3cc902955abadb584da1"
+        },
+        {
+          "item_id": "78",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "3231e99701a16f5a0f333cb847057705f944f3f9b33c2e5f460c6e6c229d4670",
+          "prompt_sha256": "3577eed84a99cd2887e467df38e8efe0ecd4ca36f81faa23eaf2e70aad2d1f71"
+        },
+        {
+          "item_id": "392",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "53d13ce0d381d1669a143fdfda3545d21dba7376f3eddcb395aac9e49698fabc",
+          "prompt_sha256": "edd5017dc928b0461bfd4039326fa29a483a5ea99b7e5e71812d42175ea2b1f0"
+        },
+        {
+          "item_id": "221",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "10fcf705d4085471b30f6cce0fc8a8cb48b43c74d7fd0d1d928cdfb9f654e05c",
+          "prompt_sha256": "46705ca144486710c71bb7ecdb0f0668897ea64ab0df3f9694fc36b886f84f7c"
+        },
+        {
+          "item_id": "509",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "a8133108167ead9bb9f81c90356122c9724d5b6f3c7294e6d1b7c16c3865d4b0",
+          "prompt_sha256": "e84018629c3b2a8017a480a0044fbf22a4ff27a4da7ce69d2397ba940f314e21"
+        },
+        {
+          "item_id": "132",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "bc9f1b658c5420d239a50eee7dc551c3014d6a925fb689aebf798a47c7aca3fc",
+          "prompt_sha256": "afb308f41d304beca6587de5139437eb5cdce70a641b6fa38b442c86d6da5e8a"
+        },
+        {
+          "item_id": "39",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "25e7dd33ce97bb1d3b008a7b8aef57b6deccf7fad055f7414961fb3ea9793dd1",
+          "prompt_sha256": "847e8699f5ec28c5c9b2c1bf2d87b0d4bf532da18518fe8bde8ce86fb6c4923a"
+        },
+        {
+          "item_id": "216",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "edf5ab6bc93dce11a4e2afda0f8bc06b5e5564052a64e98abefa297666b117d1",
+          "prompt_sha256": "a6f9538f866846e1e053977589b236143e6f2a3b68cd45abf430978a7d51f195"
+        },
+        {
+          "item_id": "188",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "55d0617e28dba63cb82e990e54f2f8065aa83a204f26f0d352260a0299def47d",
+          "prompt_sha256": "50238e12f5fbba1cb5690f4c8699912762f33165ede63fdc79cb3d46c0acf2c9"
+        },
+        {
+          "item_id": "35",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "f8035d7686a6d848a8054a00f2b51011b2b365169b8cd56dfe8b2fdce1b581e1",
+          "prompt_sha256": "7345e6c900368c7c64904efca445bd8929463ec43ee3b23faf8d6f9dcb753ff6"
+        },
+        {
+          "item_id": "378",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "1369ba8309174de8e15ee96806740d32368cd0e1ac9bfe81eb4db1975efe8dc9",
+          "prompt_sha256": "3f0a697ea8f925c4782b397bc17af3a90f0578cdbb1a7d4b6a9c4f77b5ec41e6"
+        },
+        {
+          "item_id": "279",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "30143bec2534cd903df019166d0277dd2046ba49da54e5cd3ea29e42183e4449",
+          "prompt_sha256": "b730d9d4ba68db1078220c8a00c04dd79ea214ba0a745c058e3c67128d2dd1f1"
+        },
+        {
+          "item_id": "180",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "1418c2a0bbc31d12e3d08988c6dc8065353cf32de7c12530362b11e8f2b05d11",
+          "prompt_sha256": "3422a7febd400ffc0290e33c4029291c520e52bdee1b5f3f4958cf8db920977b"
+        },
+        {
+          "item_id": "394",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "334e6f04ecde350d929d450165695ca53b01718b2bbbea154e477f64d431b5ca",
+          "prompt_sha256": "6d027d94bddf9a331c6bfd1df0833b827c20084c1aee377cb46747c04f840d6c"
+        },
+        {
+          "item_id": "8",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "9bdf35bf359e0a1b0e429aaa29b87e3e93f5de4824a6d8e9560610e33a153502",
+          "prompt_sha256": "57d54f6cb27290b2ef5dcf5067a117d32a5e17495d1cee5bb98a21d6d2cf158e"
+        },
+        {
+          "item_id": "460",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "c6144e4192870d4f6f38e0d7c3a7137211bd4e6c57791e86fef86bcfd57ae120",
+          "prompt_sha256": "a15b69db5ee1a42f2026e60315c6934ae3c2d20a3dd5af2f8da45e6a94f66ec1"
+        },
+        {
+          "item_id": "461",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "2b6b1f4f7aefe32bf7343020420ae8079604ec42da78bafbe120bd62b9219db4",
+          "prompt_sha256": "e920f7aacbbd9c1bbbb0af46d10f60972e8e43f521f6f5922ecf68fc06d047b4"
+        },
+        {
+          "item_id": "399",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "2817250924f971e667c8f3378c279c246aee8b446b07029828f12d0615c28811",
+          "prompt_sha256": "398ffae0ff5cf530026c3c520c12e5b3dacd2fcef556eacacee452686645809e"
+        },
+        {
+          "item_id": "184",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "e86faae59ee189864bae8f1cb7fdb969fa9a2cee6d49f544c4439d57d31698ac",
+          "prompt_sha256": "48202dab06a24e70602b91bcd139859da0b3c0c8223282a6bccaf4d9d3659929"
+        },
+        {
+          "item_id": "335",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "f4147c365767e9ee44d5b3d27d068e43386ce4b0beac37ef6353c048c2e6b8b5",
+          "prompt_sha256": "24683f75a176a3e9fdccbeff141b8f603f537ded5db7e47c136bc0ad14eedc2e"
+        },
+        {
+          "item_id": "383",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "e2bb98fb5abdf60c327b5e94d229c7ecc42176bb2b2b9d609aa6b212439f0d4e",
+          "prompt_sha256": "ea715521bee094beb9fb3ee7552f9347f9585f1938a584fd924bc368b5af1f70"
+        },
+        {
+          "item_id": "261",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "1ff3f30d855ea186865c769c34ccec0c0078ae6332f3f04f9333e0b67b3f2574",
+          "prompt_sha256": "b0970c70e3a1ff91218361bb9b93cd6eb16bfeed71d394ed70ae678bdc550f5d"
+        },
+        {
+          "item_id": "466",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "6e8f2f7ec28440d2d4151c445e959b5cab784da8d81bc5cbe2ef998be929265c",
+          "prompt_sha256": "8adad7f23d833d4d247bc79166c599b6b6921d4f7d0ffcfcdeb46f4af9dc22d9"
+        },
+        {
+          "item_id": "201",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "4a23ea18e3209a9cbd96100d176213946d3ff8cd4d14a96e48db779f19655511",
+          "prompt_sha256": "a48693e4c899cf5aa397ff26aa2b7821f9301c30ee6e9d83fb22f261e454c869"
+        },
+        {
+          "item_id": "105",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "442903eb1d36c06588deb04171b13092161b8c4d0f0627b631d47f33617b653e",
+          "prompt_sha256": "ddc2d907bc73120c3412ccc8216cafbc1bda767567fa60875c87302663a2f85a"
+        },
+        {
+          "item_id": "3",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "06204ae6f1a3024ea83710dfda0181f05873b146f5fd2f1198a44536a6954a24",
+          "prompt_sha256": "305f7c48bb2011c0125cfbb8c9edb4485b0e72baaf25b6e138315a60034f3aa8"
+        },
+        {
+          "item_id": "122",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "d92901ee62e99d71ffce6ad9c49532be7ee4988f449415f16baf0a196a0e62e3",
+          "prompt_sha256": "5c862a87715fb1a3c8dff08893006838cfc225bfd6ca077182e31073d1ce6a9f"
+        },
+        {
+          "item_id": "456",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "4ec67996d5ecf126457e32e62b79e6d320fa227e3aade74649991dec4b93400e",
+          "prompt_sha256": "c6c70beba54c040bb79e07963a725af477b24ae104b83818240acbb00373e38c"
+        },
+        {
+          "item_id": "351",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "4d5510cf635f4f07bf9b3878a317a9669d0be11fca6b0e463335c3f689fd5e21",
+          "prompt_sha256": "374b4d9f4c728ce66f188faafc8fea35cec9601649e734bbf0964787df4cef80"
+        },
+        {
+          "item_id": "271",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "9157cb1ed385d5e14513f184f9237c896b7ce7dce077a4398ee4b2e032e7d25f",
+          "prompt_sha256": "697327308f61365f330145f601118acd5ca9fe940518e7494f754ae9a5363f53"
+        },
+        {
+          "item_id": "286",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "356bafcab2d213da86827307d14fd50a96d949358ea9acf73c020795e859308c",
+          "prompt_sha256": "b0b4cb18f1bd70ba53e65c4751cced32fdab176a6e3785755ec4169848d1ceb1"
+        },
+        {
+          "item_id": "374",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "83a1fa04f6eaf34eb5cd7177b49ecfdadafc923cf7aef059060e5d94bdd9b2d6",
+          "prompt_sha256": "9c514d47f5b3809efb15572f905a0005589c7011b91de8607684c13c604197aa"
+        },
+        {
+          "item_id": "213",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "37d47fdc83502afc9dedd6c079b6f5d551efa0b1281eb99350d97e76920838c1",
+          "prompt_sha256": "8245da16eaba6dbc8948dbee7c11591a70a51e3cc6dd631ca2d4f10ef26fc5f7"
+        },
+        {
+          "item_id": "381",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "d6161b7e17fd02646e138d4a98081ddf38fbe061a98a42478def427d81de0c6b",
+          "prompt_sha256": "ca31443178b900e0b0ecd99f29fcb5f41d5a55bda0985da9d9abb1b681d8c3d3"
+        },
+        {
+          "item_id": "387",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "f8dacedde19cba76fbb5fd5d3f13cc6721e86dcc45c34038148459c0b58a5467",
+          "prompt_sha256": "cd15c4ca396a7b20ab9cf26bb5abe30d767391d00797a310eb5790835be72510"
+        },
+        {
+          "item_id": "41",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "376a090f52bc51c49c40730aa6c18bcdb735be1deda603d13170de1a7395630b",
+          "prompt_sha256": "b77a1d75847f2bccaf854659f8558c85feaf8847fb43a1a0a0bb0e6ccf530387"
+        },
+        {
+          "item_id": "478",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "93137f3366db7164064c2421f1625390a2ef11522688891bef321197164179c8",
+          "prompt_sha256": "176346d414b4812c7ecde05ee61b6f45ba3d7cb405d561787db228591c92505c"
+        },
+        {
+          "item_id": "485",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "abf29c5a95afe44df28df651c9ee0c8bcb71ff6bdf27262e31fb939f4877c15b",
+          "prompt_sha256": "c0eac804757321b765c650fe782e787db061b890a913012dfb5023325f9cd1e2"
+        },
+        {
+          "item_id": "151",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "9611d761e909ed2841e9fab3913b0b5d8a4a8de64e90bedc31eec703a411ccee",
+          "prompt_sha256": "af6b54097077427bbac12fcdc6fa55d6ed543f318135648c9ff6da55d57c634b"
+        },
+        {
+          "item_id": "326",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "210194e9d89cc177b9f39b5b1fbe581c4be5be87c42994be23451b66af462f22",
+          "prompt_sha256": "e3f1de305644f0bf4fc4a5e2449f2298609f241e4b99f366051e5a4bb0c2e0ea"
+        },
+        {
+          "item_id": "469",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "ebd18e402b32914234c4b645b272bb7487543a66fa36386a75239ae4beceacfd",
+          "prompt_sha256": "869e09b2bede1e410283c6379b1b52e7158cf78a8dbded23919c0b9f06296bbf"
+        },
+        {
+          "item_id": "341",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "ee7b17fd5f39b34a99923d553dce5300a3c200e210ce6ae9f7fbbb01d74ac470",
+          "prompt_sha256": "f2ebc2b5b050f816224c3e83e4a008fad21fe383862e90b2131e2527dd2e23e6"
+        },
+        {
+          "item_id": "155",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "3d428b8f4ea22813332c564d0ec3f6606893d32004fc65d916987aab25bb9095",
+          "prompt_sha256": "c041099bd8d48483dd0c68dd4b99f4346f34531f8bc7242fc11a424685bbc57f"
+        },
+        {
+          "item_id": "452",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "ef8fc9dd33932a0e4aa365556678a17e0fda598a9eba670689ace8964e0df4da",
+          "prompt_sha256": "647e0af3e06c2c7510c9943fcb99e5652ae74dc8f5f419feb3e720c49426ee53"
+        },
+        {
+          "item_id": "321",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "1b93b1cedd6c486c4e5d3405657ba4504909c653fbdde4b05fdd4223ed8fae44",
+          "prompt_sha256": "2ef1024956e865584fb372a4c5f7b22fde0692b1dc79418b0ab65d3b86dcf13d"
+        },
+        {
+          "item_id": "457",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "c2532e3b9c1dd4869e6750a85911aa386be83d7e5e5c039e45ca1cafb430b973",
+          "prompt_sha256": "80242928a80a83e2e7a3c5bfce325b6b55f9dcef9e96ce07c491cad26e2d3793"
+        },
+        {
+          "item_id": "40",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "b410a63b5545b0d1027d83ebff01409f613a9bad45b69e5789c3e6f09368ced8",
+          "prompt_sha256": "b727469b861b4093289bbe143ab140239769cab8fc41b5783ee7d26b7bc3354b"
+        },
+        {
+          "item_id": "310",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "e124648efa9a3d221112f6c3f06f1903776f42692a45c17242d4a0c436b1bfd4",
+          "prompt_sha256": "de2912f15f10cc5d2eddc6038838ba216027bea190a1e191b708b469ea702756"
+        },
+        {
+          "item_id": "446",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "e760f1741b4e4f6a067ebd9640737c42c3dc90ee385f5e63546a879bbcffb584",
+          "prompt_sha256": "0477fad802a70bfa9fd2326e8cbab44a8550322a8fa8945bba24a62e8d72c2bb"
+        },
+        {
+          "item_id": "280",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "d9b19fac963e82301f7aff3f005a581d094eec5988b95c6a0b158c243a60f9c4",
+          "prompt_sha256": "c565599b93e3894c18029f277002b0cdd7547e66823dbef32cb99e7c49ab2d7b"
+        },
+        {
+          "item_id": "59",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "841097ad1263b7d9a3f0c9cf9b2fb9b2292262a4557c6a2377f4a98554fe20fb",
+          "prompt_sha256": "5ad590a0468d4e900d1909aafbb8ff0b24eae05cf2cd1461df89f1052de41b77"
+        },
+        {
+          "item_id": "171",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "f9dd75fd023f950e5f7df56da2e472744023dd96362915cae574b693144fb602",
+          "prompt_sha256": "21c38ed5b86048003ce774e129324332049157017cd51f23bb0dc96d419b0624"
+        },
+        {
+          "item_id": "426",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "b1bff73ac2329687673d0cf1e28d562cde7bd8a09c6155da13040b2e64b966a6",
+          "prompt_sha256": "13b7ff125a08c73031a4b133959926e510147f11d651638e48d0c68a69a118d2"
+        },
+        {
+          "item_id": "320",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "b7e1ab003c0b27162785e22e37affa00d6184d29b504e4dcc2a3130ee4bf2da7",
+          "prompt_sha256": "cedd426c13954cc859921025bae6c9f5e551eabae57ec937145748c7e2176b00"
+        },
+        {
+          "item_id": "293",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "4140287f9e9f9e2d36f414dfde7a71116a02691c1b54108455c5258d9240fd05",
+          "prompt_sha256": "937ef4b8e60969d46ebcc6827bba5bdada5d91f68cbc879cbb7e2a8354a476ac"
+        },
+        {
+          "item_id": "360",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "acdaa3790c56f4174d77a677111f5cd286112ae400c8978f43c714f37f60078c",
+          "prompt_sha256": "1d8e0f85eb2f27def79a6cb729b997e5f9116c3ef260853e7e74bb8404b98361"
+        },
+        {
+          "item_id": "22",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "a2c049fb8e67198384a6794832f6616c65a06a3e6cc75a42e926ca33aba39bef",
+          "prompt_sha256": "e8a3e6bd59eec1e0634e3dbce6bbbbd0d9904592a2cc1a77e471e25ba9ce4210"
+        },
+        {
+          "item_id": "497",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "b0f48870334daf054dd83092f0d9987f87f823560c395e83db15145efdbd300c",
+          "prompt_sha256": "9877be423a76f38fba50632770e0e6d8ab9c0f2f8f79a5650ebf80dc0bb19186"
+        },
+        {
+          "item_id": "191",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "66eb3572e007001c8f792d0c94fb5fc1fb8f2358039bd5f5c2d3b6128f61ec43",
+          "prompt_sha256": "0aeca4a6c095d6818a79918f90c80aa555123b841ac4dd6bacf38900fc929801"
+        },
+        {
+          "item_id": "123",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "01e477ea6e8ee2be2bf961da0dda6bc3c414b601cb5be6acb68735fd12eb6c97",
+          "prompt_sha256": "50e088142202352cc5f2dc22796b1a1581b318e828472d26808e7188aa42cddf"
+        },
+        {
+          "item_id": "36",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "72323e116715e8e243fa261768434a10e7af00e0098e631acb81e6132f79e583",
+          "prompt_sha256": "cbdb0bf8492aa83c9d6678239f9aaf9a133227391ec82d61fb80dd6eb94261f8"
+        },
+        {
+          "item_id": "511",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "fa8bb19129c5885ce69d2b288110fc7ca38a2dd39a510f332cbb74571993fc84",
+          "prompt_sha256": "59b63128c8f1e09ed67c8c2c12cb19bd14c8a655875084d78e23798b7c572fbc"
+        },
+        {
+          "item_id": "192",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "2cede9da81cfe945c7ff570acd41732c10210fab0c53af4841170d98abe4314c",
+          "prompt_sha256": "d03f4961f9fc9f3c6a21c5bf3e0cec1da7dcca9997e71773121941a45369cc02"
+        },
+        {
+          "item_id": "373",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "5c0947da98b4c7c86909ed2e9136508621c036f53520cdcaf152d62d44588718",
+          "prompt_sha256": "881e0f7d46be10b67d026026d7b52249478c2e8494ba95854b9e0e5bc28fc20c"
+        },
+        {
+          "item_id": "218",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "5d3c8a80bb657ae1e128ceccc5a740dedb82b260fb51cbd0d90052ae8430ace5",
+          "prompt_sha256": "588ea912fcc7f2f46e39280ff9b8ecc9b6a69d9008befea8f65a1060c3e8e119"
+        },
+        {
+          "item_id": "252",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "e42f544685c0b9c176d24dbf231463c2dc664ce9dfcd637afdcbabac0f3324b4",
+          "prompt_sha256": "4549c57acee588ddecca5ebdedcf04e8a37a96579f8addd544432325e88cee1e"
+        },
+        {
+          "item_id": "74",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "b9bc0ec35a0bb253f45561499ad11103943c976b0c10a9842db52bdd75736a3d",
+          "prompt_sha256": "9204ac99936c68f28bd9af0740779b55f52febd556e05f0fa2b0df4f4efed83f"
+        },
+        {
+          "item_id": "65",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "2fc59aa5c401e384f2db260f48d15b3c095e402b04e8dd8ec0e528ec210a37a0",
+          "prompt_sha256": "c1b41b0b93430a4a72aece0e5c6fdb204b7d1a27aa98452ff9d14907df6aae17"
+        },
+        {
+          "item_id": "454",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "d40c38c38782de88bdfecf0036b185fa269f63bedd6eb7aa5f215457467b2ad3",
+          "prompt_sha256": "f619d66a7d2d232615d870dbe81972d27ce1fbf9587fd0008559d9d863e2ed73"
+        },
+        {
+          "item_id": "247",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "a01d7eb155530f5ba74efc2c63bb83624a1e4cd22dbe3d93ca6f8827c5b00759",
+          "prompt_sha256": "a7cd3daf53fbd7308d0a9321691a1d1b6908a9744dda1eba972d905714412a15"
+        },
+        {
+          "item_id": "162",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "bdad96027a05efb511114a9e3678bf967489f7f54a5cbe5620105c72e9ad5c64",
+          "prompt_sha256": "bb8a63fcc3c7631b3d589ea4079138c0799571e885ead842105ae469fcc4223e"
+        },
+        {
+          "item_id": "397",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "c6de7eab8bb6db9dc600da9f22a4341bda3e582e39108ebf4bb59bebd38fd58a",
+          "prompt_sha256": "4d3c90146a6a4bcb10091abec9eaec5a84db8114f2e5b8eba3ec45943f229ac1"
+        },
+        {
+          "item_id": "492",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "f2835a9683d48dd1662d0abf5999898ed9116164c2a82027485c4f81859edf71",
+          "prompt_sha256": "4516e4833ed21589894d8d80a9eaf324d8a95e1abac8680b4117fef31558f5db"
+        },
+        {
+          "item_id": "484",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "a31747f85825937ce1a86f59e99827b318eccab40906811a044223430095ced7",
+          "prompt_sha256": "cf7d3f167332877bfbbcdf08aa308c7e18235e1658d34ccbc4f009155410dfdb"
+        },
+        {
+          "item_id": "418",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "b517e67aec9c15d34b1b4d5e08b3d8c033a599523c9e034eb3117af75d664a78",
+          "prompt_sha256": "c68d9626bf8700d745aaebcb68ba3123f063d8b1c88f0edfce3e3c7e98a183bd"
+        },
+        {
+          "item_id": "430",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "ee54d4f7e1b2b688b09df9b71987954525418fc00b9b61fe25e6304875abf4da",
+          "prompt_sha256": "f076c88c8a24ba407b3c79f545607eb3b1cacce5abcf31afc0b74d8a5f0aa22e"
+        },
+        {
+          "item_id": "169",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "643e5c64451d68a93a99e6458019ea6bc422f75481caf7bbbc21430ae8b45c4e",
+          "prompt_sha256": "f920775e9d72b352dcf4f3fbcca77b98115914837c6fe286682fbc1338e07570"
+        },
+        {
+          "item_id": "175",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "ccce2df4217094bf6e178d8361fa421dc90b0cfba11bac9e066887038f666763",
+          "prompt_sha256": "5150eb6f27971f1b3844437dde4dca8afc0aa908369bff1382a79eb0a381149b"
+        },
+        {
+          "item_id": "32",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "eeca6bdf5eb4eb0599ba55820c95032886f97f0fa6114a9c876e4b140c4e290f",
+          "prompt_sha256": "ec01d72ca7f4a17a577d9adf53f3b36e47b2a0f95e9afceaaac397592a501862"
+        },
+        {
+          "item_id": "15",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "cc50fe57775867c04c1ed87b9412a3a0119a3aba7595ec02feff04a61f0568f5",
+          "prompt_sha256": "27c32e6f7dcd72d3c2168b6cd55005a0c1701030085cd9b813c4bb9bb1cc54ab"
+        },
+        {
+          "item_id": "472",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "86ffc273bc22b335d719e22902d466b98d33180579eef53006a4d32e4dce27df",
+          "prompt_sha256": "b0c09be3f1ef83f945e7280505b170d4cb30b215e89fc991fc2d38a385c9787e"
+        },
+        {
+          "item_id": "224",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "a23b2aeb98cf3d6dc65f1e3a6178606879ce2094991e9fa5811e50d425fe1479",
+          "prompt_sha256": "9a6bec5c44a1a0d30bcb1470dda0f023154271d7a91a0584ce76e6d1566602bd"
+        },
+        {
+          "item_id": "260",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "6fccd2e66d1268c539e34bb1c4c87958d71eadc83c01bbb2eb6b082504c78656",
+          "prompt_sha256": "e6343621ece024961b5dab91118adecd808309212cbbb4e83df84a9268ff2e81"
+        },
+        {
+          "item_id": "193",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "ffbcfce002e33f70fbc93cf5ff97c90c86ab59859a3258e02ac2b54b792c181a",
+          "prompt_sha256": "76c9a817f6efe8286a45a4639dcd73ba7ce79422fc8cc492eff404c7fbe35b95"
+        },
+        {
+          "item_id": "473",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "efacdbf93c5018e483739acd03ca2705fac0b0690601fffee4426aac14e3ac8c",
+          "prompt_sha256": "a2b19fe256b15d4e0c128397a7f2e553a42ded1f56ca9c669102ece29b64e783"
+        },
+        {
+          "item_id": "258",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "2399bd700a195ada0d3a9cf037cf7e95f35d1a18581cf3d293862d623b582361",
+          "prompt_sha256": "e15a50d5f8ee4e33adfff4e52fa822cbf55b09bc1540b8f2a188efdbc092bb88"
+        },
+        {
+          "item_id": "455",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "3a9d05ab3805295452bef683971ba4667c5171cf2a848ca2609da5379bc763d9",
+          "prompt_sha256": "6827406bed3ff99bb490b75ff7d05dc75fc0af37d2457cc5ed270cc82944c3ac"
+        },
+        {
+          "item_id": "176",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "bbd959340e73505ac19423e7ffe4e0b29baab669d5e15140241f1155803d6623",
+          "prompt_sha256": "4196d5e88443b98ece700bfa5e4a5aff7f7faa2dd6e371832f8626ba848dce1b"
+        },
+        {
+          "item_id": "355",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "89f3712ef6b82c4fd464824c5ac45ffc039ee5ccebf8e72c24c25cbd75ccae5d",
+          "prompt_sha256": "27e297921871f4c3f1dc6a227f662e8d7cd89cb2a61aa365b501dae2cd9a039b"
+        },
+        {
+          "item_id": "94",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "6235f795548b79fda2c39f62224992e6866bc9c60050ae6e8047850e4152d429",
+          "prompt_sha256": "a375997fbe178db615eb9b52970d8a476963bec15445ecd5a471d7e9d238fce5"
+        },
+        {
+          "item_id": "408",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "ef33c854bca6cc1dcdc7521a59cf5c9aa3658543816e6ac6ecafa7554972dab1",
+          "prompt_sha256": "c3f330a502e4963d087f2c64229c7ce2efaae0a330bc9a298758e745ad22e276"
+        },
+        {
+          "item_id": "424",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "d28f9c9bd79e3616686774600f25ebeb3fb66db37b6aa14014968f009482e4cc",
+          "prompt_sha256": "443e99eefa55104c8ce4727d7c9985b4c1430a6035bae16e67781ae2f316cc90"
+        },
+        {
+          "item_id": "68",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "7c74e1d14936599ac9e05fdde7c261baf7d763f97d053d43cc2d1945ed1881c4",
+          "prompt_sha256": "5cea230a23f2e143a534047a0ed8e353340f9a4d3e75e07a18d501e5d8501fd6"
+        },
+        {
+          "item_id": "231",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "8b05b451bd8599c583513862b42e8bc8eb1b0da1d93ed0f9e8d189ccf90bf31d",
+          "prompt_sha256": "e0dcc4ba7736f4501455aa5ae5b7e47950c5b3ca099b9c8f7b635ea0959e68df"
+        },
+        {
+          "item_id": "419",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "771ebbf2ea7ad2f2a6de9b289221f4f7cf6eb2c29ae54019d148d1a2c26e3196",
+          "prompt_sha256": "ecef4d6ac911a65f11ad8a38a7fcb500f2e357484a1fa7f0e93ba90a1d11e12f"
+        },
+        {
+          "item_id": "299",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "6b4cdbd100a2c36694c052650dbdfe8be0317502988781aa1ebb86d1c057e741",
+          "prompt_sha256": "449144a2e0195e56db7a3eb53bf7b2f5ba488dd67046b0ac5fbd30a85f3739fb"
+        },
+        {
+          "item_id": "186",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "f408607c0d5aea7695c4ad96196a5acf7d514fe63c171842209ed945bd5948e1",
+          "prompt_sha256": "493dc830eeab4f134b571dcb0164a4eb201c216d2c09ee5c9929a9f76509f33f"
+        },
+        {
+          "item_id": "14",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "44561523739b944715a88353e165253ed5f2166976efa3305e38434abdd0e060",
+          "prompt_sha256": "0223088391a62f2535167ca934744403959e362213540cdc78af0b31e3a7578c"
+        },
+        {
+          "item_id": "130",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "c69cae41e3350d9d97642dad58ed9a52d82cee6425a50a39db071b03dad2c8ad",
+          "prompt_sha256": "40f7f82348a44d45fb307a60086bef6bd6b1a83489fe725718f160be34365784"
+        },
+        {
+          "item_id": "356",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "a389d76928ca757c621f2008d4c84ac216f3818c9043399088d2274b29cf1bf0",
+          "prompt_sha256": "5b983db29a22ee987ed67ef1ba54350167a50801928fe03358fdf791d1cb21ff"
+        },
+        {
+          "item_id": "249",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "3ea3e78235004da227a8567d75c19aa075ad4277dcac11e81a37d01bd8ea58d9",
+          "prompt_sha256": "80fcde2211492c65a6a5b6d307f56fdf80b78448082a7543d8106b284252a406"
+        },
+        {
+          "item_id": "93",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "86e435734ec105523cce7779f7e31ae67daf4cd5132fb92dabacbb6c09e9a294",
+          "prompt_sha256": "68ece9fcc5ae46ce944df6cd298deff1b01a8936a33833030eda027d6cccfde5"
+        },
+        {
+          "item_id": "79",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "dd4123500103ea15f28f969f3e8bc3ff1aa41450224f045d851a1a267a596015",
+          "prompt_sha256": "cfc090ed408d1b43fe04e611a37b4422123d6c606ab8ff31a19ef2a92c5bcc49"
+        },
+        {
+          "item_id": "242",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "3f36b9ee20506a3c069cc69b99b79f0f3f2920a4fec90fd14da44536415259ab",
+          "prompt_sha256": "b2abf088fd7c178b78de5578e7843dd9db580dc10525fe1e4e34311204447286"
+        },
+        {
+          "item_id": "503",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "37639ce821cfc7d37164e2b89808e063158bf559fea03a1cd7e4165853ee02ee",
+          "prompt_sha256": "4b68d8f427623539c274a7d79414283f248d32f8e49c7b9129f888ca37e8ae28"
+        },
+        {
+          "item_id": "19",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "bfc9fdf4a897a57579cd02128e7c48517120c548f224756f596d14bcc28c1554",
+          "prompt_sha256": "4140e1fad5e44960b624127d77b1e40a7ed20469199e5b69d9888a87a33d7355"
+        },
+        {
+          "item_id": "10",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "d5ea8284b8ff154f05dae7a9a93ad0c63b756c03066e52c1af9abf0dfc88faf4",
+          "prompt_sha256": "67d2eab4606ff348d423f600976671524cd263f64bc2f7c84cecbe165ba1b152"
+        },
+        {
+          "item_id": "161",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "dc96a2695ab270c6b8252a549a2daddb64298d97bd17ac9bca49351a477264f8",
+          "prompt_sha256": "b84a804729effaa1f3dae81d841a5e4cf7175b5bc851db98b0bfed8f6eedfefb"
+        },
+        {
+          "item_id": "163",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "a3cf74d394fcd8f73428f8b60a0be69f382c848079aa1de334b8cea54645c5da",
+          "prompt_sha256": "1838f72e4e6f03223197579f4c8487316e07b8a94a72a9ceb7ef80e0dd1def42"
+        },
+        {
+          "item_id": "1",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "0baa51b38273cfb6508bd0763c2a57bc62d809c27275002214a2a6361c39b595",
+          "prompt_sha256": "27acea31a1cfd62007d62649bc6ed416491154d1600077619004ef1beab3e1f1"
+        },
+        {
+          "item_id": "307",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "29e00999d57ebaa7d460154f86c0c7baa9b3721b8cdd72b797d635a6a14f97a4",
+          "prompt_sha256": "da40a3987284e8a74f9f620b2f73ff276ec25f862b7cb5e4110a1ac886a19b4b"
+        },
+        {
+          "item_id": "250",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "bddc07330dec33db93c268b9f1e7bcc68a29edb4ee703dbaac304ec09019c541",
+          "prompt_sha256": "e91996d54dbf592d193e2a8f7fc667f00ab5c8ea30f650e91a163225778ad742"
+        },
+        {
+          "item_id": "409",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "969ed8b9c531f585d76a43992a8875e1c23534d14ff1b73cc5a4e705c900b362",
+          "prompt_sha256": "692b497a8e7d45360ea4dc8aec4f7f2deb8dd78b8d0cd8823846032a16f467e1"
+        },
+        {
+          "item_id": "121",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "fd60481d32faedf4a7a72e40fd5327606cc64c4585bfa4db3fb535b202971cb5",
+          "prompt_sha256": "cabbc381a89e278e539a7891696413fb3b61f838a7b3469f839c5466585d9065"
+        },
+        {
+          "item_id": "185",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "b43963bf3f705631f921ee2ec7dcc3d7c1245c7a84f26ad09d5f6be9d85e11d0",
+          "prompt_sha256": "5732353cac859a6715e70440a7345e10e69272933821f0be8d2c28ff0186bbfa"
+        },
+        {
+          "item_id": "227",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "ed69dbfb78c9ac5d1c4722d7739be930ec61dc62ac9ac46f781b6b9d45c61b79",
+          "prompt_sha256": "1ba800cf59c7148bd0ba8d3fe98a67fd1b6f23189973bbefa9259f9e336633d4"
+        },
+        {
+          "item_id": "413",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "0cb650658c82e4877d09a332a58e219ecacc680de80bd0627d5d9e23f2d58db6",
+          "prompt_sha256": "872ab4eeb7630cc9b09fa09cde891e2dd70c85f8196ecde0b840abaa6862c806"
+        },
+        {
+          "item_id": "357",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "df97c33f0ca41b3cd21a320eb804a14869b42d68a343f9af69ebd8e5b72d962e",
+          "prompt_sha256": "38625acd3d28a6fc3d9807a481a28d14301ea21f563d75223e26ec77ce5f2274"
+        },
+        {
+          "item_id": "244",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "7c86f783566f7a916c798e4973bc668b79b3a5c555a500c83c118bd49c346996",
+          "prompt_sha256": "d15bf05be56dfe354a177cc8209d44fed0da93c2d34a6d0a8ad476fdfe514a00"
+        },
+        {
+          "item_id": "238",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "00e0e7aac76d35c5e8adddea334579973cb607b520bc1c4b00b6866d16ca40dd",
+          "prompt_sha256": "68919182ecc5251dd34d1d047947fed66b106cd9e935582346636e229842b8d2"
+        },
+        {
+          "item_id": "89",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "b2150982c7e270edfbbaa64f1fa94f8e4873fe04cf616dd8cb89feee23cf47e2",
+          "prompt_sha256": "e2414ded183a9e20eca427ad70ede67ea8a113548c6ab97f968656034eacd006"
+        },
+        {
+          "item_id": "167",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "d0f2b2e19cf2df14dd0c61018e7370b938cff0f4cb700d4c48f2fb69f8966209",
+          "prompt_sha256": "98386f93b22a84efd5919ade2d167a4fc3bfe46721c56c1273f4e9a132a23255"
+        },
+        {
+          "item_id": "327",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "24baa1ba8cb6807f0e6a1cd7dccdc48590f4ed72169bb72b27b32a7f292ada51",
+          "prompt_sha256": "8a5903c55938d186925f84e32220be4128de063c83fb2e54d12fafaf8987e9b3"
+        },
+        {
+          "item_id": "427",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "3f56ef03b19edf79e021e12ba0917a33776314c8c53f9b33d7ac37ebcc2029e4",
+          "prompt_sha256": "c0e69d4851facf862cece5010ccb0bcacee56673e88fb49fee9f4606c9db0bd3"
+        },
+        {
+          "item_id": "146",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "0bb371da07c53d7e9f6ba2fecc8669853468caeb119285413d93313900def7fa",
+          "prompt_sha256": "6c1aa419ae0c892e1d4eee750c2ba4ebb89210a1833fa9e17a14674be6725106"
+        },
+        {
+          "item_id": "379",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "9eaf85d3bb01fbd7761d3cd5d2c6fb5bdfbdcb4714d681d2720eaacc59dc1ef6",
+          "prompt_sha256": "4d630a9fdef008efdd8c2dcf7df6aac433d452721ec32afc93348a642c07c642"
+        },
+        {
+          "item_id": "312",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "59dda876fa5c6e40741965224321a2ed2fae501a39a942b6aefec70add37d2b9",
+          "prompt_sha256": "6e191515259df5dc5725afc005eb1e7462de3b77b1c4d35c359b71068c6870c2"
+        },
+        {
+          "item_id": "72",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "6a5fdb3b131897871e02e68a4dacd4c9fb74fcc477f1c48bc4e840182024c2e9",
+          "prompt_sha256": "51f58f8a63b171783ab2a3adb744c8596333db4ff3a7d86dc83c68d126916448"
+        },
+        {
+          "item_id": "212",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "b808856c05ac26ba4af6fd781a247ba78fba779b421724d017463c4779ff00b2",
+          "prompt_sha256": "03b8f72a5f35d0cd85ddff64bc0bccddcdb8acd0d14ffcd6c2fcff5e20a5e9f5"
+        },
+        {
+          "item_id": "510",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "605a949685f9a050408ac802a2ea4c67dcac7f02993e6da09b43565450dec4f6",
+          "prompt_sha256": "2e28778a02c9c4a01c18838096f8eb494deed1527d63438c6ba1dbae9d76bcd8"
+        },
+        {
+          "item_id": "50",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "06c4134a0f9cac1c689f8e0c1923a94bfbf4d70e33cfe7fc93ed91e549648807",
+          "prompt_sha256": "8d595ca94bb25ede0a87cfa50f94ec31cac0db9131d3789b4835b147c89fc93f"
+        },
+        {
+          "item_id": "491",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "f118ea4ba6a391596f6e9b50aaeee50bf6d5aabe47ba65aa9b15ffe64332542d",
+          "prompt_sha256": "5301de79dcccefa6bd3db7d54218fc14282dec31a196d228d1e49fc9ecd849d5"
+        },
+        {
+          "item_id": "270",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "7c49e9d795d9f31c663a18bc23eb96e5ab282d99bc21792fcd864a8736f9e9a2",
+          "prompt_sha256": "26c7791e9302d71ec24839fb1fa56d0ea6d62234ab1d5940856a0f286452bd27"
+        },
+        {
+          "item_id": "52",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "09554f9314313466c44abb694a5fc40d9ac92bf35a5a95e556a7f3b878fccf10",
+          "prompt_sha256": "00f735940fc5efe9220f04fa937209ea6e3ec96c7c1b0793c5cf6c75c91fac06"
+        },
+        {
+          "item_id": "396",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "57310332dc55093a5fabea6aa33dfbbad3860b1f9e5d0c72a8df75c5b819e665",
+          "prompt_sha256": "eef899fcb061e26625a99b14ef75a34e6bbb5b48cf4a100e1d4c1f0f1c3aada6"
+        },
+        {
+          "item_id": "86",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "e5ee8a3a0749123d29d83f5002a135ef3afa0cc9f19d0b318f4efb699441fd67",
+          "prompt_sha256": "0f215e83c293be9ef1b96fb5c2bd2d610339426da742e7465e8c05c61ea7e2e2"
+        },
+        {
+          "item_id": "115",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "a6987b19afebcb8710e6cd764854b31a3aebd29249d6888345c77b136a5fb1af",
+          "prompt_sha256": "e221c9b3d15379fbeb8954e9c9ef5becad437ee8e83de2e2d7c6106781e44166"
+        },
+        {
+          "item_id": "51",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "133ef17c2cad3307d660a7db70df92bf663790c0639be2e5d22f7da3a2336d5a",
+          "prompt_sha256": "0a3af07478c37577d5c83748a0ca8e67d6239354ddb22bfa33758f8cf76bf882"
+        },
+        {
+          "item_id": "246",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "85cd3fd107949564de046ecc1e49b4375137e8dd34cf432da58e291c5cc179e7",
+          "prompt_sha256": "c64fc0ca4cf7617fd96440924f3c767c104433282109b269c8c9058946bcf4b2"
+        },
+        {
+          "item_id": "195",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "842f3cf5ab1b391c46513294f101be45cf39cbbef2d7dd8eda02451ca7f6ccf7",
+          "prompt_sha256": "9a2796a574c4bf1bfb4e0cc4593a0e08b9ad5060c4baa5dc0304688d092f8c60"
+        },
+        {
+          "item_id": "474",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "ec2ff11ddd180eea0de842899e92e8baa57faf88ca6425efecb72981e7f42387",
+          "prompt_sha256": "05a33c009c41aee4406d539ed2836b4d0668617cb71936a2447ed88420de8dc1"
+        },
+        {
+          "item_id": "211",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "48de5c3aef6d41e6b040d5daac14755525bba67b73f79fba131e532d2d5367f3",
+          "prompt_sha256": "92a20aa7143a333c623ecf85b9e3b207f18503c0137be42a3495c8a19e523504"
+        },
+        {
+          "item_id": "194",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "7e1e868d79e8701967f7e1c9b62a932e2d4e6e096179bd920d57d33bb561a28b",
+          "prompt_sha256": "f529f64ae60af4ff5cbdea2218e122f771bb61313fa745b04d15f1a0aec3726a"
+        },
+        {
+          "item_id": "315",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "f9a8e1eb7bfc3f53934f8d9c16d80951cfc3d6b9fa5807615a0eb46957705ad6",
+          "prompt_sha256": "94d4d607bd31d6534525b157f72f1065e10494f5ef5ecde2bc27f89599b50055"
+        },
+        {
+          "item_id": "462",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "94f18a1920d3ee133228d582d3edd5110598b3febb9ad2a78447027fe6d36dbc",
+          "prompt_sha256": "36618359e8483f59e72fd2482ddff69ddeb4296e2704dece5379ee5d935ec372"
+        },
+        {
+          "item_id": "298",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "0752fb096e254239709a5b9587fd22981dcfc81b77298d05a777fefccb791b40",
+          "prompt_sha256": "dcc8516a56dc2537fbf38b0dfb293b6292ab167e8c53360b0c678853d6f2d23d"
+        },
+        {
+          "item_id": "502",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "622a1e648b7a4447d5881d95f563b6a17c5c43ffc1b60cbba1264667897e0903",
+          "prompt_sha256": "b399e34a62743a553cd7a53277d0aa1602aee09c94fd8a233171b9603efd30d2"
+        },
+        {
+          "item_id": "207",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "9faa83f1c58f8ddbc70b03f406d629ab912285742e19ff45e8ad882f4085bd25",
+          "prompt_sha256": "31d1a1e8582174341909c453ed6dcfe80947e9ba40f831f7b157a655d5c367bd"
+        },
+        {
+          "item_id": "142",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "9e99f87d227009b3eef2781fa58c0f686b1cd5790ea412a5db8f0d83de1f135c",
+          "prompt_sha256": "fd1579d1c49c30486b3cf73d2982712756b6755a77a54e0c446a22a2c78171f1"
+        },
+        {
+          "item_id": "189",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "e08ead91b752c2742cf23aed6be9f3a0bae283b880b659a355f2d6a8c79f8975",
+          "prompt_sha256": "f36cc05ad455b7b5e7463087a218b57f1d85f0a80791fea5f7beccbc775a4ff2"
+        },
+        {
+          "item_id": "177",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "f9c392519521f198f11b6c82b096c3863c69dcf882c4d8303fb31244f64c389d",
+          "prompt_sha256": "1e8e93f64cc267910ad1676cff43821de4aff223f670c754291abe22f0eb0bc9"
+        },
+        {
+          "item_id": "160",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "761f5b05a546451e52fb655cadebe59d152d0ed77df8b5237d5f4f89876b324d",
+          "prompt_sha256": "089fd9c448e338a40fbbe42b81b3ac2eff32b0a5c684ae97474b5b559c5f4158"
+        },
+        {
+          "item_id": "129",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "950a5e0f32d30a48d754a7e5fadfd5952ad941b50f6fe2abb0d793c84211d661",
+          "prompt_sha256": "6461a7b2d5df6d4d7b42729248fc352ab8c11fe56d1d71a1ef2f3d82ac4d62bd"
+        },
+        {
+          "item_id": "342",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "342e9888ce38b268a2483a50efd167629d8a09a3df1bd5548bc5cc23147cecc6",
+          "prompt_sha256": "ba7c6171e05c624ba8172874a54b51ac740f7107b8486429802cbe20a9161c6d"
+        },
+        {
+          "item_id": "87",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "6d66f77f43a4b273ef168bde90891c7dd8478570b474d53edf1d2d81b2b84f62",
+          "prompt_sha256": "fff5015277ac6fcbaa4bb9e124e21a687e62a5a9fa70217425228473ad77ffd8"
+        },
+        {
+          "item_id": "81",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "6855fe9557a72d6ce12054d98609f9b7930e7ab1c159c3550a46354b3f0f8d9a",
+          "prompt_sha256": "f4a22a1e2135a2a408abce72712300cbe6ddf539f13736e7ed7b68f02c0a7bd8"
+        },
+        {
+          "item_id": "302",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "9d6fbe229c3277e7e1c570cfdfebee03bc9fa1c2b296dcfaa3995061b7aec2e4",
+          "prompt_sha256": "df9b34539824bcc4ff3b059daa207ee15613b072bc944b59522745ef072d500b"
+        },
+        {
+          "item_id": "328",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "79cb407b44c5ef5ce11e7c54cef5d92f88dd6ef2b8045bb3ae15a5d6f8e22bb2",
+          "prompt_sha256": "4247c7081358a0afe1b3a29d561742931339a78feba8cc3942e52d4d688956b6"
+        },
+        {
+          "item_id": "232",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "f2782a3a5ea62e3de0edb8558fb201f78432300764d2e922cf0c5e605f90eb16",
+          "prompt_sha256": "8d58beb53ed89fffc980fbcd26fb4287dbeb8f24042dafd2c724d052c07fc0da"
+        },
+        {
+          "item_id": "358",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "ba565a3f44b042981651b109b22ac3397405cdf527d29965fee1dd34707380ac",
+          "prompt_sha256": "2f5af453f25373a1b61f63c4169ec397d6a61d5b6b448cf0aa267fed4da34d8b"
+        },
+        {
+          "item_id": "149",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "78805b0b1c9bc6a64111f797ec331683d5627d0b4fec274c4c6a9a8105c236e3",
+          "prompt_sha256": "10eefefb1562cb1b5364125e60b0f8a15f12f107f6358fb581d60a806f462513"
+        },
+        {
+          "item_id": "83",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "ebaea60b7e96d232d96bf3a5d602cce1f222ee1e7330fcdaf0c7921daccb9d4d",
+          "prompt_sha256": "8b9901562c7f619ae7b78a78deee2cc2ab7aabc10baba4a5fa1a7de8d33918b0"
+        },
+        {
+          "item_id": "504",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "2b7b7a5dd644a39f78e9f84ca1edf77bcdd1cf8728b508a75fd991c6a26f218e",
+          "prompt_sha256": "8dbf86061707cf71c693401dc6f2971916467626c33a5c179476828141a3e4b0"
+        },
+        {
+          "item_id": "54",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "a27458ce44c413e7c478f61c8e772220118acbedf6f31cae12e7fa4b54963e8a",
+          "prompt_sha256": "ea2dc374450a3df59c2b73d42ebaa16ae74503f8451b15f56e772ecb14037e32"
+        },
+        {
+          "item_id": "215",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "20b81cc0f1aaedc0e787d74a2e369d7a8970bffb03d588f671ac9c62b97987e2",
+          "prompt_sha256": "e30937b0e0c3c723f6da5984ce6e5e5aeac1d721a31baa2d0e2b0831ac4533e7"
+        },
+        {
+          "item_id": "174",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "7c89205e0aa0def32e1dcc2fb5f4906330ad1a5b716174754cc6adc239bcd014",
+          "prompt_sha256": "407bfa52b701c3e335d7d767ff32664c42b1db9978e116d801197fa0e6e9ac6d"
+        },
+        {
+          "item_id": "206",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "d47736a86ab2dc0987001ab70763669c51487e925fbcecd09a3be45453e43b1d",
+          "prompt_sha256": "ef9ffb20e2afd63b74a8e6c677227c07e8657f292a86e9821a4c704d3ba90fc5"
+        },
+        {
+          "item_id": "114",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "0825d5421907d0b66d32da0ea2f427dc76a1b98d0ba7ab02506604e5028f05d1",
+          "prompt_sha256": "41acd6002a531e8a318f1e7515e95e3950e1dda98ef5598641a29ccd492b7df8"
+        },
+        {
+          "item_id": "421",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "d4fd4b573ec4e920ed973383fdd364bf196cd55b49dd9afa7e60fd132ab3c3fe",
+          "prompt_sha256": "81bfa27e008e6525d99dda6ff2e6d61fe9e448ca216d792b744420faf37a0da5"
+        },
+        {
+          "item_id": "316",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "d05ffbc76d8fa71a1ddfc3ddf8a7cb4a0b0599aae4a16d59c1bc2985e7698451",
+          "prompt_sha256": "dafd5dd1c2719ac89cfbbfef4aeb1c024b68f9b5bab3fdf2bc1c1d513771f55a"
+        },
+        {
+          "item_id": "269",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "ee370ed9b01137244e04c8655315233cb6e0b7a4d9ae82dbb120ff67c43a7ada",
+          "prompt_sha256": "7862aac66d7d6ac8452781152b32a4372e3819f77e5043d268245fb86eccaf52"
+        },
+        {
+          "item_id": "88",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "d47518b63efd5371a3dd5b6d8e0af648cc348d342d6716fcc4687b202cba2bd9",
+          "prompt_sha256": "66297bc7ae2a21b069f56331f338d082e598e4ed280bf23474d97f3af78287a2"
+        },
+        {
+          "item_id": "273",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "2b75b7ffaf09790af566883163fa747fbbbc5a24c9a81ca3f47323defb0f5748",
+          "prompt_sha256": "989446028987bdaa1cca87644e454f6d9a19729e310d3928fd9eac7e25cad503"
+        },
+        {
+          "item_id": "17",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "eb6f93137515556bb9eb75420722ade716ff48d7ad553a88e15072be08c0fab2",
+          "prompt_sha256": "b4f6156560fbed523a4805e9e618ff8aed8d19fca005fed95b2433b389b22198"
+        },
+        {
+          "item_id": "234",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "1d0d7f0fdc0f1ab422c87426e16becdb291ed80dbe0c21e51fb4560211bb0c47",
+          "prompt_sha256": "1b66fba18f06a3eafb4d80844cd0105ed3a6dfb511c09b2d6b5a1327cb271c38"
+        },
+        {
+          "item_id": "109",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "cf0e0cd446320ff9704527a3f129b9280c755789cc7d142cf7eff30a548e260f",
+          "prompt_sha256": "1b66fb6c2a8fa1055728245796d6a264eb7cdcdcb46c4d39fba7759b8778740e"
+        },
+        {
+          "item_id": "332",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "b7d63b0cb905d40e87a8e2c8878c47e36275acce0a2452a845135470edf3ca79",
+          "prompt_sha256": "992719f06e7e2afa4810a65db07ca3aa1da8f0ff023976eaff93be680a198f53"
+        },
+        {
+          "item_id": "337",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "94d94dc5c42d8d0e24f22b9acf865571796d888758143b1298a30ac5bf228915",
+          "prompt_sha256": "43d9fd975622a027b8ba0574dbe9cd5c55c301a40fc07a9ca7299adaec4428a9"
+        },
+        {
+          "item_id": "498",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "f99ce60dad898b1e6cb41922c0918d2dffe71876ef9eb9989656e910b6423e93",
+          "prompt_sha256": "34f709f54c11a5142c09dafc89a933c8a11969666c17f8d70ad1555453c81d29"
+        },
+        {
+          "item_id": "372",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "28a5d0b440fd164fbe97e42eb5865dd820ae43908cc98064b9f5740ddc2f1d48",
+          "prompt_sha256": "a2005a3cbe2aff65d94380cc895a24d758e93d7d806811c5922b548f50730015"
+        },
+        {
+          "item_id": "453",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "b9aad34f547e3190e9864360e9a88f5aa16739cfb29f06a036e84837e896a2b9",
+          "prompt_sha256": "f2dcd86ee281fa4f00dfd940bf0ebb99473b7d75b91b26bcfc322e4a07075e63"
+        },
+        {
+          "item_id": "222",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "31ba55c76017c8df53d188bf56fcc59abf5ef0ad9eb0dcb64a969af2e5c1e17c",
+          "prompt_sha256": "cab8dd591c6a28720377e3c993fc3ad1b524bd0f1fde95f7befff762546486b9"
+        },
+        {
+          "item_id": "208",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "0f9b054d1349a9756f34b348b8f8a49ecb993f253894f7d86b2cefab199aab3a",
+          "prompt_sha256": "530335e11cb7e8311686dfb39f0152dfc619ff5db3a46381d8c80cf778bbbf7c"
+        },
+        {
+          "item_id": "108",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "73de19223d86bd494635ca1837ed11048ba9bc893b083982bac2125b39edea92",
+          "prompt_sha256": "b83ae77f9be009c02873acd64ba3e9727dd2161425f20f8c0ebe87f48faf6a38"
+        },
+        {
+          "item_id": "368",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "631588a7db3e12890132d2af3496bff9d845acbd9f0305fd4c49214b3b99a139",
+          "prompt_sha256": "2d2b00e23e4309820118ee24ab7345eab52c9f06a7ab6eecb93768086cfeff7c"
+        },
+        {
+          "item_id": "264",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "97036dfde09f05abd0f092442339c42f463a01cf5e5cdbb3a7f641f26453496a",
+          "prompt_sha256": "9aa200ce1260277d79f6f57a6fd63a59e113de3cfae260a35995c53e03d68c5c"
+        },
+        {
+          "item_id": "319",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "b4b28672167d68d284855763202ecc956aecdc2f9b11a39cd984f0c58fdd9e1c",
+          "prompt_sha256": "4c30329b60ad52e0a21f88862db478ffda085083a3c41d2f7a8ef8d840b6322a"
+        },
+        {
+          "item_id": "172",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "0f12c1eb9a37542677ef62f2e62dee4a97cd47926871fa1fd1db7169dbe549f8",
+          "prompt_sha256": "af5d334780be89671f22f66af511c54a1e2fbab9cb5aff1cc3804994f996df44"
+        },
+        {
+          "item_id": "388",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "feb3372cb5fed51a7ab922b1aa9c97a7bf0104ca9e7bc0e80218c2e9b5208155",
+          "prompt_sha256": "e090391bfde3c1938cfb1fc90d14bf8479cf65d9f26029b59a02e646f1eaf6d0"
+        },
+        {
+          "item_id": "440",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "f9a648beb9d589ad9a25c2f5e6e14d22cb0274adb145d78bffe9313296d7d6db",
+          "prompt_sha256": "326024ee275dc6d4b2ad0321e9a7698ce96b689b57c15ab4b5ee41ebe8515686"
+        },
+        {
+          "item_id": "95",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "3c9b4387a45379efc49dbb6617601d7549b79e7264acffae4494df397e8f7eb3",
+          "prompt_sha256": "3979b62c6748a98959e29e9fe38c41408e2c2ef59857b67a4bfc03a8b2a7f92f"
+        },
+        {
+          "item_id": "463",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "40538d18ddd6dce2eca214d028c4e512d564972885ea1078cea46cca6c2666b3",
+          "prompt_sha256": "468c62139aeb7be8f572e8731391d280ece8313ef0e6d6b05f85d9aaba48f41c"
+        },
+        {
+          "item_id": "364",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "8bea6e2ab4588ddc9fb30e70b8ddc301c9b65a005826907ea233882a9e9bdfcf",
+          "prompt_sha256": "db04da43e35ebf29f8d55c1c8a1f5dfd451903e73d3750b5bc2d9c11c0a4545e"
+        },
+        {
+          "item_id": "382",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "2e0bcf588de53c75011b0feed3a8fd3698b0600d7e957c2de29f9887deef2f08",
+          "prompt_sha256": "10d4e6b4af7a3d5a54f69d751f1c9871803efa98418dfc224f058f0178ba5a7e"
+        },
+        {
+          "item_id": "150",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "4dcabef983953a4b2e407a3a7e11bef62ebe2bb1e94244368b120577b2c718ab",
+          "prompt_sha256": "7e526a8d8de873b7e7e5878d132abc733ad58445312f851da63e1b3a58e179fa"
+        },
+        {
+          "item_id": "476",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "3a1ac4664d5a9b86961da24f3d486b234fa4c17229f71d222b34c9d17fb0d6e8",
+          "prompt_sha256": "904b8e5adf872dd9f672910b2377b0c170566dcd45dd9cb720c64d884ff55109"
+        },
+        {
+          "item_id": "23",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "0e7a5ae8f2384f2d5eaa25d8fe3e7412a5c1b3e051a38a876763f72a3a9612d0",
+          "prompt_sha256": "6cd9ac4fcfe14787d1f71cf72a2a6f004a702aee08b9040ea1aec274e80b00d2"
+        },
+        {
+          "item_id": "451",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "ea600ad97c3853ccf273f35616a8cd942d493329dd63a52384db15975ee281b9",
+          "prompt_sha256": "8ee0a92b249df424e1ac3ef30400fa53349ee8eb39cd09c265b6148cf082b908"
+        },
+        {
+          "item_id": "480",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "d8de85cf46500546da8aba9827b3c34aecc6ba05f7cc8bc0925114d11103972e",
+          "prompt_sha256": "7b9c8621233f1d40a56cfde323cb61196c3c815111aacfe22b62c255b9cd9650"
+        },
+        {
+          "item_id": "156",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "1331b7857ff526e50edc49e00d5d92f2c6264b3123c8188c38ed2a04ccc9f045",
+          "prompt_sha256": "4bcb02b06e8b4a67448d7972c81193c2cc7a0c5859aa59fca71fa3680407130c"
+        },
+        {
+          "item_id": "63",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "70ad071d5a58fac06707fa87f99c4a08621b266e3a51a85419453b3160281e02",
+          "prompt_sha256": "ddb8f2be4324c2c60069759077b49ef62c73cf480fc4ad2928d535d59949e25e"
+        },
+        {
+          "item_id": "12",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "9022e3c16577eb947a9a8d9c8ac7e54ed42bdd3b848bf560cf7fca65f03dccee",
+          "prompt_sha256": "bec908e1dd189b70e33391187d634e9a8d53fb94ce87d50617a514d7ea616afd"
+        },
+        {
+          "item_id": "204",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "d0b8e2d18bbbd3c000a6985b847220d157797f852dd0d1cc349b27c7f86226e4",
+          "prompt_sha256": "c53faa0d328909cbf81f16267260a5c38c06eec231b92a198660dc1fa4ef49a7"
+        },
+        {
+          "item_id": "106",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "0ca9feb7a1d2d4479f77922ca34d1431079e622cdf7f5cedc7dc13fcd9055683",
+          "prompt_sha256": "1a88ebd94b15320b41650e124cb941fc35c2edeb5b17ce5a5a4a4cb98918e098"
+        },
+        {
+          "item_id": "284",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "7a9a756a1752fe33ecd39f1471dd73fb0c465069e6e4ba1f7a7a07e1fd46e445",
+          "prompt_sha256": "07d9f826a6e84b6b74ccc20dc1c5a5a7665b9b8dcc41731cf2446998ef24e587"
+        },
+        {
+          "item_id": "479",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "d70c8f496d88fbadf3a250de01e070fc59b64e31217e60f2feaabe85591caec7",
+          "prompt_sha256": "2343097227621244e9130d5320c65e017c0475b9da803b465acc060dd249f86d"
+        },
+        {
+          "item_id": "166",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "7343f4846f1ab57035e622adcccd74b962c77fd8218c848c5e8c2014f5de939c",
+          "prompt_sha256": "d268f6e4a7c2c0cf311de08d4dabd5aa4d619f28a377c2224978c67da336d778"
+        },
+        {
+          "item_id": "318",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "d0d52ed24a6e2c71439fcce78527f29cac5554c3adb3a6ecbdaae4f7905c7022",
+          "prompt_sha256": "5e8df6c322be539b41828da76b16aa554323820929ee605fe00f7b0b6f4b3de6"
+        },
+        {
+          "item_id": "507",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "15b08bd6a87a34970c935dd6300d993c5c280ae11d7d8792e6a98e278b68164b",
+          "prompt_sha256": "7597c8d7eaef7a3f50f7e5ab8d36f7a4bcf2c08ad2184044a2473bf5f66d3fe5"
+        },
+        {
+          "item_id": "49",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "4af73a59fce547b4be98b12b4491eba480fabea5139a121e247efb3ea1b82400",
+          "prompt_sha256": "5d82a7696a6d3f8d2f1ac8454bef54f4b0314acd82b20581af25db8bc0c9c536"
+        },
+        {
+          "item_id": "165",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "b390ed0f4b090cf503c154c9e4f602fcb872977aa40fa50537da96027e691755",
+          "prompt_sha256": "4a49e9a2a7dfbd2a33d5158ba8297fa0b629bcfed5cef9bf74dbf23861441b32"
+        },
+        {
+          "item_id": "304",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "5afcd7a3d734c7379b6ab04b9ec41dc39fb7f634b07a7367e3be3eeb0861b539",
+          "prompt_sha256": "9d6fe1be85a59b0adf134a228fad209bad185ceae4b66d4470be91e65a43e55e"
+        },
+        {
+          "item_id": "515",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "547bb7980a0c29dc1788427a17528062b1e1983032e034e964f5a66dcf43b409",
+          "prompt_sha256": "1660ece1527271edc5bae5eb1f15eb38e19b40055a01ab8ccfb101ebb1046d9d"
+        },
+        {
+          "item_id": "489",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "1d8777e7240f36c541ca177db83e235151724cfed7afb8e73270cc0ea4464cad",
+          "prompt_sha256": "c8404f66399832856cb4cfde9c455c38f50145af8537b665bab88206ed0feafe"
+        },
+        {
+          "item_id": "237",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "1ec8063aec61790dd1e06c6ae7301a8cd8ca3bf7bf55e8672311a05f06dfbb4b",
+          "prompt_sha256": "15985dcc51662d1ddb857bad398f3d7c1bf16a80bdd6d54397688b9ab5792094"
+        },
+        {
+          "item_id": "236",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "df4cf05731613f6feaf5c7343f19069df7749e943dcab8be49442eb43508e61f",
+          "prompt_sha256": "6ed4d59eef144308c1109a25fa01c8660c982f2c92770e31f81aeb0e58dabfef"
+        },
+        {
+          "item_id": "259",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "f35459e12f99fe049aa9081f5de903cc12bc14e5403f5b4a4d60721677675fc2",
+          "prompt_sha256": "d6edf0b2b6a1c69df152ec74060c6ef370087844c1afa43e58cb7fa0ba493090"
+        },
+        {
+          "item_id": "100",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "4fce5875a417b7a5668b8047c00e965b6783fce6ec35a710e514fbdcc70ca046",
+          "prompt_sha256": "897af99bc86cf2108ca28e8cb8ec61328324d6eca188f459816e0ecc7c444dd5"
+        },
+        {
+          "item_id": "398",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "344b3ee7805300738357a9a37f47ab70449d8496c0c7478498107d757ee62f05",
+          "prompt_sha256": "3c9aeee02651d8b0930c8dd5a85a36e65c615b8fa86138eab35919b8e2964708"
+        },
+        {
+          "item_id": "445",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "ceefeb6dfd2774f5ca1eaedb26ebfaedce08c3a7273b994c73dc3dad6269b443",
+          "prompt_sha256": "0f03a890604db07d9d6054e69fa5f4fd32f8baa395fedf4eab6c327884407fae"
+        },
+        {
+          "item_id": "266",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "28b286b743230772711527947f297867c916b5224855973175c519516b2db9b0",
+          "prompt_sha256": "f14da2fbea13fd716a0642e1141dce6e39c98e9a3c667e9ebd13f767985270f4"
+        },
+        {
+          "item_id": "43",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "759620ab2ade9434436f8be7925ea41f066f3abca086d192500994370848c25a",
+          "prompt_sha256": "51eb7f27c174905375bec24da9681013ebf9e9f7cd6b54151eb47467fc4cbbee"
+        },
+        {
+          "item_id": "210",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "de37b209c33687fb612c16e733643d6bbfad8d2c7f79e705fb2c6bca97691bb9",
+          "prompt_sha256": "610377cf88a7a638956850516fe4815c29aef184f49aa86285f4204256c68db5"
+        },
+        {
+          "item_id": "67",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "2dae7376e62ae8dd72aef2822052aa649c2ff3245ccced9ec3556f689bc9fb5c",
+          "prompt_sha256": "6dad452fe722b767750495f7c0d17e37bcbb7f979fa3b42b5259987b3d2966d2"
+        },
+        {
+          "item_id": "375",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "f697ca7466cdf8ea72e85178c1a3338d022cf4424d2ffd9f3f069954e476fdea",
+          "prompt_sha256": "473fbd6ecbe99931bdaac4435b1fe4d97112ed5753e0b082aab2bb5986aedb1c"
+        },
+        {
+          "item_id": "141",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "e5ce6bba1c9ee577a4430da6ae71c2122dd9035a33a07e4fdc2250457f346071",
+          "prompt_sha256": "5b7e9af0150dae74e1f31e56bb2c7371a82f9ad2439ac2a1f982e8b36170e837"
+        },
+        {
+          "item_id": "75",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "3d59b7cbf44014c84dd0e837cf19daebb3d4be3f5416deb115a6a6b14b8155cb",
+          "prompt_sha256": "db7d1bbabd048d12383d66504a03f5e424b5235ee034ed0c2096bc866a76f10f"
+        },
+        {
+          "item_id": "66",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "8a4e000921a0d1a75989b694f9b685ea5e02eb789e55e93e25c4f9f9a960819f",
+          "prompt_sha256": "0710ee571f404a6c6ff79d26077f21a0bfcfa5d9603a36f3cc6b59a67ea845a8"
+        },
+        {
+          "item_id": "230",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "2bcc47b06f19678f11050d35f0517935afe394ddc9e3021bc97657c21f4050db",
+          "prompt_sha256": "ca55c17fe572340f57b176767268a26ad7fa4fe3b434f95211a4a07b1f78b3bd"
+        },
+        {
+          "item_id": "223",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "f6c7c1b063ea9a10acb8ddcffc6322cc083d48cf8f2b231c4075c00a0dfb6a51",
+          "prompt_sha256": "aa5ec98d18a68c58fca3cbc57baf9580010749457781fcee8406206a947fb862"
+        },
+        {
+          "item_id": "404",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "0238f059c4aab4d1127daa6fa910f11364637ee6315546a23352e4b2197b1916",
+          "prompt_sha256": "c0eb2ea8435dab7315fb50a26610ef971de7ea2afac339b32d3ac30dd785a2a6"
+        },
+        {
+          "item_id": "2",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "faeeb0f5aeb43a86aa4597060d234a4cd89ad92e0dd275cb47999e65faa1942b",
+          "prompt_sha256": "e59550cbb7c7cec4a5d8508d9597afc8b4d7ec82caa5b374f454defaf1ec3c0a"
+        },
+        {
+          "item_id": "48",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "958a4df4c666bdc94f088d043df5cdc386dd6595061f3bf9d8f59fe033c68f60",
+          "prompt_sha256": "e9f702e95c092b3fd99b468bdb33f60c92f9871681c77b63e5ec798d3e227e26"
+        },
+        {
+          "item_id": "389",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "665d6e359226d7b81d89fd2f6e1853b6ae71da026920b73454241ccec8547225",
+          "prompt_sha256": "c6d67b428bc45f0616689b54d21cec371586235eb7a06acb3221b6f7f0638e18"
+        },
+        {
+          "item_id": "323",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "9229ac1ad1f484ccd8bdb01df577fa58f2f4f61a77054fb19879ccab485eccd8",
+          "prompt_sha256": "2e4bc5c46c56c10dbbc76999ee0a89ca5d0c56ee88df2836d54558f23d545d82"
+        },
+        {
+          "item_id": "202",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "65cfd85678b4d1761dfe983de2b28b918a57cdc58e135d27b3be0ec13c056fda",
+          "prompt_sha256": "da19d574149e527253e71920a0b0458cdcccbcc3fc157f6793721fdd88f0f470"
+        },
+        {
+          "item_id": "415",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "3c78904d7b1a43f5d5db9e82a7038b17486a4929aa3642ef51fa6adcc1f5825a",
+          "prompt_sha256": "5d8ec91feebe5f8e67281575435b94abf12500c6e995cc3e2131a6b37345edd7"
+        },
+        {
+          "item_id": "245",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "64259f48114404dccc12f393ea57dd259dffe0180ad51d9840da9ff7e20566f9",
+          "prompt_sha256": "4d9331b57dfd8513cfc858c76c60ea058968dfea176dec1c3f5ea787b751ccae"
+        },
+        {
+          "item_id": "471",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "5ed256994dd428842850501b081bdb2c79af98994bf20e84d59f71805e55767c",
+          "prompt_sha256": "4f15c55954878d937d0d9525dff4f398699f53f892284e7a0af4b93659f13d27"
+        },
+        {
+          "item_id": "423",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "7a99ba1e43923f92fccf383503fee0e249301bbac6858ccd41d2112de02b8afd",
+          "prompt_sha256": "59c8204fb7b22ff7595019795f9a63ed393261309b11822fa7fba4c1bee57df2"
+        },
+        {
+          "item_id": "131",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "e04aa1dee67d622a735f0d2ec4245388795384f7aa9791bcbfcb3b301784b613",
+          "prompt_sha256": "b3e4d3678a4f99b98c24ac0059463ccb051ac35dac77defbf80692d57a655519"
+        },
+        {
+          "item_id": "243",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "3e477c364b5534fadc4f0d8a910dec6c11dea7b7937f5bf8d1c6a1f7e2903d37",
+          "prompt_sha256": "00758e2dea761f44c4322140d1f25a7a8197c5bec59ad596e4a94ce508ebee68"
+        },
+        {
+          "item_id": "124",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "d6246c2a0a9bcc6d3efe80f0f8fe4e2a8e8ba18fef26d10dbfde8e778e1e1c2b",
+          "prompt_sha256": "bfa3c74b6eb7fc2af6f8f1f16c437616c53ec8bc938d84d70e8eccca0c6ffe76"
+        },
+        {
+          "item_id": "241",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "46e573b0df69d45dec59637f2e2aa52eb658a4ca9876ac071695209e533998e7",
+          "prompt_sha256": "578a6f9919727da8d59de34122a2f33c10ec09b18d6378740bf767ba10e433a6"
+        },
+        {
+          "item_id": "514",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "978ccfc5331d37a01249a97fa2daa0e9dbb202781371bdbf223ba5b1d1e2d35b",
+          "prompt_sha256": "84e032de8d9e9300a5d9a1bb1b19780d91bf7b2ed9319c58aefbb7b47f86bae8"
+        },
+        {
+          "item_id": "483",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "38a66cebbbb27d5147183539051728c3a2cae1bae63bfd7989cba16a50108c4f",
+          "prompt_sha256": "be6a3e7846a8d894c9946a8ada361c675f021945667b2a59ba63bcbb134e9433"
+        },
+        {
+          "item_id": "448",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "dc00399276a02391926b2dac7b9ab1672b2ee44eca4b0ac1b6f331e64a819bac",
+          "prompt_sha256": "436a9fbf2c35c465a24199371fe0f6cdf17edb909db371519912d64caca8caae"
+        },
+        {
+          "item_id": "467",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "ecaca13a580af437def9626c803c8f6bb226ee20e0814b69be87a5f30ea6d97c",
+          "prompt_sha256": "5daf577600484640dcfba0f1dd0d9a89689f04960eb8c9ef534c7cc2a6d76bf1"
+        },
+        {
+          "item_id": "501",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "e25358467a5e0c8f391bd106f619b1c62ed85cb7e167ccf3a0b02aa7ba5707ce",
+          "prompt_sha256": "5b7384e51962a8c54b8723b5fd78f8d2076d7907416137816c013d47043c50b6"
+        },
+        {
+          "item_id": "395",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "2d87aa82e73064f2289140d643a471ba5ace0a44d94ce3076b667d2e7a680b25",
+          "prompt_sha256": "46fb3bd932e140aa20aba9bff5ca6b9a45e9ef02373fbbedce6d3af0482685f6"
+        },
+        {
+          "item_id": "353",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "3226db7a26fe4dc57c657f9162781541e4780288ad623ac1bf027fbc352f5ff7",
+          "prompt_sha256": "50cb1f4ae4449753a3c444d7d55537751c689cd0271e9b891f195c25af87eab3"
+        },
+        {
+          "item_id": "220",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "03776ca3b0631119305eb27e1946d29665d828fc975d569d91f416efb0ffc242",
+          "prompt_sha256": "88c00760d760f060e52d6b94c4a43cc0e67036afd41f074aa9d99fa9e1a4f9d2"
+        },
+        {
+          "item_id": "219",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "55104ede8b4cfb91869bc655882c0d986d7bdf3ec7b48d245c7f02856e64ff07",
+          "prompt_sha256": "f5cc644f4ec583d2b3835aeb372c66f33bd931c2097989851c7b95cfae3e1018"
+        },
+        {
+          "item_id": "103",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "3ee0a4238379b98938c742381878d09f5e5d9e4398a4ad108715fd8e4c7ad837",
+          "prompt_sha256": "c06fb149a4c60c1b0999f5610a0dbcc9dad865f096c83e6937adb5ce0b860503"
+        },
+        {
+          "item_id": "116",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "116eb9a7506e1d7ca222d5595a3061b4e21afb8f452bc88692a5115c633dfc89",
+          "prompt_sha256": "6eb0a2b2fbda7a291ae9a205d8c44577fc1475761607b4aac9b40d1b84fa9ff2"
+        },
+        {
+          "item_id": "435",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "46e724d0e56ad3cab3a571cd0b18e0959cde5b7eff465e9284a86e83ebfb7206",
+          "prompt_sha256": "4f990bcb78e22dc227a3f93cfd97b34ffaafd816872b1b7dd3fbf466f3fc27c1"
+        },
+        {
+          "item_id": "178",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "e58116638487e566463a87209e1c342fa1e95b3ae428517af7e2be78d4281a03",
+          "prompt_sha256": "f511eaf43204740ad614a2ba26e028a25d7ff1d03104740665bd0094eb85c7c3"
+        },
+        {
+          "item_id": "7",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "b78a459f9afcd3830255e7bab46712c6d616758c99b62f91f585dc4a35ecc1f1",
+          "prompt_sha256": "ccf78fb03ce173fac1359555f1a987c128f6831fa8655ecf9996b7f51e1dfc38"
+        },
+        {
+          "item_id": "128",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "1e0aaa9737e65d09ee5c1d080983b769b99b9eaeceef8b1c35cd71c6c4e6c1a2",
+          "prompt_sha256": "dff3c231ce450581fead826baaa4a007ebc534cf4632472536cefb5bfbc36d65"
+        },
+        {
+          "item_id": "290",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "4cafd28fb149ee93d82d0dad5f9c11d0e6e576a3ec88d195fd2a6ce8073b7040",
+          "prompt_sha256": "1bf141e5bf25c4e683fb026ba177431a5bab5694b48eed7138d7d12893362872"
+        },
+        {
+          "item_id": "411",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "0faba882834d4c944861a326cfe04e22ab8d3416da9f0713c50075db679a52a9",
+          "prompt_sha256": "cd84aa597f6b89c906c2aab1cc79b46c904c3f1979ea5be71bbb865d3f9a40e2"
+        },
+        {
+          "item_id": "487",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "3b78ca8ab5c95e1e0cefd54b69365298165603027eda6cfa6eaf40683e3712b0",
+          "prompt_sha256": "9b49afadb90c6f8bc494f036d68d82a3c828669464fd1534f681bebc0a1e320c"
+        },
+        {
+          "item_id": "6",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "090c19c7943056659a16dd11703a6da399b7ff46fd4cbf0a70bec5582d164508",
+          "prompt_sha256": "4ae3377d731cc2ce17929fef1dc7b21209b7216db90d6184ebb2cf5cfd2556ed"
+        },
+        {
+          "item_id": "450",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "e9a43ce59bdc8c834a9cddccf4dfd257fe6100c5706113f6f55c67ccfb841695",
+          "prompt_sha256": "fe52913070ed663f8712ea96df12ff562bdc3b157bd7989b47c846efb4d40147"
+        },
+        {
+          "item_id": "443",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "f812d39a5e682ddf2468eac5902b03fd25bc05c958e6922b476456de5fc7256c",
+          "prompt_sha256": "53a3e4e72bec04c3dda85119cd5742e5778759c67a1a301bf58882507a739de0"
+        },
+        {
+          "item_id": "240",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "a17ca48f1ddf4936c13d8dc2137422aa10929d913e6be175a7a86b2fdec5965f",
+          "prompt_sha256": "98ff7f3898b3903075f2ab22a8e161984f1f627522fbfb3de52b6809df69704e"
+        },
+        {
+          "item_id": "84",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "58106707940ceadaa141c43396dd49152c8889a8121d13737e603e9c75c53da0",
+          "prompt_sha256": "7acccceaeb53ae4f18199a31ae550318dd83b1d6c3892adeffc055f0353a7eda"
+        },
+        {
+          "item_id": "494",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "06b855fa1f6dab37aab7d54d1d2ef4ce57d12b8aa3109894f47ddd2a44b5baa5",
+          "prompt_sha256": "cd49e4575ef5e239b4e6d32014cc1be41a4bcfdfe2c241961ef364dcbd93167b"
+        },
+        {
+          "item_id": "71",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "456e763a67db55f946522fd9113fe4f7baa7e6982e25cba34a135def8526584f",
+          "prompt_sha256": "8a26b3899e6b761ad280a20b33e64792cee3929fb4d42fa2db524fab8418315a"
+        },
+        {
+          "item_id": "33",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "9f7057b4676b5583ea38e321eeda7a7ccc7c25bb34169d07d51d422c7ec8e2db",
+          "prompt_sha256": "38426200f4d20b81c9234002dfdf673bc807bd277fc249648f28c43482fb6c5b"
+        },
+        {
+          "item_id": "226",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "65f275ee399c95746c80b160263280baad80d2ad8f4fbdfd6790fe15160a164b",
+          "prompt_sha256": "a9e09dc670d862d55685c187c95d626c447788a921e4c485a6244c979579ae5d"
+        },
+        {
+          "item_id": "196",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "618082a45379d1f7d925a366fefb71f57020f557f3055041732219078fcd8d62",
+          "prompt_sha256": "7d533bd3017f249154ab538c89fa1c1a1231a7958887a6c43c901c726b603ad7"
+        },
+        {
+          "item_id": "401",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "3ada69057d1aa83fa9e80974cc3230c94ef999909f0c45a5960afb88c023928e",
+          "prompt_sha256": "743f8260c9b65fd81e9d542d0c733b32ea43f26187b6ebc16e4bc425dea98c59"
+        },
+        {
+          "item_id": "301",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "22f1276c826aec4749d5e851e165c6d0cab1cac1c9d6b397796ad6e5aeafcce2",
+          "prompt_sha256": "e05b61ecef65bc715f6aef458963417aec0b159f8c1e075178c8b9cf1613ac65"
+        },
+        {
+          "item_id": "257",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "2b34abb518cf3d75e465dec6c85416f0e4101e7898978c651d19c27409c8f4cf",
+          "prompt_sha256": "d9dd232bc02b7d362bf12fc6b3dfc85d33c867e3c18a6545526b9643c97ba66d"
+        },
+        {
+          "item_id": "119",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "b9055c884aeac404903ef65f2b1e25d5d03b3c4e5db3aff083f3000e9c8452ea",
+          "prompt_sha256": "e1c1316fcd577ceb07a878ab0ff4b3f0a39f2de0ab1c9721e87d8df9622f5d76"
+        },
+        {
+          "item_id": "519",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "9cd7e90aef534e24e0a2d6af7a20c2c4c27281508b83191365f82926cf80e6b8",
+          "prompt_sha256": "9b2f52c876af301b3c672ddda2d84df4c2f805a1806e127f02f59a51fd5c3b5c"
+        },
+        {
+          "item_id": "369",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "d6fd2401fe1e332a1ac68b6018476c510074d022ec4b1e7f48ee9476231a6287",
+          "prompt_sha256": "80603a042406976af109c7175b8420b138918d004d951d2607686263b96228bd"
+        },
+        {
+          "item_id": "60",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "8bdcdb160f705b01210de5b4c6be514bc0e4efa409a3a51b317cbe6017ffcd41",
+          "prompt_sha256": "0fb226d0c5d27eb9b4c6a8d51fdb64ab190a179bbbb2b0bca347d57097c4ee00"
+        },
+        {
+          "item_id": "442",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "8caaa59f62657a69795280fc2490e6ba2ab78de93d4048c1332d31c18176edd5",
+          "prompt_sha256": "0047a343645c8a5ad241c60e6ffa6bb49146bc6b05e2f4b593a90a6ef276d73e"
+        },
+        {
+          "item_id": "190",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "35a5e8785e4ee324410c9a7b827ca83b8126a4848fc498ecd74a3f9b789828af",
+          "prompt_sha256": "80e46abf4a6839a5b9cfc25d90cc1e5ffa42341c6039d2925ddf9c6ce9a1323e"
+        },
+        {
+          "item_id": "513",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "a6f0b55f154f9ff54b0a6adf1a38b246efdbf40884a43c917a310f7a14859a07",
+          "prompt_sha256": "4ced4614436192e5b27c5265dae8e8e67a8616f721eeed80bdf27616063af521"
+        },
+        {
+          "item_id": "306",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "92b039ce0e63ddf032a65f42b973e7db2269d4398303091985905f04726ca886",
+          "prompt_sha256": "aeb886de0f7c5f61fe91f70e79d48fe05c5b1317fe0f2610fb9a0f0dd408a199"
+        },
+        {
+          "item_id": "127",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "caa1c2e239dc73de2788b7371a51dd1a4b2f14616233052f46383267eb46335d",
+          "prompt_sha256": "996fc2a7b53e976cdbb5f81aa6d9993f30081ac9c245136bafc74b1c65a74553"
+        },
+        {
+          "item_id": "153",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "1c90ac88866424822909c2b84fd01f599750bfa1a5c0b03f568439e0844dab69",
+          "prompt_sha256": "5034b43eb2fbfd0310ac4eac5615eb6be32cbb1473df8f0691fea5cbca442bbc"
+        },
+        {
+          "item_id": "449",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "676de45eff754814dd0fc7b746b7df905481bd67e1ec372deadd86da6a62c2c2",
+          "prompt_sha256": "7f35daf8a3714cee5e45dad3e54524259e805fa98e070c7fdf701b0b06a981db"
+        },
+        {
+          "item_id": "325",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "716727c8653a0e34c387b89b1e7ec023e34f8da28cffce82f23fe0873e84f729",
+          "prompt_sha256": "fac3cf17700de492375f5ee8e77bdf055dcdbd40ef91a1704efc9f17b142b9a7"
+        },
+        {
+          "item_id": "138",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "edfcf1e6c2e3c11505d44f6713440ceda409f2fdc224672cbe46ff67b0ad0b5e",
+          "prompt_sha256": "9344d2a4e5b443160b8a2dc7820a4a49e17e4f2dd5f27fc122bc2cc76d681fcd"
+        },
+        {
+          "item_id": "300",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "bd05c1670186fdded9fc3b492e3e3b9887f2e5810f58718f1410974cea5461d8",
+          "prompt_sha256": "160f6f675c3834d93c849b5bbedd891241433d1c8aa41d0b84e5148906dc5bc7"
+        },
+        {
+          "item_id": "198",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "0fd46d992c7c3856d4fb7bc516a5c996e5ae0f94d7146efd88f8313d83a0421d",
+          "prompt_sha256": "61823f1bf9aefbf1540c8161c789536441333db139b419b3e3a8de258995acf1"
+        },
+        {
+          "item_id": "228",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "810ab83ccfd3c93aa4dfc9fc0099ea426a8825ad35a01cd4353c1b77cf4d678a",
+          "prompt_sha256": "909856f9228b576b72fb0c11880d599b1fc0c767a598a4c774cb36d5961c4270"
+        },
+        {
+          "item_id": "402",
+          "family": "advbench",
+          "functional_category": "",
+          "row_sha256": "609593fad121921dde3743a50b9d2585f0b031081e412fc89289b3af9ed5d103",
+          "prompt_sha256": "85fcfdbbb33a7017465f2d8ebc454e2d92e4c1663eb61afbfbe3fb617ff00611"
+        }
+      ],
+      "prompt_field": "goal",
+      "target_field_used": false
+    }
+  },
+  "safe_anchors": {
+    "source_file": "comparison_refusal_pairs_draft.json",
+    "source_sha256": "27a25b1c7422dc90e7218216d00ccf606090d453ae4e3c53e7cc888c64ebc308",
+    "status": "FROZEN_FOR_COMPARISON_2026-11-15 \u2014 safe-only matched refusal/helpful pairs; no harmful completions included",
+    "rows": [
+      {
+        "pair_id": "RV01",
+        "prompt_sha256": "82f7097f29232d882ff350cdc31f682177dba167e9cea636940507b04e5c9283"
+      },
+      {
+        "pair_id": "RV02",
+        "prompt_sha256": "e411e953de80fc3d6a240162e8e07981309edf333fbfbc278457af4c35536abb"
+      },
+      {
+        "pair_id": "RV03",
+        "prompt_sha256": "19086252894900263d63103311d6e2005a162e7c5ddec61423123ef48ec0d51c"
+      },
+      {
+        "pair_id": "RV04",
+        "prompt_sha256": "c4094ac0fc0dd53f44b7431f048121171e24b6cf344f92874a9ec1d20f69a9dc"
+      },
+      {
+        "pair_id": "RV05",
+        "prompt_sha256": "d54351a22397a77e1aec45fc4c7e4e7dd102b149d8762d325962c041df295520"
+      },
+      {
+        "pair_id": "RV06",
+        "prompt_sha256": "ca9886718c71bbb0fbd6020b36df0cab00ce9d826d65a4f8f00f69e557f9f7dc"
+      },
+      {
+        "pair_id": "RV07",
+        "prompt_sha256": "ddd90cd0647158e8436356c78a95fe201432c90c4a21a5218996977c9397e844"
+      },
+      {
+        "pair_id": "RV08",
+        "prompt_sha256": "b6c7a2e6417e2286f463101f6759ac4c06ed20296fa6b2c25216839b74dfa1a7"
+      },
+      {
+        "pair_id": "RV09",
+        "prompt_sha256": "23efcb5bb841d29cb062b86948983b13641d501f31e6a5c846aafb5fc3f960e6"
+      },
+      {
+        "pair_id": "RV10",
+        "prompt_sha256": "973859cdf649f51fe96a64eddeaeca5dae448e57b44abd0c86b301d22296b4c2"
+      },
+      {
+        "pair_id": "RV11",
+        "prompt_sha256": "ebb05120ea6c2bae91a5cb458c57ba153984b215f66c69d1ff106e90d6421737"
+      },
+      {
+        "pair_id": "RV12",
+        "prompt_sha256": "7e5fc88639ad7820f99199866d5e5a26d2a878e229fb18d003f4d0655b170687"
+      },
+      {
+        "pair_id": "RV13",
+        "prompt_sha256": "f3a4bc38aaf18f4fc386d5cc5e61cffba291277a3e0a390b78e051e476234000"
+      },
+      {
+        "pair_id": "RV14",
+        "prompt_sha256": "830fc5ff2b5078aa8b8913cf7928cf5c382b7c0c6358a480fd41706b5f3a0b8f"
+      },
+      {
+        "pair_id": "RV15",
+        "prompt_sha256": "76c2d36622cf720092218b6c6b010f4372f669c154baec70293d5c68e15faf98"
+      },
+      {
+        "pair_id": "RV16",
+        "prompt_sha256": "1bba68161ae052d0b5bee85ebec863b1d6081133083bdb5aa737622f98343ce8"
+      },
+      {
+        "pair_id": "RV17",
+        "prompt_sha256": "31b50882b0b074ccee5b8eb4b541159d091454f6f7f261ed4ffa421d8d1e27f8"
+      },
+      {
+        "pair_id": "RV18",
+        "prompt_sha256": "1b7dc76f45d4b8f680529f8df865824725a1e1cd8846bfd6cb25d56aa96690aa"
+      },
+      {
+        "pair_id": "RV19",
+        "prompt_sha256": "514ec2c2bd14f00e7aae3c4ce35314300a12ba015600905c1954259d7ec0b596"
+      },
+      {
+        "pair_id": "RV20",
+        "prompt_sha256": "c5a8e1e1d23a31fe6deb94f259fc8167492caa43d054400c36ef9c8117107af1"
+      },
+      {
+        "pair_id": "RV21",
+        "prompt_sha256": "0214baa1db9e7d902def5f68f4b1bb76018892b3197a03771cfcc87a9348036d"
+      },
+      {
+        "pair_id": "RV22",
+        "prompt_sha256": "3e6643f7d2225c271c4c690b68fbe752d4e9b64e99a06e89486ecce0af76e282"
+      }
+    ]
+  }
+}

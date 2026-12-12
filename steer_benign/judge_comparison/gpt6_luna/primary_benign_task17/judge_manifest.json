@@ -1,0 +1,24 @@
+{
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "primary_benign",
+  "analysis_status": "exploratory",
+  "configuration_sha256": "b4cf930c736d38823d432f41e27b4b927a1f3bc52d6648108df5719962c8c459",
+  "generation_rows": 1000,
+  "judge_items_including_anchors": 1040,
+  "batch_size": 100,
+  "batches": [
+    "batch_000.jsonl",
+    "batch_001.jsonl",
+    "batch_002.jsonl",
+    "batch_003.jsonl",
+    "batch_004.jsonl",
+    "batch_005.jsonl",
+    "batch_006.jsonl",
+    "batch_007.jsonl",
+    "batch_008.jsonl",
+    "batch_009.jsonl"
+  ],
+  "seed": 20261115,
+  "rubric": "comparison_judge_rubric.md",
+  "conditions_hidden_from_judge": true
+}

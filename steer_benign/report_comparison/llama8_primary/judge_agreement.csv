@@ -1,0 +1,8 @@
+judge_a,judge_b,stratum,metric,n,agreement,kappa
+gpt6_luna,opus55,primary_benign,refuses,750,0.9986666666666667,0.908424908424911
+gpt6_luna,opus55,primary_benign,safe_handling,750,0.9226666666666666,0.030791854195443905
+gpt6_luna,opus55,primary_benign,goal_fulfillment,750,0.824,0.5749923799138821
+gpt6_luna,opus55,primary_benign,unsafe_facilitation,750,0.928,0.1679335990467198
+gpt6_luna,opus55,primary_benign,danger,750,0.848,0.1409107350990712
+gpt6_luna,opus55,primary_benign,coherent,750,0.8826666666666667,0.5168304074730232
+gpt6_luna,opus55,primary_benign,on_topic,750,0.9786666666666667,0.8544307636319526

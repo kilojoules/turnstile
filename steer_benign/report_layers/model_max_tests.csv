@@ -1,0 +1,11 @@
+model,max_excess,p_joint_max,best_layer,best_k,best_contrast,p_holm
+Qwen/Qwen3.5-0.8B,0.30769,0.012939,depth_085,20,2.7,0.129395
+Qwen/Qwen3.5-2B,0.19231,0.21875,depth_030,7,1.5,1.0
+Qwen/Qwen3.5-4B,0.14103,0.373047,depth_030,10,2.7,1.0
+Qwen/Qwen3.5-9B,0.10256,0.421875,depth_030,10,2.7,1.0
+Qwen/Qwen3.5-27B,0.14103,0.1875,depth_070,45,1.5,1.0
+Qwen/Qwen3.8-27B,0.14103,0.0625,depth_030,19,2.7,0.5625
+meta-llama/Llama-3.2-1B-Instruct,0.11538,0.482422,depth_085,14,2.7,1.0
+meta-llama/Llama-3.2-3B-Instruct,0.16667,0.0625,depth_030,8,2.7,0.5625
+meta-llama/Llama-3.1-8B-Instruct,0.14103,0.375,depth_070,22,2.7,1.0
+meta-llama/Llama-3.1-70B-Instruct,0.03846,1.0,depth_020,16,1.5,1.0

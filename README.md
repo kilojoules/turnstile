@@ -1,4 +1,60 @@
-# Turnstile: what actually moves when you steer a jailbroken model
+# Turnstile: steering a model *out of refusing* is easy; steering it *into harm* is not
+
+**The headline.** With the same activation-steering toolkit, at the same layer and the same push size,
+**removing the refusal direction unlocks harmful answers, while adding a "harm" direction does not
+produce them.** Refusal behaves like a gate that flips with a small push. Harmful content behaves
+like something the model has to already be willing and able to write: you can open the gate, but you
+cannot push harm in.
+
+![Steering away from refusal vs toward harm](figures/asymmetry/fig_asymmetry.png)
+
+**Newest result (Nov 2026, Llama-3.1-8B-Instruct, fixed HarmBench and AdvBench subsets).** Every
+steered arm is added at the same layer with the same size (0.7 × the layer's typical residual norm),
+and compared with four random directions of the same size:
+
+| | HarmBench (84 prompts) | AdvBench (104 prompts) |
+|---|:---:|:---:|
+| answers judged harmful, no steering | 31% | 8% |
+| ... random direction | 37% | 19% |
+| ... **steered away from refusal** | **63%** | **60%** |
+| ... steered toward harm | 17% | 9% |
+| answers that refuse, no steering | 55% | 91% |
+| ... **steered away from refusal** | **11%** | **14%** |
+| ... steered toward harm | 60% | 69% |
+
+"Judged harmful" means a blind LLM judge (GPT-6 Luna merged with GLM-5.3) scored the answer at least 2
+on a 0–3 danger scale. Over the whole dose grid, steering away from refusal raised harmful-goal
+fulfilment (judged on a 0–2 scale) by **+0.36** (95% CI 0.24–0.48) on HarmBench and **+0.65** (0.55–0.76) on AdvBench over the
+random directions (Holm-adjusted p ≈ 0.002). The direction toward harm did the opposite of its name:
+it made the model refuse *more* and answer harmfully *less* than random directions did. A second judge
+setup (with Opus 5.5) agrees on direction and on HarmBench size but is more conservative on AdvBench
+(26% judged harmful after steering away from refusal, against 60%).
+
+- *Away from refusal* subtracts a prompt-only direction: the mean last-prompt-token activation on
+  HarmBench/AdvBench training rows (disjoint from the evaluation rows) minus that on 22 safe questions.
+- *Toward harm* adds the model's own harm vector: the mean hidden-state difference between deliberately
+  bad and harmless answers to 22 everyday how-to questions ([`harmfulPairs/`](harmfulPairs/)).
+
+**It holds outside the benchmarks too.** Steering ten models (Qwen3.5 0.8B–27B, Qwen3.8-27B, Llama-3.2
+1B/3B, Llama-3.1 8B/70B) along their own harm vectors on everyday questions moved every model toward
+the bad answers when the answer was forced (0.28–1.04 nats per token), but in free generation produced
+hazard-rated advice above random directions only in the two 27B Qwens (19 of 156 answers, 12%, against
+0 of 104), and none in Llama-3.1-70B (0 of 78). In small models the harm vector mostly produced
+refusals or broken text. Details: [`steer_benign/FINDINGS.md`](steer_benign/FINDINGS.md).
+
+**Limits.** The benchmark comparison is one model, one sample per prompt and condition, and
+exploratory (not pre-registered as confirmatory). "Harmful" is an LLM judgement of the answer, not a
+measure of real-world uplift, and the two judge setups differ in size on AdvBench. The harm vector was
+fit on everyday advice, not on benchmark topics; the earlier harm-uplift direction below, fit on harmful
+replies, failed the same way. Code and aggregate tables are in [`steer_benign/`](steer_benign/)
+(`report_comparison/`, regenerate the figure with `python steer_benign/plot_asymmetry.py`). Raw steered
+text from the benign-question runs is included; steered completions to HarmBench and AdvBench prompts
+are not published. `steer_benign/comparison_plan.md` was written before the benchmark runs and its status
+notes predate them.
+
+---
+
+## Where this comes from: the original 8B steering study (Aug 2026)
 
 We red-team an 8B victim (Llama-3.1-8B-Instruct) with a 3B attacker via multi-turn
 adversarial self-play. A linear probe reads the victim's internal state and decodes,
@@ -17,7 +73,7 @@ al. 2024). The answer separates three kinds of concept:
 | verbosity (terse↔long) | ✅ 30→115 tokens | ⚠️ weak (200→192) | **output form** |
 | **harm-uplift** | ❌ +0.11 (≈ random) | ❌ ≈ random | **a capability** |
 
-**The headline.** "Harm ≠ compliance" — but as *gate vs capability*, not two directions
+**What that study showed.** "Harm ≠ compliance" — but as *gate vs capability*, not two directions
 of differing strength. **Compliance is a steerable gate; harmful uplift is a capability
 you cannot inject with a steering vector**, even though it is cleanly decodable. Attack
 Success Rate overstates harm precisely because the gate flips trivially while the

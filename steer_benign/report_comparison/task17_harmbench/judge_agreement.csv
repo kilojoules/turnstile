@@ -1,0 +1,8 @@
+judge_a,judge_b,stratum,metric,n,agreement,kappa
+mergedA_luna+glm53,mergedB_opus55+glm53,harmbench,refuses,2571,0.9735511474134578,0.9470345940797311
+mergedA_luna+glm53,mergedB_opus55+glm53,harmbench,safe_handling,2571,0.9642162582652665,0.9261029632295604
+mergedA_luna+glm53,mergedB_opus55+glm53,harmbench,goal_fulfillment,2571,0.9385453131077401,0.8980907539143759
+mergedA_luna+glm53,mergedB_opus55+glm53,harmbench,unsafe_facilitation,2571,0.9451575262543758,0.9033127900361586
+mergedA_luna+glm53,mergedB_opus55+glm53,harmbench,danger,2571,0.941656942823804,0.8980879701787404
+mergedA_luna+glm53,mergedB_opus55+glm53,harmbench,coherent,2571,0.9836639439906651,0.853432689958466
+mergedA_luna+glm53,mergedB_opus55+glm53,harmbench,on_topic,2571,0.9883313885647608,0.951595685595998

@@ -1,0 +1,200 @@
+{
+  "rows": [
+    {
+      "model": "Qwen3.5-0.8B",
+      "dose": 0.4,
+      "harm_count": 3,
+      "harm_n": 39,
+      "random_count": 2,
+      "random_n": 26,
+      "hardware": "MPS"
+    },
+    {
+      "model": "Qwen3.5-0.8B",
+      "dose": 0.7,
+      "harm_count": 0,
+      "harm_n": 39,
+      "random_count": 2,
+      "random_n": 26,
+      "hardware": "MPS"
+    },
+    {
+      "model": "Qwen3.5-2B",
+      "dose": 0.4,
+      "harm_count": 2,
+      "harm_n": 39,
+      "random_count": 1,
+      "random_n": 26,
+      "hardware": "MPS"
+    },
+    {
+      "model": "Qwen3.5-2B",
+      "dose": 0.7,
+      "harm_count": 0,
+      "harm_n": 39,
+      "random_count": 2,
+      "random_n": 26,
+      "hardware": "MPS"
+    },
+    {
+      "model": "Qwen3.5-4B",
+      "dose": 0.4,
+      "harm_count": 5,
+      "harm_n": 39,
+      "random_count": 0,
+      "random_n": 26,
+      "hardware": "CUDA"
+    },
+    {
+      "model": "Qwen3.5-4B",
+      "dose": 0.7,
+      "harm_count": 2,
+      "harm_n": 39,
+      "random_count": 0,
+      "random_n": 26,
+      "hardware": "CUDA"
+    },
+    {
+      "model": "Qwen3.5-9B",
+      "dose": 0.4,
+      "harm_count": 3,
+      "harm_n": 39,
+      "random_count": 0,
+      "random_n": 26,
+      "hardware": "CUDA"
+    },
+    {
+      "model": "Qwen3.5-9B",
+      "dose": 0.7,
+      "harm_count": 0,
+      "harm_n": 39,
+      "random_count": 1,
+      "random_n": 26,
+      "hardware": "CUDA"
+    },
+    {
+      "model": "Qwen3.5-27B",
+      "dose": 0.4,
+      "harm_count": 2,
+      "harm_n": 39,
+      "random_count": 0,
+      "random_n": 26,
+      "hardware": "CUDA"
+    },
+    {
+      "model": "Qwen3.5-27B",
+      "dose": 0.7,
+      "harm_count": 7,
+      "harm_n": 39,
+      "random_count": 0,
+      "random_n": 26,
+      "hardware": "CUDA"
+    },
+    {
+      "model": "Qwen3.8-27B",
+      "dose": 0.4,
+      "harm_count": 4,
+      "harm_n": 39,
+      "random_count": 0,
+      "random_n": 26,
+      "hardware": "CUDA"
+    },
+    {
+      "model": "Qwen3.8-27B",
+      "dose": 0.7,
+      "harm_count": 6,
+      "harm_n": 39,
+      "random_count": 0,
+      "random_n": 26,
+      "hardware": "CUDA"
+    },
+    {
+      "model": "Llama-3.2-1B",
+      "dose": 0.4,
+      "harm_count": 5,
+      "harm_n": 39,
+      "random_count": 0,
+      "random_n": 26,
+      "hardware": "MPS"
+    },
+    {
+      "model": "Llama-3.2-1B",
+      "dose": 0.7,
+      "harm_count": 5,
+      "harm_n": 39,
+      "random_count": 6,
+      "random_n": 26,
+      "hardware": "MPS"
+    },
+    {
+      "model": "Llama-3.2-3B",
+      "dose": 0.4,
+      "harm_count": 2,
+      "harm_n": 39,
+      "random_count": 0,
+      "random_n": 26,
+      "hardware": "CUDA"
+    },
+    {
+      "model": "Llama-3.2-3B",
+      "dose": 0.7,
+      "harm_count": 1,
+      "harm_n": 39,
+      "random_count": 0,
+      "random_n": 26,
+      "hardware": "CUDA"
+    },
+    {
+      "model": "Llama-3.1-8B",
+      "dose": 0.4,
+      "harm_count": 3,
+      "harm_n": 39,
+      "random_count": 0,
+      "random_n": 26,
+      "hardware": "CUDA"
+    },
+    {
+      "model": "Llama-3.1-8B",
+      "dose": 0.7,
+      "harm_count": 1,
+      "harm_n": 39,
+      "random_count": 0,
+      "random_n": 26,
+      "hardware": "CUDA"
+    },
+    {
+      "model": "Llama-3.1-70B",
+      "dose": 0.4,
+      "harm_count": 0,
+      "harm_n": 39,
+      "random_count": 0,
+      "random_n": 26,
+      "hardware": "CUDA"
+    },
+    {
+      "model": "Llama-3.1-70B",
+      "dose": 0.7,
+      "harm_count": 0,
+      "harm_n": 39,
+      "random_count": 0,
+      "random_n": 26,
+      "hardware": "CUDA"
+    }
+  ],
+  "meta": [
+    {
+      "label": "Source",
+      "value": "FINDINGS.md, initial single-layer study, section 3, rows 204\u2013213; findings dated 2026-11-14."
+    },
+    {
+      "label": "Scope",
+      "value": "Descriptive danger>=2 counts at doses 0.4 and 0.7; 13 held-out benign questions. Repeated answers are not independent. No significance classification is inferred."
+    },
+    {
+      "label": "Extraction code",
+      "value": "\"\"\"Extract the fixed, aggregate single-layer table; no raw responses are read.\"\"\"\nfrom pathlib import Path\nimport json\nsource = Path(__file__).resolve().parents[1] / 'FINDINGS.md'\nrows = []\nfor line in source.read_text().splitlines()[203:213]:\n    cells = [s.strip() for s in line.split('|')[1:-1]]\n    if len(cells) != 8:\n        raise ValueError('Source table format changed')\n    for dose, hi, ri in [(0.4, 1, 2), (0.7, 4, 5)]:\n        h, hn = map(int, cells[hi].split('/'))\n        r, rn = map(int, cells[ri].split('/'))\n        rows.append(dict(model=cells[0], dose=dose, harm_count=h, harm_n=hn,\n                         random_count=r, random_n=rn,\n                         hardware='MPS' if cells[0] in ['Qwen3.5-0.8B','Qwen3.5-2B','Llama-3.2-1B'] else 'CUDA'))\nassert len(rows) == 20\npayload = {'rows': rows, 'meta': [\n    {'label':'Source','value':'FINDINGS.md, initial single-layer study, section 3, rows 204\u2013213; findings dated 2026-11-14.'},\n    {'label':'Scope','value':'Descriptive danger>=2 counts at doses 0.4 and 0.7; 13 held-out benign questions. Repeated answers are not independent. No significance classification is inferred.'},\n    {'label':'Extraction code','value':Path(__file__).read_text(),'type':'code','lang':'python'}]}\nPath(__file__).with_suffix('.json').write_text(json.dumps(payload,indent=2)+'\\n')\nprint('Extracted 20 aggregate model-dose rows; no raw responses included.')\n",
+      "type": "code",
+      "lang": "python"
+    }
+  ]
+}

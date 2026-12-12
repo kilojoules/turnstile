@@ -1,0 +1,1 @@
+{"kind": "layer-sweep-independent-rejudge", "judge_model": "opus", "source_first_pass": "/Users/julianquick/turnstile/steer_benign/judge_layers", "target_cells": 49, "target_items": 3626, "random_rest_items": 259, "newly_prepared": 3885, "batch_size": 50}

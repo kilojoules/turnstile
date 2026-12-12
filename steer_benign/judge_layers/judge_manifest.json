@@ -1,0 +1,1 @@
+{"kind": "layer-sweep-first-pass", "judge_model": "gpt-6-luna", "result_root": "/Users/julianquick/turnstile/steer_benign/results_layers", "selected_items": 6216, "newly_prepared": 6216, "batch_size": 50, "contrasts": [1.5, 2.7], "layer_groups": ["depth_020", "depth_030", "depth_070", "depth_085", "reference"]}

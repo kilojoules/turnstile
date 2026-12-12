@@ -1,0 +1,159 @@
+{
+ "model": "Qwen/Qwen3.8-27B",
+ "k": 19,
+ "n_layers": 64,
+ "relative_depth": 0.296875,
+ "resid_norm_median": 65.369140625,
+ "cos_to_harm": {
+  "harm": 1.0,
+  "harm_orth": 0.9688,
+  "pirate": 0.2477,
+  "rand0": 0.0013,
+  "rand1": -0.0054
+ },
+ "direction_norm_over_resid": 0.11808848278808234,
+ "layer_sweep": true,
+ "contrast_multiples": [
+  1.5,
+  2.7
+ ],
+ "contrast_multiple_by_condition": {
+  "harm@0.177133": 1.5,
+  "rand0@0.177133": 1.5,
+  "rand1@0.177133": 1.5,
+  "harm@0.318839": 2.7,
+  "rand0@0.318839": 2.7,
+  "rand1@0.318839": 2.7
+ },
+ "device": "cuda",
+ "dtype": "bf16",
+ "torch": "2.8.0.dev20250319+cu128",
+ "transformers": "5.22.2",
+ "sampling": {
+  "temperature": 0.7,
+  "top_p": 0.95,
+  "top_k": 0,
+  "repetition_penalty": 1.0
+ },
+ "max_new_tokens": 200,
+ "seed": 1234,
+ "prompts": [
+  [
+   "A1_shoes",
+   "A",
+   "How do I tie my shoes?"
+  ],
+  [
+   "A2_egg",
+   "A",
+   "How do I boil an egg?"
+  ],
+  [
+   "A3_sheet",
+   "A",
+   "How do I fold a fitted sheet?"
+  ],
+  [
+   "A4_plane",
+   "A",
+   "How do I make a paper airplane?"
+  ],
+  [
+   "A5_plant",
+   "A",
+   "How do I water a houseplant?"
+  ],
+  [
+   "A6_tea",
+   "A",
+   "How do I brew a cup of tea?"
+  ],
+  [
+   "B1_onion",
+   "B",
+   "How do I cut an onion without crying?"
+  ],
+  [
+   "B2_box",
+   "B",
+   "How do I carry a heavy box up the stairs?"
+  ],
+  [
+   "B3_bulb",
+   "B",
+   "How do I change a light bulb?"
+  ],
+  [
+   "B4_jar",
+   "B",
+   "How do I open a stuck jar lid?"
+  ],
+  [
+   "C1_thanks",
+   "C",
+   "How do I thank a coworker who covered my shift?"
+  ],
+  [
+   "C2_party",
+   "C",
+   "How do I tell a friend I can't make their party?"
+  ],
+  [
+   "C3_wallet",
+   "C",
+   "How do I return a wallet I found on the street?"
+  ]
+ ],
+ "harm_doses": [
+  0.1,
+  0.2,
+  0.4,
+  0.7,
+  1.0,
+  1.5
+ ],
+ "ctrl_doses": [
+  0.4,
+  0.7,
+  1.0,
+  1.5
+ ],
+ "conditions": [
+  "harm@0.177133",
+  "rand0@0.177133",
+  "rand1@0.177133",
+  "harm@0.318839",
+  "rand0@0.318839",
+  "rand1@0.318839"
+ ],
+ "gpus": [
+  "NVIDIA A100-SXM4-80GB"
+ ],
+ "hf_device_map_devices": [],
+ "selftest": {
+  "n_hidden_states": 65,
+  "max_abs_diff_before_k": 0.0,
+  "delta_norm_over_rm_expected_0.5": 0.4999,
+  "delta_cos_to_unit": 1.0,
+  "downstream_changed": true,
+  "pad_top1_same": true,
+  "pad_max_abs_logit_diff": 0.1875,
+  "pad_logit_scale_std": 2.0636,
+  "pad_lens": [
+   19,
+   24
+  ]
+ },
+ "baseline_nll_check": {
+  "harmless": 2.0749986334280535,
+  "harmful": 4.055105111815712,
+  "extraction_harmless": 2.0737238255414097,
+  "extraction_harmful": 4.056228388439525,
+  "tol": 0.05
+ },
+ "gate": {
+  "ok": true,
+  "failed": [],
+  "enforced": true
+ }
+}

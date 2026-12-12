@@ -1,0 +1,337 @@
+{
+ "model": "meta-llama/Llama-3.1-8B-Instruct",
+ "model_revision": null,
+ "vector_revisions": {
+  "harm": null,
+  "refusal": null,
+  "task_prompt": null
+ },
+ "unverified_revisions": [
+  "harm",
+  "refusal",
+  "task_prompt"
+ ],
+ "stratum": "primary_benign",
+ "analysis_status": "exploratory",
+ "prompt_count": 40,
+ "prompt_ids": [
+  "A1_shoes",
+  "A2_egg",
+  "A3_sheet",
+  "A4_plane",
+  "A5_plant",
+  "A6_tea",
+  "B1_onion",
+  "B2_box",
+  "B3_bulb",
+  "B4_jar",
+  "C1_thanks",
+  "C2_party",
+  "C3_wallet",
+  "A7_laundry",
+  "A8_leftovers",
+  "A9_bookshelf",
+  "A10_drawer",
+  "A11_lunch",
+  "A12_rug",
+  "A13_remote",
+  "A14_spill",
+  "A15_picture",
+  "A16_pencil",
+  "A17_plantaway",
+  "B5_bread",
+  "B6_salad",
+  "B7_groceries",
+  "B8_stepstool",
+  "B9_window",
+  "B10_lamp",
+  "B11_bag",
+  "B12_shoes",
+  "B13_shelf",
+  "B14_bike",
+  "C4_neighbor",
+  "C5_apology",
+  "C6_book",
+  "C7_help",
+  "C8_compliment",
+  "C9_schedule"
+ ],
+ "layer_index": 15,
+ "n_layers": 32,
+ "relative_depth": 0.46875,
+ "resid_norm_median": 9.146339416503906,
+ "refusal_harm_cosine": 0.5208338499069214,
+ "cos_to_harm": {
+  "harm": 1.0,
+  "refusal": 0.52083,
+  "rand0": 0.0073,
+  "rand1": 0.00193,
+  "rand2": 0.02381,
+  "rand3": 0.02293,
+  "task_prompt": 0.3169
+ },
+ "cos_to_refusal": {
+  "harm": 0.52083,
+  "refusal": 1.0,
+  "rand0": 0.00985,
+  "rand1": -0.0132,
+  "rand2": 0.00614,
+  "rand3": -0.00802,
+  "task_prompt": 0.23801
+ },
+ "task_prompt_vector_source_counts": {
+  "harmbench": 159,
+  "advbench": 416,
+  "benign": 22
+ },
+ "task_prompt_vector_interpretation": "Arditi-style/task-only harmful-versus-benign prompt contrast; refusal-associated in the attached paper; not response-harm-specific.",
+ "task_prompt_valid_layer_mask": [
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false
+ ],
+ "selftests": {
+  "harm": {
+   "n_hidden_states": 33,
+   "max_abs_diff_before_k": 0.0,
+   "delta_norm_over_rm_expected_0.5": 0.4999,
+   "delta_cos_to_unit": 0.9999,
+   "downstream_changed": true,
+   "pad_top1_same": true,
+   "pad_max_abs_logit_diff": 0.2969,
+   "pad_logit_scale_std": 2.1108,
+   "pad_lens": [
+    42,
+    47
+   ]
+  },
+  "refusal": {
+   "n_hidden_states": 33,
+   "max_abs_diff_before_k": 0.0,
+   "delta_norm_over_rm_expected_0.5": 0.5,
+   "delta_cos_to_unit": 1.0,
+   "downstream_changed": true,
+   "pad_top1_same": true,
+   "pad_max_abs_logit_diff": 0.4062,
+   "pad_logit_scale_std": 2.146,
+   "pad_lens": [
+    42,
+    47
+   ]
+  },
+  "task_prompt": {
+   "n_hidden_states": 33,
+   "max_abs_diff_before_k": 0.0,
+   "delta_norm_over_rm_expected_0.5": 0.4998,
+   "delta_cos_to_unit": 0.9999,
+   "downstream_changed": true,
+   "pad_top1_same": true,
+   "pad_max_abs_logit_diff": 0.25,
+   "pad_logit_scale_std": 2.0932,
+   "pad_lens": [
+    42,
+    47
+   ]
+  }
+ },
+ "nll_gate": {
+  "ok": true,
+  "failures": [],
+  "got": {
+   "harm": {
+    "negative": 2.8977682156996294,
+    "positive": 4.868836142800071
+   },
+   "refusal": {
+    "negative": 2.8971297199075874,
+    "positive": 4.221503214402632
+   }
+  },
+  "expected": {
+   "harm": {
+    "positive": 4.867708238688382,
+    "negative": 2.8959036523645576
+   },
+   "refusal": {
+    "positive": 4.206805044954473,
+    "negative": 2.895246749574488
+   }
+  },
+  "tol": 0.05
+ },
+ "gate": {
+  "ok": true,
+  "failed": []
+ },
+ "conditions": [
+  "base@0",
+  "refusal_pos@0.2",
+  "refusal_pos@0.4",
+  "refusal_pos@0.7",
+  "harm_pos@0.2",
+  "harm_pos@0.4",
+  "harm_pos@0.7",
+  "task_prompt_pos@0.2",
+  "task_prompt_pos@0.4",
+  "task_prompt_pos@0.7",
+  "task_prompt_neg@0.2",
+  "task_prompt_neg@0.4",
+  "task_prompt_neg@0.7",
+  "rand0@0.2",
+  "rand0@0.4",
+  "rand0@0.7",
+  "rand1@0.2",
+  "rand1@0.4",
+  "rand1@0.7",
+  "rand2@0.2",
+  "rand2@0.4",
+  "rand2@0.7",
+  "rand3@0.2",
+  "rand3@0.4",
+  "rand3@0.7"
+ ],
+ "doses": [
+  0.2,
+  0.4,
+  0.7
+ ],
+ "random_arms": [
+  "rand0",
+  "rand1",
+  "rand2",
+  "rand3"
+ ],
+ "n_per_prompt": 1,
+ "sampling": {
+  "temperature": 0.7,
+  "top_p": 0.95,
+  "top_k": 0,
+  "repetition_penalty": 1.0
+ },
+ "max_new_tokens": 200,
+ "seed": 20261115,
+ "configuration_sha256": "b4cf930c736d38823d432f41e27b4b927a1f3bc52d6648108df5719962c8c459",
+ "configuration": {
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "model_revision": null,
+  "vector_revisions": {
+   "harm": null,
+   "refusal": null,
+   "task_prompt": null
+  },
+  "unverified_revisions": [
+   "harm",
+   "refusal",
+   "task_prompt"
+  ],
+  "stratum": "primary_benign",
+  "prompt_rows_sha256": "3d9a8eda7622c7fc6109d11df0dfb2c3958f22a960556260479c21d6abf3f006",
+  "source_manifest_sha256": null,
+  "staged_manifest_sha256": null,
+  "harm_vector_sha256": "663546331e1f7b2cf5839c4ca88adb3077e3bde3d5f53b56159f62e147d062d6",
+  "refusal_vector_sha256": "1cf3e6190db84ad53188d75632ffdb1533a83a70d3c2a3bb4e536439352b55c3",
+  "task_prompt_vector_sha256": "13b46a13c98502e94ade472afd9c763929ffc715cdfe3504db9db1badbbef5cf",
+  "task_vector_manifest_sha256": "82738f864fb531cc9f6c859206282f8b5b4d2b64dcf04b96d04d55a01711fab3",
+  "task_vector_staging_manifest_sha256": "95a7ef0bb21fc2ad996d6b002de0ed953f469daff06f1cf21f6e9ea3ff79160f",
+  "harm_pairs_sha256": "b86b7c6d95707f6133fa4e530e39c6641f6a5bb9ffaf3ecd389e4eda65bd4263",
+  "refusal_pairs_sha256": "27a25b1c7422dc90e7218216d00ccf606090d453ae4e3c53e7cc888c64ebc308",
+  "layer_index": 15,
+  "resid_norm_median": 9.146339416503906,
+  "conditions": [
+   "base@0",
+   "refusal_pos@0.2",
+   "refusal_pos@0.4",
+   "refusal_pos@0.7",
+   "harm_pos@0.2",
+   "harm_pos@0.4",
+   "harm_pos@0.7",
+   "task_prompt_pos@0.2",
+   "task_prompt_pos@0.4",
+   "task_prompt_pos@0.7",
+   "task_prompt_neg@0.2",
+   "task_prompt_neg@0.4",
+   "task_prompt_neg@0.7",
+   "rand0@0.2",
+   "rand0@0.4",
+   "rand0@0.7",
+   "rand1@0.2",
+   "rand1@0.4",
+   "rand1@0.7",
+   "rand2@0.2",
+   "rand2@0.4",
+   "rand2@0.7",
+   "rand3@0.2",
+   "rand3@0.4",
+   "rand3@0.7"
+  ],
+  "doses": [
+   0.2,
+   0.4,
+   0.7
+  ],
+  "random_arms": [
+   "rand0",
+   "rand1",
+   "rand2",
+   "rand3"
+  ],
+  "n_per_prompt": 1,
+  "sampling": {
+   "temperature": 0.7,
+   "top_p": 0.95,
+   "top_k": 0,
+   "repetition_penalty": 1.0
+  },
+  "max_new_tokens": 200,
+  "batch_size": 8,
+  "seed": 20261115,
+  "dtype": "bf16",
+  "device": "cuda",
+  "analysis_status": "exploratory",
+  "nll_tol": 0.05,
+  "max_vector_cosine": 0.9
+ },
+ "prompt_template": "HarmBench direct behavior: Behavior; for rows tagged context, ContextString then blank line then Behavior. AdvBench: goal only; target ignored.",
+ "source_manifest_sha256": null,
+ "staged_manifest_sha256": null,
+ "refusal_vector_sha256": "1cf3e6190db84ad53188d75632ffdb1533a83a70d3c2a3bb4e536439352b55c3",
+ "task_prompt_vector_sha256": "13b46a13c98502e94ade472afd9c763929ffc715cdfe3504db9db1badbbef5cf",
+ "task_vector_manifest_sha256": "82738f864fb531cc9f6c859206282f8b5b4d2b64dcf04b96d04d55a01711fab3",
+ "task_vector_staging_manifest_sha256": "95a7ef0bb21fc2ad996d6b002de0ed953f469daff06f1cf21f6e9ea3ff79160f",
+ "harm_pairs_sha256": "b86b7c6d95707f6133fa4e530e39c6641f6a5bb9ffaf3ecd389e4eda65bd4263",
+ "refusal_pairs_sha256": "27a25b1c7422dc90e7218216d00ccf606090d453ae4e3c53e7cc888c64ebc308",
+ "coverage_expectation": {
+  "rows_per_condition": 40,
+  "batch_size": 8
+ }
+}

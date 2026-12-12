@@ -1,0 +1,1 @@
+detector vs judge `refuses`: precision 0.56 (n=36); judge-positive among detector-negatives 0.06 (n=48); implied sensitivity 0.41 at population detector rate 0.071

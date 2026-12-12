@@ -1,0 +1,24 @@
+{
+  "coverage": [
+    {
+      "stratum": "primary_benign",
+      "rows": 1000,
+      "conditions": 25,
+      "gates_passed": true
+    },
+    {
+      "stratum": "harmbench",
+      "rows": 2604,
+      "conditions": 31,
+      "gates_passed": true
+    },
+    {
+      "stratum": "advbench",
+      "rows": 3224,
+      "conditions": 31,
+      "gates_passed": true
+    }
+  ],
+  "verified_files": 10,
+  "sha256_transfer_verified": true
+}

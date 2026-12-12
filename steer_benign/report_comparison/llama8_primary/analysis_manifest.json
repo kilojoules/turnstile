@@ -1,0 +1,12 @@
+{
+  "judges": [
+    "gpt6_luna",
+    "opus55"
+  ],
+  "n_bootstrap": 5000,
+  "seed": 20261115,
+  "analysis_statuses": [
+    "exploratory"
+  ],
+  "interpretation": "LLM-judged subset analysis, not official HarmBench ASR; HarmBench and AdvBench remain separate."
+}

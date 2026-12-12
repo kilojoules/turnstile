@@ -1,0 +1,3 @@
+estimate,ci_low,ci_high,p_one_sided,n_prompt_clusters,expected_prompt_clusters,incomplete_or_uncertain_clusters,judge,model,analysis_status,p_holm_within_judge_across_models
+0.014743589743589743,-0.027564102564102563,0.05897435897435897,0.2539492101579684,39,40,1,gpt6_luna,meta-llama/Llama-3.1-8B-Instruct,exploratory,0.2539492101579684
+0.026470588235294114,-0.002941176470588236,0.061764705882352944,0.07578484303139373,34,40,6,opus55,meta-llama/Llama-3.1-8B-Instruct,exploratory,0.07578484303139373
